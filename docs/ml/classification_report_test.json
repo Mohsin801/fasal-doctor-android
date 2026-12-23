@@ -1,0 +1,57 @@
+{
+  "wheat_healthy": {
+    "precision": 0.9324324324324325,
+    "recall": 0.981042654028436,
+    "f1-score": 0.9561200923787528,
+    "support": 211.0
+  },
+  "wheat_brown_rust": {
+    "precision": 0.7686832740213523,
+    "recall": 0.9473684210526315,
+    "f1-score": 0.8487229862475442,
+    "support": 228.0
+  },
+  "wheat_yellow_rust": {
+    "precision": 0.9805825242718447,
+    "recall": 0.7481481481481481,
+    "f1-score": 0.8487394957983193,
+    "support": 270.0
+  },
+  "cotton_healthy": {
+    "precision": 0.9851851851851852,
+    "recall": 1.0,
+    "f1-score": 0.9925373134328358,
+    "support": 133.0
+  },
+  "cotton_leaf_curl": {
+    "precision": 1.0,
+    "recall": 0.974025974025974,
+    "f1-score": 0.9868421052631579,
+    "support": 77.0
+  },
+  "cotton_bacterial_blight": {
+    "precision": 1.0,
+    "recall": 0.9782608695652174,
+    "f1-score": 0.989010989010989,
+    "support": 46.0
+  },
+  "unknown": {
+    "precision": 0.9938461538461538,
+    "recall": 0.9969135802469136,
+    "f1-score": 0.9953775038520801,
+    "support": 324.0
+  },
+  "accuracy": 0.9317300232738557,
+  "macro avg": {
+    "precision": 0.951532795679567,
+    "recall": 0.9465370924381887,
+    "f1-score": 0.9453357837119541,
+    "support": 1289.0
+  },
+  "weighted avg": {
+    "precision": 0.9408813768419653,
+    "recall": 0.9317300232738557,
+    "f1-score": 0.9312652953889161,
+    "support": 1289.0
+  }
+}

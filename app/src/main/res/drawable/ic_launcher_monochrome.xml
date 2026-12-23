@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Themed (monochrome) icon layer for Android 13+. Only alpha matters; holes are cut with evenOdd. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M33,75C33,52 49,35 77,31C75,58 57,75 33,75Z M35.08,71.08L71.72,35.72L72.28,36.28L36.92,72.92Z" />
+    <path
+        android:pathData="M34,74L30.5,77.5"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="3" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M68,68m-11,0a11,11 0,1 1,22 0a11,11 0,1 1,-22 0Z M66,62H70V66H74V70H70V74H66V70H62V66H66Z" />
+</vector>

@@ -1,0 +1,48 @@
+{
+  "data": "/content/work/data",
+  "out": "/content/drive/MyDrive/FasalDoctor-ML/outputs/run_20261128",
+  "batch": 32,
+  "epochs_frozen": 10,
+  "epochs_finetune": 25,
+  "lr": 0.001,
+  "fine_tune_fraction": 0.3,
+  "label_smoothing": 0.1,
+  "dropout": 0.3,
+  "patience": 5,
+  "classes": [
+    "wheat_healthy",
+    "wheat_brown_rust",
+    "wheat_yellow_rust",
+    "cotton_healthy",
+    "cotton_leaf_curl",
+    "cotton_bacterial_blight",
+    "unknown"
+  ],
+  "img_size": 224,
+  "backbone": "MobileNetV3Large (ImageNet)",
+  "train_counts": {
+    "wheat_healthy": 984,
+    "wheat_brown_rust": 1066,
+    "wheat_yellow_rust": 1260,
+    "cotton_healthy": 620,
+    "cotton_leaf_curl": 358,
+    "cotton_bacterial_blight": 214,
+    "unknown": 1512
+  },
+  "class_weights": {
+    "wheat_healthy": 0.8731,
+    "wheat_brown_rust": 0.806,
+    "wheat_yellow_rust": 0.6819,
+    "cotton_healthy": 1.3857,
+    "cotton_leaf_curl": 2.3998,
+    "cotton_bacterial_blight": 4.0147,
+    "unknown": 0.5682
+  },
+  "stage1_epochs": 10,
+  "total_epochs": 19,
+  "best_val_macro_f1": 0.9401461482048035,
+  "minutes": 14.3,
+  "tensorflow": "2.21.0",
+  "keras": "3.13.2",
+  "gpu": "[PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]"
+}

@@ -1,0 +1,152 @@
+{
+ "v1": {
+  "version": "run_20261128",
+  "sha256": "615e25fcfe9b2acb45f9b75757e5052a8653c927985c90a06bcb3326610293a9",
+  "created_utc": "2026-11-28T15:52:32Z",
+  "tau": 0.85,
+  "delta": 0.15,
+  "overall": {
+   "n": 74,
+   "leaf_photos": 74,
+   "accuracy_7way": 0.6891891891891891,
+   "accuracy_crop_chosen": 0.6891891891891891,
+   "mean_class_accuracy_crop_chosen": 0.6937134502923976,
+   "app_answered": 0.7702702702702703,
+   "app_answered_correct": 0.7368421052631579,
+   "app_confident_wrong": 15,
+   "tau": 0.85,
+   "delta": 0.15
+  },
+  "per_class": {
+   "wheat_healthy": {
+    "n": 18,
+    "accuracy_7way": 0.8888888888888888,
+    "accuracy_crop_chosen": 0.8888888888888888,
+    "app_answered": 0.5,
+    "app_answered_correct": 1.0,
+    "app_confident_wrong": 0,
+    "most_common_mistake": "wheat_brown_rust"
+   },
+   "wheat_brown_rust": {
+    "n": 19,
+    "accuracy_7way": 1.0,
+    "accuracy_crop_chosen": 1.0,
+    "app_answered": 1.0,
+    "app_answered_correct": 1.0,
+    "app_confident_wrong": 0,
+    "most_common_mistake": null
+   },
+   "wheat_yellow_rust": {
+    "n": 19,
+    "accuracy_7way": 0.05263157894736842,
+    "accuracy_crop_chosen": 0.05263157894736842,
+    "app_answered": 0.7894736842105263,
+    "app_answered_correct": 0.0,
+    "app_confident_wrong": 15,
+    "most_common_mistake": "wheat_brown_rust"
+   },
+   "cotton_leaf_curl": {
+    "n": 18,
+    "accuracy_7way": 0.8333333333333334,
+    "accuracy_crop_chosen": 0.8333333333333334,
+    "app_answered": 0.7777777777777778,
+    "app_answered_correct": 1.0,
+    "app_confident_wrong": 0,
+    "most_common_mistake": "cotton_healthy"
+   }
+  },
+  "rust_rule": {
+   "wheat_healthy": {
+    "correct": 9,
+    "retake": 9,
+    "n": 18
+   },
+   "wheat_brown_rust": {
+    "correct": 13,
+    "wheat rust (combined advice)": 6,
+    "n": 19
+   },
+   "wheat_yellow_rust": {
+    "WRONG: wheat_brown_rust": 2,
+    "retake": 4,
+    "wheat rust (combined advice)": 13,
+    "n": 19
+   }
+  }
+ },
+ "v2": {
+  "version": "run_20261128",
+  "sha256": "603f27fca118be7113fdceb9cf2eea2602626c8316d8be7bfc45621a3f428228",
+  "created_utc": "2026-11-28T19:44:45Z",
+  "tau": 0.6,
+  "delta": 0.15,
+  "overall": {
+   "n": 74,
+   "leaf_photos": 74,
+   "accuracy_7way": 0.8378378378378378,
+   "accuracy_crop_chosen": 0.8378378378378378,
+   "mean_class_accuracy_crop_chosen": 0.8391812865497076,
+   "app_answered": 0.8513513513513513,
+   "app_answered_correct": 0.8571428571428571,
+   "app_confident_wrong": 9,
+   "tau": 0.6,
+   "delta": 0.15
+  },
+  "per_class": {
+   "wheat_healthy": {
+    "n": 18,
+    "accuracy_7way": 0.8888888888888888,
+    "accuracy_crop_chosen": 0.8888888888888888,
+    "app_answered": 0.7777777777777778,
+    "app_answered_correct": 0.8571428571428571,
+    "app_confident_wrong": 2,
+    "most_common_mistake": "wheat_brown_rust"
+   },
+   "wheat_brown_rust": {
+    "n": 19,
+    "accuracy_7way": 1.0,
+    "accuracy_crop_chosen": 1.0,
+    "app_answered": 1.0,
+    "app_answered_correct": 1.0,
+    "app_confident_wrong": 0,
+    "most_common_mistake": null
+   },
+   "wheat_yellow_rust": {
+    "n": 19,
+    "accuracy_7way": 0.5789473684210527,
+    "accuracy_crop_chosen": 0.5789473684210527,
+    "app_answered": 0.7894736842105263,
+    "app_answered_correct": 0.5333333333333333,
+    "app_confident_wrong": 7,
+    "most_common_mistake": "wheat_brown_rust"
+   },
+   "cotton_leaf_curl": {
+    "n": 18,
+    "accuracy_7way": 0.8888888888888888,
+    "accuracy_crop_chosen": 0.8888888888888888,
+    "app_answered": 0.8333333333333334,
+    "app_answered_correct": 1.0,
+    "app_confident_wrong": 0,
+    "most_common_mistake": "cotton_bacterial_blight"
+   }
+  },
+  "rust_rule": {
+   "wheat_healthy": {
+    "WRONG: wheat rust": 2,
+    "correct": 12,
+    "retake": 4,
+    "n": 18
+   },
+   "wheat_brown_rust": {
+    "correct": 2,
+    "wheat rust (combined advice)": 17,
+    "n": 19
+   },
+   "wheat_yellow_rust": {
+    "retake": 4,
+    "wheat rust (combined advice)": 15,
+    "n": 19
+   }
+  }
+ }
+}

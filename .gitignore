@@ -1,0 +1,61 @@
+# --- Gradle / build ---
+.gradle/
+build/
+/captures
+.externalNativeBuild/
+.cxx/
+.kotlin/
+
+# --- Local config (machine-specific / secrets) ---
+local.properties
+google-services.json
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+# --- Android Studio / IntelliJ ---
+*.iml
+.idea/*
+!.idea/codeStyles/
+!.idea/runConfigurations/
+.navigation/
+
+# --- Generated / logs ---
+*.apk
+*.aab
+# Release copies (signed APK + R8 mapping) kept next to the repo, never committed
+/release/
+*.ap_
+*.dex
+*.log
+*.hprof
+output-metadata.json
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- ML (datasets and training outputs stay in Google Drive) ---
+ml/raw/
+ml/data/
+ml/outputs/
+ml/**/checkpoints/
+ml/**/*.h5
+ml/**/*.keras
+ml/kaggle.json
+ml/web_test/
+web_test/
+.ipynb_checkpoints/
+
+# --- Firebase tooling ---
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+.firebase/
+node_modules/
+
+# --- Python ---
+__pycache__/
+*.pyc

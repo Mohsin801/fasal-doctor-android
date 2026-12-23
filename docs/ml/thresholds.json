@@ -1,0 +1,21 @@
+{
+  "tau": 0.85,
+  "delta": 0.15,
+  "val": {
+    "tau": 0.85,
+    "delta": 0.15,
+    "coverage": 0.8082901554404145,
+    "answer_accuracy": 0.9794871794871794,
+    "unknown_false_accept": 0.0,
+    "leaf_images": 965,
+    "unknown_images": 324
+  },
+  "fallback": false,
+  "rule": "accept if top class != unknown and p_top >= tau and p_top - p_second >= delta (after keeping only the chosen crop's classes + unknown and renormalising)",
+  "target_answer_accuracy": 0.97,
+  "max_unknown_accept": 0.05,
+  "floors": {
+    "tau": 0.6,
+    "delta": 0.15
+  }
+}

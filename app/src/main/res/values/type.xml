@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Type scale. English uses the Material 3 defaults (Roboto).
+  values-ur/type.xml redefines the same styles with Noto Nastaliq Urdu: slightly smaller sizes
+  (Nastaliq looks bigger at the same sp) and taller line heights, because Nastaliq stacks letters
+  vertically.
+-->
+<resources>
+    <style name="TextAppearance.FasalDoctor.DisplayLarge" parent="TextAppearance.Material3.DisplayLarge" />
+    <style name="TextAppearance.FasalDoctor.DisplayMedium" parent="TextAppearance.Material3.DisplayMedium" />
+    <style name="TextAppearance.FasalDoctor.DisplaySmall" parent="TextAppearance.Material3.DisplaySmall" />
+
+    <style name="TextAppearance.FasalDoctor.HeadlineLarge" parent="TextAppearance.Material3.HeadlineLarge" />
+    <style name="TextAppearance.FasalDoctor.HeadlineMedium" parent="TextAppearance.Material3.HeadlineMedium" />
+    <style name="TextAppearance.FasalDoctor.HeadlineSmall" parent="TextAppearance.Material3.HeadlineSmall" />
+
+    <style name="TextAppearance.FasalDoctor.TitleLarge" parent="TextAppearance.Material3.TitleLarge" />
+    <style name="TextAppearance.FasalDoctor.TitleMedium" parent="TextAppearance.Material3.TitleMedium" />
+    <style name="TextAppearance.FasalDoctor.TitleSmall" parent="TextAppearance.Material3.TitleSmall" />
+
+    <style name="TextAppearance.FasalDoctor.BodyLarge" parent="TextAppearance.Material3.BodyLarge" />
+    <style name="TextAppearance.FasalDoctor.BodyMedium" parent="TextAppearance.Material3.BodyMedium" />
+    <style name="TextAppearance.FasalDoctor.BodySmall" parent="TextAppearance.Material3.BodySmall" />
+
+    <style name="TextAppearance.FasalDoctor.LabelLarge" parent="TextAppearance.Material3.LabelLarge" />
+    <style name="TextAppearance.FasalDoctor.LabelMedium" parent="TextAppearance.Material3.LabelMedium" />
+    <style name="TextAppearance.FasalDoctor.LabelSmall" parent="TextAppearance.Material3.LabelSmall" />
+
+    <!-- Floating label of text fields (Material's default; values-ur makes it compact). -->
+    <style name="TextAppearance.FasalDoctor.FieldLabel" parent="TextAppearance.Material3.BodySmall" />
+    <!-- Helper and error text under text fields. -->
+    <style name="TextAppearance.FasalDoctor.FieldSupporting" parent="TextAppearance.Material3.BodySmall" />
+
+    <!--
+      Chat bubbles pick their style from each message's own script (presentation/assistant/ChatText.kt),
+      whatever the app language: Nastaliq only for Urdu script, the normal Latin font and spacing for
+      English and Roman Urdu. Not redefined in values-ur. No colour here, so bubble colours stay.
+      The Urdu style carries the invisible overhang shadow (see values-ur/themes.xml), so Nastaliq
+      strokes are not clipped in the English app either. Line heights: @dimen/chat_line_height_*.
+    -->
+    <style name="TextAppearance.FasalDoctor.Chat.Urdu" parent="">
+        <item name="fontFamily">@font/noto_nastaliq_urdu</item>
+        <item name="android:fontFamily">@font/noto_nastaliq_urdu</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:shadowColor">@color/urdu_overhang_shadow</item>
+        <item name="android:shadowRadius">48</item>
+    </style>
+
+    <!--
+      Latin: no fontFamily here; ChatText.kt sets the sans-serif typeface in code after applying this.
+      Why: in the Urdu app a new TextView first loads the theme's Nastaliq font, and AppCompat
+      delivers it again later in a posted callback. A fontFamily *name* ("sans-serif") leaves
+      AppCompat's "font still pending" flag set, so that late callback put Nastaliq back on a Latin
+      bubble after binding (Latin letters on Nastaliq's very tall lines). Without a fontFamily,
+      AppCompat resolves the theme's font resource (Urdu app) or android:typeface (English app);
+      both clear the flag, so late callbacks are ignored (AppCompatTextHelper.updateTypefaceAndStyle).
+    -->
+    <style name="TextAppearance.FasalDoctor.Chat.Latin" parent="">
+        <item name="android:typeface">sans</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:letterSpacing">0.03125</item>
+    </style>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Item ids must match the destination ids in nav_graph.xml. -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@drawable/ic_nav_home"
+        android:title="@string/tab_home" />
+    <item
+        android:id="@+id/scanFragment"
+        android:icon="@drawable/ic_nav_scan"
+        android:title="@string/tab_scan" />
+    <item
+        android:id="@+id/historyFragment"
+        android:icon="@drawable/ic_nav_history"
+        android:title="@string/tab_history" />
+    <item
+        android:id="@+id/assistantFragment"
+        android:icon="@drawable/ic_nav_assistant"
+        android:title="@string/tab_assistant" />
+    <item
+        android:id="@+id/profileFragment"
+        android:icon="@drawable/ic_nav_profile"
+        android:title="@string/tab_profile" />
+</menu>

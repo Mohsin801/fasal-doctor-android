@@ -1,0 +1,338 @@
+<resources>
+    <string name="app_name">Fasal Doctor</string>
+
+    <!-- Language names are always shown in their own script, so they are not translated. -->
+    <string name="language_urdu" translatable="false">اردو</string>
+    <string name="language_english" translatable="false">English</string>
+
+    <!-- Bottom navigation (short labels) -->
+    <string name="tab_home">Home</string>
+    <string name="tab_scan">Scan</string>
+    <string name="tab_history">History</string>
+    <string name="tab_assistant">Assistant</string>
+    <string name="tab_profile">Profile</string>
+
+    <!-- Toolbar titles -->
+    <string name="title_home">Fasal Doctor</string>
+    <string name="title_scan">Scan a leaf</string>
+    <string name="title_history">Scan history</string>
+    <string name="title_assistant">AI Assistant</string>
+    <string name="title_profile">Profile</string>
+    <string name="title_settings">Settings</string>
+    <string name="title_result">Scan result</string>
+
+    <!-- Common actions -->
+    <string name="action_cancel">Cancel</string>
+    <string name="cd_navigate_up">Back</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_get_started">Get started</string>
+    <string name="onboarding_choose_language">Choose your language</string>
+    <string name="onboarding_welcome_title">Welcome to Fasal Doctor</string>
+    <string name="onboarding_welcome_body">Your crop doctor in your pocket. Check wheat and cotton leaves for disease in seconds.</string>
+    <string name="onboarding_scan_title">Snap a leaf, get an answer</string>
+    <string name="onboarding_scan_body">Photograph a wheat or cotton leaf. The disease is detected on your phone, even without internet, and your photos never leave it.</string>
+    <string name="onboarding_treat_title">Treatment in your language</string>
+    <string name="onboarding_treat_body">Read and listen to treatment advice in Urdu, keep a record of every scan, and ask the farming assistant.</string>
+    <string name="onboarding_page_indicator">Page %1$d of %2$d</string>
+
+    <!-- Settings -->
+    <string name="settings_section_general">General</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_section_about">About</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_version">App version</string>
+    <!-- Hidden developer dialog (7 taps on App version): English only on purpose. -->
+    <string name="appcheck_token_title" translatable="false">App Check token</string>
+    <string name="appcheck_token_body" translatable="false">Add this token in the Firebase console so the assistant works on this phone: App Check → Apps → Fasal Doctor → ⋮ → Manage debug tokens.\n\n%1$s</string>
+    <string name="appcheck_token_copy" translatable="false">Copy</string>
+    <string name="appcheck_token_copied" translatable="false">Token copied</string>
+    <string name="appcheck_token_missing" translatable="false">No token yet. Connect to the internet, open the assistant once, then try again.</string>
+    <string name="theme_system">System default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="dialog_theme_title">Choose theme</string>
+    <string name="dialog_language_title">Choose language</string>
+
+    <!-- Crops -->
+    <string name="crop_wheat">Wheat</string>
+    <string name="crop_cotton">Cotton</string>
+
+    <!-- Scan -->
+    <string name="scan_crop_question">Which crop is this leaf from?</string>
+    <string name="scan_guide_hint">Fit one leaf inside the frame</string>
+    <string name="scan_capture">Take photo</string>
+    <string name="scan_gallery">Choose from gallery</string>
+    <string name="scan_flash_off">Flash off</string>
+    <string name="scan_flash_auto">Flash auto</string>
+    <string name="scan_flash_on">Flash on</string>
+    <string name="scan_analyzing">Checking the leaf…</string>
+    <string name="scan_analyzing_body">This happens on your phone. No internet needed.</string>
+    <string name="scan_permission_title">Camera access needed</string>
+    <string name="scan_permission_body">Allow the camera to photograph a leaf. You can also choose a photo from your gallery.</string>
+    <string name="scan_permission_allow">Allow camera</string>
+    <string name="scan_permission_settings">Open app settings</string>
+    <string name="scan_camera_unavailable">The camera could not start. You can still choose a photo from the gallery.</string>
+    <string name="scan_capture_failed">Could not take the photo. Please try again.</string>
+    <string name="scan_image_failed">Could not read this photo. Please try another one.</string>
+
+    <!-- Retake bottom sheet -->
+    <string name="retake_title_not_recognised">This does not look like a %1$s leaf</string>
+    <string name="retake_body_not_recognised">Check that the right crop is chosen at the top, then photograph one leaf up close.</string>
+    <string name="retake_title_unsure">We could not get a clear answer</string>
+    <string name="retake_body_unsure">This photo is not clear enough for a reliable result. These tips usually help:</string>
+    <string name="retake_tips_title">Tips for a good photo</string>
+    <string name="retake_tip_light">Use daylight. Avoid dark shade and strong glare.</string>
+    <string name="retake_tip_fill">Photograph one leaf so that it fills the frame.</string>
+    <string name="retake_tip_focus">Hold the phone steady and tap the leaf to focus.</string>
+    <string name="retake_tip_crop">Make sure the crop chosen at the top is correct.</string>
+    <string name="retake_action_retake">Retake photo</string>
+    <string name="retake_action_gallery">Choose another photo</string>
+
+    <!-- Result -->
+    <string name="result_likely">Likely result</string>
+    <string name="result_rust_likely">%1$s (likely %2$s)</string>
+    <string name="result_status_healthy">Healthy</string>
+    <string name="result_status_disease">Disease found</string>
+    <string name="result_confidence">Confidence</string>
+    <string name="result_confidence_caption">How sure the app is about this answer</string>
+    <string name="result_section_symptoms">Symptoms</string>
+    <string name="result_section_signs_healthy">Signs of a healthy leaf</string>
+    <string name="result_section_treatment">Treatment</string>
+    <string name="result_section_prevention">Prevention</string>
+    <string name="result_section_care">Keep your crop healthy</string>
+    <string name="result_disclaimer_title">Please note</string>
+    <string name="result_disclaimer_body">This is an automatic estimate from a photo, not a final diagnosis. Before spraying any medicine, confirm with your local agriculture officer and follow the product label.</string>
+    <string name="result_on_device">Checked on your phone, without internet</string>
+    <string name="result_inference_time">Model time: %1$d ms</string>
+    <string name="result_scan_again">Scan another leaf</string>
+    <string name="result_not_found_title">Result not available</string>
+    <string name="result_not_found_body">This scan could not be found. Please scan the leaf again.</string>
+    <string name="result_content_missing">Details for this result are not available.</string>
+    <string name="cd_scan_photo">Photo of the scanned leaf</string>
+    <string name="cd_scan_photo_elsewhere">Photo not on this phone. It stays on the phone that took the scan.</string>
+
+    <!-- Voice output -->
+    <string name="voice_listen">Listen</string>
+    <string name="voice_stop">Stop</string>
+    <string name="voice_preparing">Getting voice ready…</string>
+    <string name="voice_disclaimer">This is an estimate from a photo. Before spraying any medicine, ask your local agriculture officer.</string>
+    <string name="voice_playing_recording">The Urdu voice is not installed on this phone, so a recorded message is playing.</string>
+    <string name="voice_install">Install voice</string>
+    <string name="voice_urdu_missing">The Urdu voice is not installed on this phone. Install it free from Google Text-to-speech; it works offline.</string>
+    <string name="voice_unavailable">Voice is not available on this phone.</string>
+    <string name="voice_install_failed">Could not open voice settings. Install the Urdu voice from Google Text-to-speech settings.</string>
+
+    <!-- Home -->
+    <string name="home_greeting">Welcome</string>
+    <string name="home_subtitle">Check your wheat and cotton for disease.</string>
+    <string name="home_quick_scan_title">Check a leaf now</string>
+    <string name="home_quick_scan_body">Photograph one wheat or cotton leaf. The answer comes in seconds, even without internet.</string>
+    <string name="home_quick_scan_action">Scan a leaf</string>
+    <string name="home_recent_title">Recent scans</string>
+    <string name="home_see_all">See all</string>
+    <string name="home_recent_empty">No scans yet. Your latest scans will appear here.</string>
+    <string name="home_map_title">Disease outbreak map</string>
+    <string name="home_map_body">See which diseases are spreading in your district.</string>
+    <string name="home_tips_title">Farming tips</string>
+    <string name="tip_rust_season">Check wheat fields every week from January to March, when rust spreads fastest.</string>
+    <string name="tip_whitefly">In cotton, look under the leaves for whiteflies. They spread the leaf curl virus.</string>
+    <string name="tip_fertiliser">Use balanced fertiliser. Too much nitrogen makes rust more likely.</string>
+    <string name="tip_photo">For a clear result, photograph one leaf in daylight so that it fills the frame.</string>
+    <string name="tip_officer">Before spraying any medicine, ask your local agriculture officer.</string>
+
+    <!-- History -->
+    <string name="history_filter_all">All</string>
+    <string name="history_empty_title">No scans yet</string>
+    <string name="history_empty_body">Your scans are saved on this phone and listed here, even without internet.</string>
+    <string name="history_empty_filtered_title">No %1$s scans</string>
+    <string name="history_empty_filtered_body">Scans of this crop will be listed here.</string>
+    <string name="history_deleted">Scan deleted</string>
+    <string name="history_undo">Undo</string>
+    <string name="history_item_meta">%1$s · %2$s</string>
+    <string name="cd_delete_scan">Delete</string>
+
+    <!-- Voice settings -->
+    <string name="settings_section_voice">Voice</string>
+    <string name="settings_speech_rate">Speaking speed</string>
+    <string name="speech_rate_slow">Slow</string>
+    <string name="speech_rate_normal">Normal</string>
+    <string name="speech_rate_fast">Fast</string>
+    <string name="dialog_speech_rate_title">Choose speaking speed</string>
+
+    <!-- Sign-in (Phase 5) -->
+    <string name="title_login">Sign in</string>
+    <string name="title_register">Create account</string>
+    <string name="title_forgot_password">Reset password</string>
+    <string name="auth_welcome_title">Welcome to Fasal Doctor</string>
+    <string name="auth_welcome_body">Sign in to keep your scan history safe, or continue as a guest and sign in later.</string>
+    <string name="auth_upgrade_title">Save your account</string>
+    <string name="auth_upgrade_body">Sign in with Google or email. Your scans on this phone stay with you.</string>
+    <string name="auth_google">Continue with Google</string>
+    <string name="auth_or">or</string>
+    <string name="auth_email">Email</string>
+    <string name="auth_password">Password</string>
+    <string name="auth_name">Your name</string>
+    <string name="auth_forgot_password">Forgot password?</string>
+    <string name="auth_sign_in">Sign in</string>
+    <string name="auth_create_account">New here? Create an account</string>
+    <string name="auth_guest">Continue as guest</string>
+    <string name="auth_guest_caption">Use the app without an account. You can save your scans to an account later.</string>
+    <string name="auth_internet_note">Signing in needs internet once. After that, the app works without internet.</string>
+    <string name="auth_register_title">Create your account</string>
+    <string name="auth_register_body">It is free. We will send you an email to confirm your address.</string>
+    <string name="auth_register_upgrade_body">It is free. Your scans on this phone stay with your new account.</string>
+    <string name="auth_password_helper">At least 6 characters</string>
+    <string name="auth_create_account_action">Create account</string>
+    <string name="auth_have_account">Already have an account? Sign in</string>
+    <string name="auth_forgot_title">Forgot your password?</string>
+    <string name="auth_forgot_body">Enter your account email. We will send you a link to set a new password.</string>
+    <string name="auth_send_reset">Send reset link</string>
+    <string name="auth_reset_sent_title">Check your email</string>
+    <string name="auth_reset_sent_body">If an account exists for %1$s, a reset link is on its way. Also check your spam folder.</string>
+    <string name="auth_back_to_sign_in">Back to sign in</string>
+    <string name="auth_error_empty">Please fill this in</string>
+    <string name="auth_error_email">Enter a valid email address</string>
+    <string name="auth_error_password_short">Use at least 6 characters</string>
+    <string name="auth_error_invalid_credentials">Email or password is not correct</string>
+    <string name="auth_error_email_in_use">This email already has an account. Sign in instead.</string>
+    <string name="auth_error_weak_password">This password is too weak. Use at least 6 characters.</string>
+    <string name="auth_error_network">No internet connection. Connect and try again.</string>
+    <string name="auth_error_too_many">Too many attempts. Please wait a few minutes and try again.</string>
+    <string name="auth_error_disabled">This account has been disabled.</string>
+    <string name="auth_error_no_google_account">No Google account found on this phone. Add one in phone settings, or use email.</string>
+    <string name="auth_error_unknown">Something went wrong. Please try again.</string>
+    <string name="auth_upgraded">Account saved. Your scans are safe.</string>
+    <string name="auth_switched_account">Signed in to your existing account. Scans from this phone were added to it.</string>
+
+    <!-- Profile (Phase 5) -->
+    <string name="profile_guest_name">Guest farmer</string>
+    <string name="profile_provider_guest">Guest account</string>
+    <string name="profile_provider_google">Google account</string>
+    <string name="profile_provider_email">Email account</string>
+    <string name="profile_upgrade_title">Save your scans</string>
+    <string name="profile_upgrade_body">You are using a guest account. Sign in with Google or email so your scan history is never lost.</string>
+    <string name="profile_upgrade_action">Save my account</string>
+    <string name="profile_verify_title">Confirm your email</string>
+    <string name="profile_verify_body">We sent a link to %1$s. Tap it, then come back here.</string>
+    <string name="profile_verify_resend">Resend email</string>
+    <string name="profile_verify_done">I have confirmed</string>
+    <string name="profile_verify_sent">Email sent. Check your inbox and spam folder.</string>
+    <string name="profile_verify_pending">Not confirmed yet. Tap the link in the email first.</string>
+    <string name="profile_verified">Email confirmed. Thank you!</string>
+    <string name="profile_section_account">Account</string>
+    <string name="profile_section_app">App</string>
+    <string name="profile_settings_summary">Language, theme and voice</string>
+    <string name="profile_sign_out">Sign out</string>
+    <string name="dialog_sign_out_title">Sign out?</string>
+    <string name="dialog_sign_out_body">Your scans stay saved on this phone. Sign in again to see them.</string>
+    <string name="dialog_sign_out_guest_body">You are a guest. After you sign out, this guest account cannot be opened again and its scan history will be hidden. Save your account first to keep it.</string>
+    <!-- Outbreak map (Phase 7) -->
+    <string name="title_outbreak_map">Outbreak map</string>
+    <string name="home_map_action">Open map</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_retry">Try again</string>
+    <string name="action_change">Change</string>
+    <string name="action_set_district">Choose district</string>
+    <string name="action_close">Close</string>
+    <string name="map_my_district">Your district: %1$s</string>
+    <string name="map_my_district_none">Choose your district so your scans count on the map.</string>
+    <string name="map_filter_all">All diseases</string>
+    <string name="disease_short_brown_rust">Brown rust</string>
+    <string name="disease_short_yellow_rust">Yellow rust</string>
+    <string name="disease_short_leaf_curl">Leaf curl</string>
+    <string name="disease_short_bacterial_blight">Bacterial blight</string>
+    <string name="map_period_30">Last 30 days</string>
+    <string name="map_period_90">Last 90 days</string>
+    <string name="map_loading">Loading reports…</string>
+    <string name="map_failed">Could not load reports. Check your internet connection.</string>
+    <string name="map_empty">No disease reports in this period yet.</string>
+    <string name="map_summary">Reports: %1$d · Districts: %2$d · Tap a district for details.</string>
+    <string name="map_legend_title">Reports</string>
+    <string name="map_attribution" translatable="false"><![CDATA[© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors · Boundaries: <a href="https://www.geoboundaries.org">geoBoundaries</a>]]></string>
+    <string name="cd_zoom_in">Zoom in</string>
+    <string name="cd_zoom_out">Zoom out</string>
+    <plurals name="district_sheet_period">
+        <item quantity="one">Reports in the last %d day</item>
+        <item quantity="other">Reports in the last %d days</item>
+    </plurals>
+    <string name="district_sheet_none">No disease reports in this period.</string>
+    <string name="district_sheet_mine">Your district</string>
+    <string name="district_sheet_note">Counts come from Fasal Doctor scans and are not checked by an expert. No names or exact locations are shared.</string>
+    <string name="district_sheet_set_mine">Make this my district</string>
+    <plurals name="report_count">
+        <item quantity="one">%d report</item>
+        <item quantity="other">%d reports</item>
+    </plurals>
+    <string name="district_dialog_title">Your district</string>
+    <string name="district_dialog_body">Fasal Doctor can use your approximate location once to find your district. The lookup happens on your phone, and your location is never sent or saved. Only the district and the disease name are added to the outbreak map, without your name. You can also choose your district from a list.</string>
+    <string name="district_use_location">Use my location</string>
+    <string name="district_choose_list">Choose from list</string>
+    <string name="district_locating">Finding your district…</string>
+    <string name="district_not_found">Could not find your district. Please choose it from the list.</string>
+    <string name="district_set">District saved: %1$s</string>
+    <string name="district_permission_denied">Location not allowed. Please choose your district from the list.</string>
+    <string name="district_picker_title">Choose your district</string>
+    <string name="district_search_hint">Search district</string>
+    <string name="district_search_empty">No district found.</string>
+    <string name="province_punjab">Punjab</string>
+    <string name="province_sindh">Sindh</string>
+    <string name="province_kp">Khyber Pakhtunkhwa</string>
+    <string name="province_balochistan">Balochistan</string>
+    <string name="province_gb">Gilgit-Baltistan</string>
+    <string name="province_ajk">Azad Kashmir</string>
+    <string name="province_ict">Islamabad Capital Territory</string>
+    <string name="settings_district">My district</string>
+    <string name="settings_district_none">Not chosen</string>
+    <string name="settings_credits">Credits and licences</string>
+    <string name="settings_credits_summary">Datasets, map, boundaries, fonts</string>
+    <string name="credits_body"><![CDATA[<b>Disease model: datasets</b><br>The model was trained only on public datasets. Licences are as shown on each source page.<br><br><i>Wheat</i><br>• <a href="https://www.kaggle.com/datasets/kushagra3204/wheat-plant-diseases">Wheat Plant Diseases</a> (Kushagra, Kaggle): CC0<br>• <a href="https://www.kaggle.com/datasets/shadabhussain/cgiar-computer-vision-for-crop-disease">CGIAR Computer Vision for Crop Disease</a> (ICLR 2020, CIMMYT and partners): licence unclear<br>• <a href="https://www.kaggle.com/datasets/tolgahayit/yellowrust19-yellow-rust-disease-in-wheat">Yellow-Rust-19</a> (Hayit et al., 2021): licence not verified<br>• <a href="https://www.kaggle.com/datasets/olyadgetch/wheat-leaf-dataset">Wheat Leaf Dataset</a> (Hawi Getachew, Mendeley Data): CC BY 4.0; Kaggle copy: © the authors<br>• <a href="https://www.kaggle.com/datasets/jayaprakashpondy/wheat-leaf-disease">Wheat Leaf Disease</a> (Jayaprakash Pondy, Kaggle): CC0<br>• <a href="https://www.kaggle.com/datasets/yilikalfikru/wheat-leaf-disease-dataset-for-dl-classification">Wheat Leaf Disease Dataset</a> (Yilikal Fikru, Kaggle): CC BY 4.0<br>• <a href="https://www.kaggle.com/datasets/shantkumar/yellowrust-2223-dataset">YellowRust 22-23</a> (Shant Kumar, Kaggle): CDLA-Permissive 1.0<br>• <a href="https://www.kaggle.com/datasets/sabaunnisa/wheat-rust-disease">Wheat Rust Disease</a> (Saba Unnisa, Kaggle): licence unclear<br><br><i>Cotton</i><br>• <a href="https://www.kaggle.com/datasets/seroshkarim/cotton-leaf-disease-dataset">Cotton Leaf Disease Dataset</a> (Noon et al., 2021, Pakistan): licence unknown on Kaggle<br>• <a href="https://www.kaggle.com/datasets/janmejaybhoi/cotton-disease-dataset">Cotton Disease Dataset</a> (Janmejay Bhoi, Kaggle): CC0<br>• <a href="https://data.mendeley.com/datasets/b3jy2p6k8w">SAR-CLD-2024</a> (Bishshash et al., Mendeley Data): CC BY 4.0<br><br><i>Other plants and objects (to spot photos that are not a wheat or cotton leaf)</i><br>• <a href="https://www.kaggle.com/datasets/emmarex/plantdisease">PlantVillage</a> (Hughes and Salathé, 2015): licence unknown on Kaggle<br>• <a href="https://www.kaggle.com/datasets/prasunroy/natural-images">Natural Images</a> (Roy et al., 2018): CC BY-NC-SA 4.0, non-commercial use<br><br><i>Testing only (never trained on)</i><br>• <a href="https://www.kaggle.com/datasets/jocelyndumlao/wheat-nitrogen-deficiency-and-leaf-rust-image">Wheat Nitrogen Deficiency and Leaf Rust Images</a> (Sunny Arya, Mendeley Data): CC BY 4.0; Kaggle copy: CC0<br>• <a href="https://www.kaggle.com/datasets/alexzcheny/testdataset">Field-acquired Plant Disease Dataset</a> (wheat stripe rust photos, Kaggle): CC BY-NC 4.0, non-commercial use<br>• <a href="https://www.kaggle.com/datasets/dhamur/cotton-plant-disease">Cotton Plant Disease</a> (Dhamur, Kaggle): ODbL<br><br>The non-commercial datasets are used because Fasal Doctor is a free, non-commercial student project.<br><br><b>Map</b><br>Map data and tiles © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, under the Open Database License (ODbL). Map display: osmdroid (Apache 2.0).<br><br><b>District boundaries</b><br><a href="https://www.geoboundaries.org">geoBoundaries</a> (gbOpen, Pakistan ADM2, 2019), CC BY 4.0. Source data: Wikipedia, public domain. Simplified for this app. Runfola, D. et al. (2020). geoBoundaries: A global database of political administrative boundaries. PLoS ONE 15(4): e0231866.<br><br><b>Font</b><br>Noto Nastaliq Urdu, SIL Open Font License 1.1.]]></string>
+    <string name="result_map_title">Help farmers near you</string>
+    <string name="result_map_body">Choose your district to add this result to the outbreak map. Only the district and the disease are shared, never your name or exact location.</string>
+
+    <!-- AI assistant (Phase 8) -->
+    <string name="assistant_welcome_title">Ask about your wheat and cotton</string>
+    <string name="assistant_welcome_body">Ask in Urdu, English or Roman Urdu. Get short, simple answers about diseases, pests, water and crop care.</string>
+    <string name="assistant_offline_title">No internet connection</string>
+    <string name="assistant_offline_body">The assistant needs the internet. Leaf scans, history and voice still work without it.</string>
+    <string name="assistant_offline_banner">You are offline. Connect to the internet to ask the assistant.</string>
+    <string name="assistant_input_hint">Type your question…</string>
+    <string name="assistant_disclaimer">AI answers can be wrong. Ask your local agriculture officer before spraying.</string>
+    <string name="assistant_clear">Clear chat</string>
+    <string name="assistant_clear_title">Clear the chat?</string>
+    <string name="assistant_clear_body">All messages in this chat will be deleted from this phone.</string>
+    <string name="action_clear">Clear</string>
+    <string name="assistant_context_label">Asking about this scan</string>
+    <string name="assistant_context_label_detail">Asking about this scan · %1$s</string>
+    <string name="assistant_about_scan">About a scan</string>
+    <string name="assistant_typing">The assistant is writing an answer</string>
+    <string name="assistant_error_offline">You are offline. Connect to the internet and try again.</string>
+    <string name="assistant_error_network">Could not reach the assistant. Check your internet and try again.</string>
+    <string name="assistant_error_quota">The assistant has reached its free limit for now. Please try again in a few minutes.</string>
+    <string name="assistant_error_busy">The assistant is busy right now. Please try again in a minute.</string>
+    <string name="assistant_error_blocked">The assistant could not answer this. Please ask about your crop in a different way.</string>
+    <string name="assistant_error_unavailable">The assistant is not available right now. Please try again later.</string>
+    <string name="assistant_error_unknown">Something went wrong. Please try again.</string>
+    <string name="assistant_daily_limit">You have asked all %1$d of today\'s questions. You can ask again tomorrow.</string>
+    <string name="assistant_none_left">No questions left today</string>
+    <string name="assistant_suggest_rust">How do I recognise wheat rust?</string>
+    <string name="assistant_suggest_curl">How can I protect cotton from leaf curl virus?</string>
+    <string name="assistant_suggest_water">When should I water wheat?</string>
+    <string name="assistant_suggest_whitefly">What can I do about whitefly on cotton?</string>
+    <string name="assistant_suggest_next">What should I do now?</string>
+    <string name="assistant_suggest_spread">How does this spread?</string>
+    <string name="assistant_suggest_prevent">How can I prevent it next time?</string>
+    <string name="assistant_context_detail">%1$s · %2$s sure</string>
+    <string name="result_ask_assistant">Ask the assistant about this</string>
+    <string name="cd_send">Send</string>
+    <string name="cd_read_aloud">Read the answer aloud</string>
+    <string name="cd_stop_reading">Stop reading</string>
+    <string name="cd_remove_context">Remove the scan from the question</string>
+    <plurals name="assistant_remaining">
+        <item quantity="one">%d question left today</item>
+        <item quantity="other">%d questions left today</item>
+    </plurals>
+</resources>

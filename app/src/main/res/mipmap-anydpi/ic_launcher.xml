@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Launcher icon for Android 7.x (API 24-25), which has no adaptive icons. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:pathData="M24,4H84A20,20 0,0 1,104 24V84A20,20 0,0 1,84 104H24A20,20 0,0 1,4 84V24A20,20 0,0 1,24 4Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="108"
+                android:endY="108"
+                android:startX="0"
+                android:startY="0"
+                android:type="linear">
+                <item android:color="@color/brand_green_light" android:offset="0" />
+                <item android:color="@color/brand_green_deep" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="1.3"
+        android:scaleY="1.3">
+        <path
+            android:fillColor="@color/brand_on_green"
+            android:fillType="evenOdd"
+            android:pathData="M33,75C33,52 49,35 77,31C75,58 57,75 33,75Z M35.08,71.08L71.72,35.72L72.28,36.28L36.92,72.92Z" />
+        <path
+            android:pathData="M46,62L41,54 M54,54L50,45 M62,46L60,39 M46,62L54,67 M54,54L63,58 M62,46L69,48"
+            android:strokeColor="@color/brand_green_deep"
+            android:strokeLineCap="round"
+            android:strokeWidth="1.6" />
+        <path
+            android:pathData="M34,74L30.5,77.5"
+            android:strokeColor="@color/brand_on_green"
+            android:strokeLineCap="round"
+            android:strokeWidth="3" />
+        <!-- Doctor badge: deep-green ring, wheat-gold disc, green cross -->
+        <path
+            android:fillColor="@color/brand_green_deep"
+            android:pathData="M68,68m-13,0a13,13 0,1 1,26 0a13,13 0,1 1,-26 0" />
+        <path
+            android:fillColor="@color/brand_gold"
+            android:pathData="M68,68m-10.5,0a10.5,10.5 0,1 1,21 0a10.5,10.5 0,1 1,-21 0" />
+        <path
+            android:fillColor="@color/brand_green_deep"
+            android:pathData="M66,62H70V66H74V70H70V74H66V70H62V66H66Z" />
+    </group>
+</vector>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Urdu only: Material buttons lose their vertical padding. A Nastaliq line box already has room
+  above and below the letters (font ascent/descent), so Material's extra 4-6dp top and bottom made
+  every Urdu button much taller than its English version. These override Material's own dimens for
+  this locale, so every button style picks it up (filled, tonal, outlined, text). The 48dp touch
+  target and the 4-6dp insets are unchanged. Re-check after a Material upgrade
+  (UrduTextClippingTest renders every button).
+
+  Lint ignores: the defaults (6dp / 4dp) are declared by the Material library itself, so no
+  configuration is ever without them (MissingDefaultResource does not see library resources), and
+  Material's styles read them (UnusedResources only looks at this app's code).
+-->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:ignore="MissingDefaultResource,UnusedResources">
+    <dimen name="m3_btn_padding_top" tools:override="true">0dp</dimen>
+    <dimen name="m3_btn_padding_bottom" tools:override="true">0dp</dimen>
+    <dimen name="mtrl_btn_padding_top" tools:override="true">0dp</dimen>
+    <dimen name="mtrl_btn_padding_bottom" tools:override="true">0dp</dimen>
+
+    <!--
+      List items in Urdu. A Nastaliq line box keeps ~0.5em of empty ascent above ordinary letters
+      (room for tall stacked words), so less top padding gives the same visual space as English,
+      and the subtitle tucks 6dp into the title's empty descent area. Ink is never clipped: every
+      TextView keeps its full line box (UrduTextClippingTest).
+    -->
+    <dimen name="list_item_padding_top" tools:ignore="UnusedResources">4dp</dimen>
+    <dimen name="list_item_padding_bottom" tools:ignore="UnusedResources">8dp</dimen>
+    <dimen name="list_item_text_gap" tools:ignore="UnusedResources">-6dp</dimen>
+    <dimen name="text_start_inset" tools:ignore="UnusedResources">12dp</dimen>
+    <!-- Result sections: the body's first Nastaliq line already has empty room above its letters. -->
+    <dimen name="result_section_body_space_top">2dp</dimen>
+</resources>

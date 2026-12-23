@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!--
+      Urdu (all Android versions).
+
+      Every TextView falls back to Noto Nastaliq Urdu, including views that components create in
+      code (toolbar title, bottom-nav labels). Font padding is off: the bundled font's ascent and
+      descent are patched to cover real Urdu ink (tools/fonts/fix_nastaliq_metrics.py), so no
+      first or last line is clipped vertically.
+
+      Horizontal clipping: Nastaliq letters overhang their advance box. The strokes of a
+      line-initial ک / گ reach up to 0.45em past the start edge (گندم turns into لندم), and tails
+      reach about 0.2em past the end. TextView clips text at its padding edge, so:
+        - an invisible shadow widens that clip by shadowRadius (px) on every side, for every
+          TextView, button, chip and label (see urdu_overhang_shadow in values/colors.xml);
+        - plain TextViews and dialog titles get side padding (textViewStyle,
+          materialAlertDialogTheme) so the overhang lands inside the view. Buttons and chips
+          already have padding.
+      useBoundsForWidth (on by default from Android 15) is turned off so every Android version lays
+      out Urdu the same way: with it on, a wrapped line's ink can fill the whole text box and
+      centring then pushes the overhang past the padding. Its companion flag
+      shiftDrawingOffsetForStartOverhang did not fix centred text, wrapped lines, buttons or
+      bottom-nav labels. UrduTextClippingTest checks every screen on API 34 and 37.
+    -->
+    <style name="Platform.Theme.FasalDoctor" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="fontFamily">@font/noto_nastaliq_urdu</item>
+        <item name="android:fontFamily">@font/noto_nastaliq_urdu</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:shadowColor">@color/urdu_overhang_shadow</item>
+        <item name="android:shadowRadius">48</item>
+        <item name="android:textViewStyle">@style/Widget.FasalDoctor.TextView.Urdu</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.FasalDoctor.MaterialAlertDialog.Urdu</item>
+        <item name="android:useBoundsForWidth" tools:targetApi="35">false</item>
+    </style>
+</resources>

@@ -1,0 +1,149 @@
+model,file,true,crop,pred_7way,p_7way,pred_crop_chosen,p_crop_chosen,app,with_rust_rule
+v1,cotton_leaf_curl/images (1).jfif,cotton_leaf_curl,cotton,cotton_leaf_curl,0.945,cotton_leaf_curl,0.965,ANSWERED correct,
+v1,cotton_leaf_curl/images (10).jfif,cotton_leaf_curl,cotton,cotton_leaf_curl,0.981,cotton_leaf_curl,0.990,ANSWERED correct,
+v1,cotton_leaf_curl/images (11).jfif,cotton_leaf_curl,cotton,cotton_leaf_curl,0.847,cotton_leaf_curl,0.868,ANSWERED correct,
+v1,cotton_leaf_curl/images (12).jfif,cotton_leaf_curl,cotton,cotton_leaf_curl,0.989,cotton_leaf_curl,0.995,ANSWERED correct,
+v1,cotton_leaf_curl/images (13).jfif,cotton_leaf_curl,cotton,cotton_leaf_curl,0.958,cotton_leaf_curl,0.973,ANSWERED correct,
+v1,cotton_leaf_curl/images (14).jfif,cotton_leaf_curl,cotton,cotton_bacterial_blight,0.484,cotton_bacterial_blight,0.533,retake,
+v1,cotton_leaf_curl/images (15).jfif,cotton_leaf_curl,cotton,cotton_leaf_curl,0.844,cotton_leaf_curl,0.929,ANSWERED correct,
+v1,cotton_leaf_curl/images (16).jfif,cotton_leaf_curl,cotton,cotton_leaf_curl,0.994,cotton_leaf_curl,0.996,ANSWERED correct,
+v1,cotton_leaf_curl/images (17).jfif,cotton_leaf_curl,cotton,cotton_leaf_curl,0.926,cotton_leaf_curl,0.953,ANSWERED correct,
+v1,cotton_leaf_curl/images (2).jfif,cotton_leaf_curl,cotton,cotton_leaf_curl,0.590,cotton_leaf_curl,0.626,retake,
+v1,cotton_leaf_curl/images (3).jfif,cotton_leaf_curl,cotton,cotton_leaf_curl,0.932,cotton_leaf_curl,0.951,ANSWERED correct,
+v1,cotton_leaf_curl/images (4).jfif,cotton_leaf_curl,cotton,cotton_leaf_curl,0.952,cotton_leaf_curl,0.971,ANSWERED correct,
+v1,cotton_leaf_curl/images (5).jfif,cotton_leaf_curl,cotton,cotton_healthy,0.316,cotton_healthy,0.363,retake,
+v1,cotton_leaf_curl/images (6).jfif,cotton_leaf_curl,cotton,cotton_leaf_curl,0.963,cotton_leaf_curl,0.973,ANSWERED correct,
+v1,cotton_leaf_curl/images (7).jfif,cotton_leaf_curl,cotton,cotton_leaf_curl,0.925,cotton_leaf_curl,0.940,ANSWERED correct,
+v1,cotton_leaf_curl/images (8).jfif,cotton_leaf_curl,cotton,cotton_leaf_curl,0.918,cotton_leaf_curl,0.935,ANSWERED correct,
+v1,cotton_leaf_curl/images (9).jfif,cotton_leaf_curl,cotton,cotton_healthy,0.756,cotton_healthy,0.809,retake,
+v1,cotton_leaf_curl/images.jfif,cotton_leaf_curl,cotton,cotton_leaf_curl,0.990,cotton_leaf_curl,0.996,ANSWERED correct,
+v1,wheat_brown_rust/images (1).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.939,wheat_brown_rust,0.971,ANSWERED correct,correct
+v1,wheat_brown_rust/images (10).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.822,wheat_brown_rust,0.887,ANSWERED correct,wheat rust (combined advice)
+v1,wheat_brown_rust/images (11).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.854,wheat_brown_rust,0.918,ANSWERED correct,correct
+v1,wheat_brown_rust/images (12).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.843,wheat_brown_rust,0.887,ANSWERED correct,correct
+v1,wheat_brown_rust/images (13).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.973,wheat_brown_rust,0.985,ANSWERED correct,wheat rust (combined advice)
+v1,wheat_brown_rust/images (14).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.954,wheat_brown_rust,0.966,ANSWERED correct,wheat rust (combined advice)
+v1,wheat_brown_rust/images (15).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.891,wheat_brown_rust,0.936,ANSWERED correct,correct
+v1,wheat_brown_rust/images (16).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.916,wheat_brown_rust,0.958,ANSWERED correct,correct
+v1,wheat_brown_rust/images (17).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.915,wheat_brown_rust,0.964,ANSWERED correct,correct
+v1,wheat_brown_rust/images (19).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.883,wheat_brown_rust,0.927,ANSWERED correct,correct
+v1,wheat_brown_rust/images (2).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.967,wheat_brown_rust,0.982,ANSWERED correct,correct
+v1,wheat_brown_rust/images (3).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.894,wheat_brown_rust,0.938,ANSWERED correct,correct
+v1,wheat_brown_rust/images (4).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.955,wheat_brown_rust,0.972,ANSWERED correct,correct
+v1,wheat_brown_rust/images (5).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.940,wheat_brown_rust,0.969,ANSWERED correct,correct
+v1,wheat_brown_rust/images (6).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.821,wheat_brown_rust,0.904,ANSWERED correct,correct
+v1,wheat_brown_rust/images (7).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.939,wheat_brown_rust,0.974,ANSWERED correct,wheat rust (combined advice)
+v1,wheat_brown_rust/images (8).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.917,wheat_brown_rust,0.960,ANSWERED correct,wheat rust (combined advice)
+v1,wheat_brown_rust/images (9).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.843,wheat_brown_rust,0.900,ANSWERED correct,wheat rust (combined advice)
+v1,wheat_brown_rust/images.jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.913,wheat_brown_rust,0.956,ANSWERED correct,correct
+v1,wheat_healthy/images (1).jfif,wheat_healthy,wheat,wheat_healthy,0.897,wheat_healthy,0.916,ANSWERED correct,correct
+v1,wheat_healthy/images (10).jfif,wheat_healthy,wheat,wheat_healthy,0.904,wheat_healthy,0.935,ANSWERED correct,correct
+v1,wheat_healthy/images (11).jfif,wheat_healthy,wheat,wheat_healthy,0.675,wheat_healthy,0.712,retake,retake
+v1,wheat_healthy/images (12).jfif,wheat_healthy,wheat,wheat_healthy,0.949,wheat_healthy,0.964,ANSWERED correct,correct
+v1,wheat_healthy/images (13).jfif,wheat_healthy,wheat,wheat_brown_rust,0.821,wheat_brown_rust,0.833,retake,retake
+v1,wheat_healthy/images (14).jfif,wheat_healthy,wheat,wheat_healthy,0.699,wheat_healthy,0.711,retake,retake
+v1,wheat_healthy/images (15).jfif,wheat_healthy,wheat,wheat_healthy,0.686,wheat_healthy,0.708,retake,retake
+v1,wheat_healthy/images (16).jfif,wheat_healthy,wheat,wheat_healthy,0.481,wheat_healthy,0.506,retake,retake
+v1,wheat_healthy/images (18).jfif,wheat_healthy,wheat,wheat_healthy,0.933,wheat_healthy,0.955,ANSWERED correct,correct
+v1,wheat_healthy/images (2).jfif,wheat_healthy,wheat,wheat_brown_rust,0.723,wheat_brown_rust,0.770,retake,retake
+v1,wheat_healthy/images (3).jfif,wheat_healthy,wheat,wheat_healthy,0.746,wheat_healthy,0.775,retake,retake
+v1,wheat_healthy/images (4).jfif,wheat_healthy,wheat,wheat_healthy,0.968,wheat_healthy,0.976,ANSWERED correct,correct
+v1,wheat_healthy/images (5).jfif,wheat_healthy,wheat,wheat_healthy,0.840,wheat_healthy,0.915,ANSWERED correct,correct
+v1,wheat_healthy/images (6).jfif,wheat_healthy,wheat,wheat_healthy,0.865,wheat_healthy,0.892,ANSWERED correct,correct
+v1,wheat_healthy/images (7).jfif,wheat_healthy,wheat,wheat_healthy,0.654,wheat_healthy,0.713,retake,retake
+v1,wheat_healthy/images (8).jfif,wheat_healthy,wheat,wheat_healthy,0.734,wheat_healthy,0.779,retake,retake
+v1,wheat_healthy/images (9).jfif,wheat_healthy,wheat,wheat_healthy,0.835,wheat_healthy,0.887,ANSWERED correct,correct
+v1,wheat_healthy/images.jfif,wheat_healthy,wheat,wheat_healthy,0.952,wheat_healthy,0.962,ANSWERED correct,correct
+v1,wheat_yellow_rust/images (1).jfif,wheat_yellow_rust,wheat,wheat_brown_rust,0.890,wheat_brown_rust,0.925,ANSWERED WRONG,wheat rust (combined advice)
+v1,wheat_yellow_rust/images (10).jfif,wheat_yellow_rust,wheat,wheat_brown_rust,0.953,wheat_brown_rust,0.960,ANSWERED WRONG,wheat rust (combined advice)
+v1,wheat_yellow_rust/images (11).jfif,wheat_yellow_rust,wheat,wheat_brown_rust,0.892,wheat_brown_rust,0.925,ANSWERED WRONG,wheat rust (combined advice)
+v1,wheat_yellow_rust/images (12).jfif,wheat_yellow_rust,wheat,wheat_brown_rust,0.746,wheat_brown_rust,0.824,retake,retake
+v1,wheat_yellow_rust/images (13).jfif,wheat_yellow_rust,wheat,wheat_brown_rust,0.929,wheat_brown_rust,0.964,ANSWERED WRONG,WRONG: wheat_brown_rust
+v1,wheat_yellow_rust/images (14).jfif,wheat_yellow_rust,wheat,wheat_brown_rust,0.869,wheat_brown_rust,0.916,ANSWERED WRONG,wheat rust (combined advice)
+v1,wheat_yellow_rust/images (15).jfif,wheat_yellow_rust,wheat,wheat_brown_rust,0.991,wheat_brown_rust,0.997,ANSWERED WRONG,wheat rust (combined advice)
+v1,wheat_yellow_rust/images (16).jfif,wheat_yellow_rust,wheat,wheat_brown_rust,0.910,wheat_brown_rust,0.944,ANSWERED WRONG,WRONG: wheat_brown_rust
+v1,wheat_yellow_rust/images (17).jfif,wheat_yellow_rust,wheat,wheat_brown_rust,0.930,wheat_brown_rust,0.944,ANSWERED WRONG,wheat rust (combined advice)
+v1,wheat_yellow_rust/images (18).jfif,wheat_yellow_rust,wheat,wheat_brown_rust,0.892,wheat_brown_rust,0.933,ANSWERED WRONG,wheat rust (combined advice)
+v1,wheat_yellow_rust/images (2).jfif,wheat_yellow_rust,wheat,wheat_brown_rust,0.924,wheat_brown_rust,0.958,ANSWERED WRONG,wheat rust (combined advice)
+v1,wheat_yellow_rust/images (3).jfif,wheat_yellow_rust,wheat,wheat_brown_rust,0.933,wheat_brown_rust,0.962,ANSWERED WRONG,wheat rust (combined advice)
+v1,wheat_yellow_rust/images (4).jfif,wheat_yellow_rust,wheat,wheat_brown_rust,0.905,wheat_brown_rust,0.952,ANSWERED WRONG,wheat rust (combined advice)
+v1,wheat_yellow_rust/images (5).jfif,wheat_yellow_rust,wheat,wheat_yellow_rust,0.529,wheat_yellow_rust,0.561,retake,retake
+v1,wheat_yellow_rust/images (6).jfif,wheat_yellow_rust,wheat,wheat_brown_rust,0.926,wheat_brown_rust,0.951,ANSWERED WRONG,wheat rust (combined advice)
+v1,wheat_yellow_rust/images (7).jfif,wheat_yellow_rust,wheat,wheat_brown_rust,0.794,wheat_brown_rust,0.846,retake,retake
+v1,wheat_yellow_rust/images (8).jfif,wheat_yellow_rust,wheat,wheat_brown_rust,0.683,wheat_brown_rust,0.740,retake,retake
+v1,wheat_yellow_rust/images (9).jfif,wheat_yellow_rust,wheat,wheat_brown_rust,0.944,wheat_brown_rust,0.955,ANSWERED WRONG,wheat rust (combined advice)
+v1,wheat_yellow_rust/images.jfif,wheat_yellow_rust,wheat,wheat_brown_rust,0.911,wheat_brown_rust,0.930,ANSWERED WRONG,wheat rust (combined advice)
+v2,cotton_leaf_curl/images (1).jfif,cotton_leaf_curl,cotton,cotton_leaf_curl,0.807,cotton_leaf_curl,0.882,ANSWERED correct,
+v2,cotton_leaf_curl/images (10).jfif,cotton_leaf_curl,cotton,cotton_leaf_curl,0.910,cotton_leaf_curl,0.947,ANSWERED correct,
+v2,cotton_leaf_curl/images (11).jfif,cotton_leaf_curl,cotton,cotton_leaf_curl,0.714,cotton_leaf_curl,0.754,ANSWERED correct,
+v2,cotton_leaf_curl/images (12).jfif,cotton_leaf_curl,cotton,cotton_leaf_curl,0.947,cotton_leaf_curl,0.980,ANSWERED correct,
+v2,cotton_leaf_curl/images (13).jfif,cotton_leaf_curl,cotton,cotton_leaf_curl,0.881,cotton_leaf_curl,0.928,ANSWERED correct,
+v2,cotton_leaf_curl/images (14).jfif,cotton_leaf_curl,cotton,cotton_bacterial_blight,0.389,cotton_bacterial_blight,0.427,retake,
+v2,cotton_leaf_curl/images (15).jfif,cotton_leaf_curl,cotton,cotton_leaf_curl,0.897,cotton_leaf_curl,0.935,ANSWERED correct,
+v2,cotton_leaf_curl/images (16).jfif,cotton_leaf_curl,cotton,cotton_leaf_curl,0.952,cotton_leaf_curl,0.968,ANSWERED correct,
+v2,cotton_leaf_curl/images (17).jfif,cotton_leaf_curl,cotton,cotton_leaf_curl,0.924,cotton_leaf_curl,0.957,ANSWERED correct,
+v2,cotton_leaf_curl/images (2).jfif,cotton_leaf_curl,cotton,cotton_leaf_curl,0.633,cotton_leaf_curl,0.669,ANSWERED correct,
+v2,cotton_leaf_curl/images (3).jfif,cotton_leaf_curl,cotton,cotton_leaf_curl,0.897,cotton_leaf_curl,0.927,ANSWERED correct,
+v2,cotton_leaf_curl/images (4).jfif,cotton_leaf_curl,cotton,cotton_leaf_curl,0.893,cotton_leaf_curl,0.939,ANSWERED correct,
+v2,cotton_leaf_curl/images (5).jfif,cotton_leaf_curl,cotton,cotton_healthy,0.478,cotton_healthy,0.545,retake,
+v2,cotton_leaf_curl/images (6).jfif,cotton_leaf_curl,cotton,cotton_leaf_curl,0.960,cotton_leaf_curl,0.981,ANSWERED correct,
+v2,cotton_leaf_curl/images (7).jfif,cotton_leaf_curl,cotton,cotton_leaf_curl,0.806,cotton_leaf_curl,0.841,ANSWERED correct,
+v2,cotton_leaf_curl/images (8).jfif,cotton_leaf_curl,cotton,cotton_leaf_curl,0.584,cotton_leaf_curl,0.616,ANSWERED correct,
+v2,cotton_leaf_curl/images (9).jfif,cotton_leaf_curl,cotton,cotton_leaf_curl,0.555,cotton_leaf_curl,0.576,retake,
+v2,cotton_leaf_curl/images.jfif,cotton_leaf_curl,cotton,cotton_leaf_curl,0.950,cotton_leaf_curl,0.981,ANSWERED correct,
+v2,wheat_brown_rust/images (1).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.940,wheat_brown_rust,0.977,ANSWERED correct,correct
+v2,wheat_brown_rust/images (10).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.936,wheat_brown_rust,0.960,ANSWERED correct,wheat rust (combined advice)
+v2,wheat_brown_rust/images (11).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.904,wheat_brown_rust,0.934,ANSWERED correct,wheat rust (combined advice)
+v2,wheat_brown_rust/images (12).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.736,wheat_brown_rust,0.811,ANSWERED correct,wheat rust (combined advice)
+v2,wheat_brown_rust/images (13).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.778,wheat_brown_rust,0.825,ANSWERED correct,wheat rust (combined advice)
+v2,wheat_brown_rust/images (14).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.856,wheat_brown_rust,0.887,ANSWERED correct,wheat rust (combined advice)
+v2,wheat_brown_rust/images (15).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.835,wheat_brown_rust,0.894,ANSWERED correct,wheat rust (combined advice)
+v2,wheat_brown_rust/images (16).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.899,wheat_brown_rust,0.945,ANSWERED correct,wheat rust (combined advice)
+v2,wheat_brown_rust/images (17).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.727,wheat_brown_rust,0.879,ANSWERED correct,wheat rust (combined advice)
+v2,wheat_brown_rust/images (19).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.803,wheat_brown_rust,0.851,ANSWERED correct,wheat rust (combined advice)
+v2,wheat_brown_rust/images (2).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.880,wheat_brown_rust,0.933,ANSWERED correct,wheat rust (combined advice)
+v2,wheat_brown_rust/images (3).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.882,wheat_brown_rust,0.928,ANSWERED correct,wheat rust (combined advice)
+v2,wheat_brown_rust/images (4).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.901,wheat_brown_rust,0.944,ANSWERED correct,wheat rust (combined advice)
+v2,wheat_brown_rust/images (5).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.984,wheat_brown_rust,0.992,ANSWERED correct,correct
+v2,wheat_brown_rust/images (6).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.876,wheat_brown_rust,0.925,ANSWERED correct,wheat rust (combined advice)
+v2,wheat_brown_rust/images (7).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.765,wheat_brown_rust,0.806,ANSWERED correct,wheat rust (combined advice)
+v2,wheat_brown_rust/images (8).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.888,wheat_brown_rust,0.943,ANSWERED correct,wheat rust (combined advice)
+v2,wheat_brown_rust/images (9).jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.878,wheat_brown_rust,0.925,ANSWERED correct,wheat rust (combined advice)
+v2,wheat_brown_rust/images.jfif,wheat_brown_rust,wheat,wheat_brown_rust,0.870,wheat_brown_rust,0.916,ANSWERED correct,wheat rust (combined advice)
+v2,wheat_healthy/images (1).jfif,wheat_healthy,wheat,wheat_healthy,0.797,wheat_healthy,0.832,ANSWERED correct,correct
+v2,wheat_healthy/images (10).jfif,wheat_healthy,wheat,wheat_healthy,0.806,wheat_healthy,0.831,ANSWERED correct,correct
+v2,wheat_healthy/images (11).jfif,wheat_healthy,wheat,wheat_healthy,0.728,wheat_healthy,0.763,ANSWERED correct,correct
+v2,wheat_healthy/images (12).jfif,wheat_healthy,wheat,wheat_healthy,0.900,wheat_healthy,0.916,ANSWERED correct,correct
+v2,wheat_healthy/images (13).jfif,wheat_healthy,wheat,wheat_brown_rust,0.625,wheat_brown_rust,0.647,ANSWERED WRONG,WRONG: wheat rust
+v2,wheat_healthy/images (14).jfif,wheat_healthy,wheat,wheat_healthy,0.475,wheat_healthy,0.494,retake,retake
+v2,wheat_healthy/images (15).jfif,wheat_healthy,wheat,wheat_healthy,0.563,wheat_healthy,0.578,retake,retake
+v2,wheat_healthy/images (16).jfif,wheat_healthy,wheat,wheat_brown_rust,0.764,wheat_brown_rust,0.782,ANSWERED WRONG,WRONG: wheat rust
+v2,wheat_healthy/images (18).jfif,wheat_healthy,wheat,wheat_healthy,0.810,wheat_healthy,0.866,ANSWERED correct,correct
+v2,wheat_healthy/images (2).jfif,wheat_healthy,wheat,wheat_healthy,0.433,wheat_healthy,0.453,retake,retake
+v2,wheat_healthy/images (3).jfif,wheat_healthy,wheat,wheat_healthy,0.426,wheat_healthy,0.455,retake,retake
+v2,wheat_healthy/images (4).jfif,wheat_healthy,wheat,wheat_healthy,0.812,wheat_healthy,0.840,ANSWERED correct,correct
+v2,wheat_healthy/images (5).jfif,wheat_healthy,wheat,wheat_healthy,0.743,wheat_healthy,0.845,ANSWERED correct,correct
+v2,wheat_healthy/images (6).jfif,wheat_healthy,wheat,wheat_healthy,0.820,wheat_healthy,0.838,ANSWERED correct,correct
+v2,wheat_healthy/images (7).jfif,wheat_healthy,wheat,wheat_healthy,0.577,wheat_healthy,0.615,ANSWERED correct,correct
+v2,wheat_healthy/images (8).jfif,wheat_healthy,wheat,wheat_healthy,0.797,wheat_healthy,0.823,ANSWERED correct,correct
+v2,wheat_healthy/images (9).jfif,wheat_healthy,wheat,wheat_healthy,0.790,wheat_healthy,0.862,ANSWERED correct,correct
+v2,wheat_healthy/images.jfif,wheat_healthy,wheat,wheat_healthy,0.793,wheat_healthy,0.819,ANSWERED correct,correct
+v2,wheat_yellow_rust/images (1).jfif,wheat_yellow_rust,wheat,wheat_brown_rust,0.797,wheat_brown_rust,0.857,ANSWERED WRONG,wheat rust (combined advice)
+v2,wheat_yellow_rust/images (10).jfif,wheat_yellow_rust,wheat,wheat_brown_rust,0.941,wheat_brown_rust,0.946,ANSWERED WRONG,wheat rust (combined advice)
+v2,wheat_yellow_rust/images (11).jfif,wheat_yellow_rust,wheat,wheat_brown_rust,0.472,wheat_brown_rust,0.500,retake,retake
+v2,wheat_yellow_rust/images (12).jfif,wheat_yellow_rust,wheat,wheat_yellow_rust,0.643,wheat_yellow_rust,0.690,ANSWERED correct,wheat rust (combined advice)
+v2,wheat_yellow_rust/images (13).jfif,wheat_yellow_rust,wheat,wheat_brown_rust,0.745,wheat_brown_rust,0.767,ANSWERED WRONG,wheat rust (combined advice)
+v2,wheat_yellow_rust/images (14).jfif,wheat_yellow_rust,wheat,wheat_yellow_rust,0.862,wheat_yellow_rust,0.879,ANSWERED correct,wheat rust (combined advice)
+v2,wheat_yellow_rust/images (15).jfif,wheat_yellow_rust,wheat,wheat_brown_rust,0.948,wheat_brown_rust,0.965,ANSWERED WRONG,wheat rust (combined advice)
+v2,wheat_yellow_rust/images (16).jfif,wheat_yellow_rust,wheat,wheat_brown_rust,0.853,wheat_brown_rust,0.890,ANSWERED WRONG,wheat rust (combined advice)
+v2,wheat_yellow_rust/images (17).jfif,wheat_yellow_rust,wheat,wheat_yellow_rust,0.522,wheat_yellow_rust,0.534,retake,retake
+v2,wheat_yellow_rust/images (18).jfif,wheat_yellow_rust,wheat,wheat_brown_rust,0.588,wheat_brown_rust,0.609,ANSWERED WRONG,wheat rust (combined advice)
+v2,wheat_yellow_rust/images (2).jfif,wheat_yellow_rust,wheat,wheat_yellow_rust,0.798,wheat_yellow_rust,0.837,ANSWERED correct,wheat rust (combined advice)
+v2,wheat_yellow_rust/images (3).jfif,wheat_yellow_rust,wheat,wheat_yellow_rust,0.650,wheat_yellow_rust,0.675,ANSWERED correct,wheat rust (combined advice)
+v2,wheat_yellow_rust/images (4).jfif,wheat_yellow_rust,wheat,wheat_yellow_rust,0.517,wheat_yellow_rust,0.557,retake,retake
+v2,wheat_yellow_rust/images (5).jfif,wheat_yellow_rust,wheat,wheat_yellow_rust,0.587,wheat_yellow_rust,0.633,ANSWERED correct,wheat rust (combined advice)
+v2,wheat_yellow_rust/images (6).jfif,wheat_yellow_rust,wheat,wheat_yellow_rust,0.889,wheat_yellow_rust,0.921,ANSWERED correct,wheat rust (combined advice)
+v2,wheat_yellow_rust/images (7).jfif,wheat_yellow_rust,wheat,wheat_yellow_rust,0.482,wheat_yellow_rust,0.508,retake,retake
+v2,wheat_yellow_rust/images (8).jfif,wheat_yellow_rust,wheat,wheat_yellow_rust,0.861,wheat_yellow_rust,0.919,ANSWERED correct,wheat rust (combined advice)
+v2,wheat_yellow_rust/images (9).jfif,wheat_yellow_rust,wheat,wheat_brown_rust,0.855,wheat_brown_rust,0.878,ANSWERED WRONG,wheat rust (combined advice)
+v2,wheat_yellow_rust/images.jfif,wheat_yellow_rust,wheat,wheat_yellow_rust,0.843,wheat_yellow_rust,0.904,ANSWERED correct,wheat rust (combined advice)

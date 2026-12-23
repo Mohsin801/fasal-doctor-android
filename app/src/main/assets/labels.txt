@@ -1,0 +1,7 @@
+wheat_healthy
+wheat_brown_rust
+wheat_yellow_rust
+cotton_healthy
+cotton_leaf_curl
+cotton_bacterial_blight
+unknown

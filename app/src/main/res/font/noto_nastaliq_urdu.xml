@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Noto Nastaliq Urdu, SIL Open Font License 1.1 (assets/licenses/noto_nastaliq_urdu_OFL.txt).
+  Modified version: only the vertical metrics (ascent/descent) are raised so Urdu ink is never
+  clipped; see tools/fonts/fix_nastaliq_metrics.py. Glyphs and shaping are unchanged.
+-->
+<!-- android:* attributes serve API 26+, app:* serve API 24-25 through AndroidX: both are needed. -->
+<font-family xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:ignore="UnusedAttribute">
+    <font
+        android:font="@font/noto_nastaliq_urdu_regular"
+        android:fontStyle="normal"
+        android:fontWeight="400"
+        app:font="@font/noto_nastaliq_urdu_regular"
+        app:fontStyle="normal"
+        app:fontWeight="400" />
+    <font
+        android:font="@font/noto_nastaliq_urdu_bold"
+        android:fontStyle="normal"
+        android:fontWeight="700"
+        app:font="@font/noto_nastaliq_urdu_bold"
+        app:fontStyle="normal"
+        app:fontWeight="700" />
+</font-family>

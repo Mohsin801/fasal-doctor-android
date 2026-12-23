@@ -1,0 +1,89 @@
+{
+  "model": "fasal_model.tflite",
+  "interpreter": "ai_edge_litert (LiteRT)",
+  "size_mb": 6.05,
+  "test": {
+    "n": 1196,
+    "keras_accuracy": 0.9657,
+    "tflite_accuracy": 0.9657,
+    "accuracy_drop_points": 0.0,
+    "keras_macro_f1": 0.9602,
+    "tflite_macro_f1": 0.9602,
+    "top1_agreement": 1.0,
+    "max_abs_prob_diff": 0.0154,
+    "median_ms_colab_cpu": 6.9,
+    "tflite_accuracy_pillow_preprocessing": 0.9657,
+    "non_finite_outputs": 0,
+    "passes_1pt_parity": true
+  },
+  "test_cross": {
+    "n": 1643,
+    "keras_accuracy": 0.5575,
+    "tflite_accuracy": 0.5581,
+    "accuracy_drop_points": -0.06,
+    "keras_macro_f1": 0.5332,
+    "tflite_macro_f1": 0.5333,
+    "top1_agreement": 0.997,
+    "max_abs_prob_diff": 0.0452,
+    "median_ms_colab_cpu": 6.8,
+    "non_finite_outputs": 0,
+    "passes_1pt_parity": true
+  },
+  "thresholds": {
+    "tau": 0.6,
+    "delta": 0.15
+  },
+  "web_test": {
+    "overall": {
+      "n": 74,
+      "leaf_photos": 74,
+      "accuracy_7way": 0.8378378378378378,
+      "accuracy_crop_chosen": 0.8378378378378378,
+      "mean_class_accuracy_crop_chosen": 0.8391812865497076,
+      "app_answered": 0.8513513513513513,
+      "app_answered_correct": 0.8571428571428571,
+      "app_confident_wrong": 9,
+      "tau": 0.6,
+      "delta": 0.15
+    },
+    "per_class": {
+      "wheat_healthy": {
+        "n": 18,
+        "accuracy_7way": 0.8888888888888888,
+        "accuracy_crop_chosen": 0.8888888888888888,
+        "app_answered": 0.7777777777777778,
+        "app_answered_correct": 0.8571428571428571,
+        "app_confident_wrong": 2,
+        "most_common_mistake": "wheat_brown_rust"
+      },
+      "wheat_brown_rust": {
+        "n": 19,
+        "accuracy_7way": 1.0,
+        "accuracy_crop_chosen": 1.0,
+        "app_answered": 1.0,
+        "app_answered_correct": 1.0,
+        "app_confident_wrong": 0,
+        "most_common_mistake": null
+      },
+      "wheat_yellow_rust": {
+        "n": 19,
+        "accuracy_7way": 0.5789473684210527,
+        "accuracy_crop_chosen": 0.5789473684210527,
+        "app_answered": 0.7894736842105263,
+        "app_answered_correct": 0.5333333333333333,
+        "app_confident_wrong": 7,
+        "most_common_mistake": "wheat_brown_rust"
+      },
+      "cotton_leaf_curl": {
+        "n": 18,
+        "accuracy_7way": 0.8888888888888888,
+        "accuracy_crop_chosen": 0.8888888888888888,
+        "app_answered": 0.8333333333333334,
+        "app_answered_correct": 1.0,
+        "app_confident_wrong": 0,
+        "most_common_mistake": "cotton_bacterial_blight"
+      }
+    },
+    "unreadable": 0
+  }
+}

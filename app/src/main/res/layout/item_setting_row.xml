@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  One list row (Settings, Profile): tonal icon, title and optional value. Material 3 list item
+  sizing: at least 56dp for one line (minHeight), 72dp for two (SettingRow.kt sets it when the value
+  is shown), 40dp icon container, 16dp gap, text centred on the icon. Urdu padding and the
+  title/value gap come from values-ur/dimens.xml.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/row"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="?attr/selectableItemBackground"
+    tools:ignore="Overdraw"
+    android:baselineAligned="false"
+    android:gravity="center_vertical"
+    android:minHeight="@dimen/list_item_two_line"
+    android:orientation="horizontal"
+    android:paddingStart="@dimen/card_padding"
+    android:paddingTop="@dimen/list_item_padding_top"
+    android:paddingEnd="@dimen/card_padding"
+    android:paddingBottom="@dimen/list_item_padding_bottom">
+
+    <FrameLayout
+        android:layout_width="@dimen/list_item_icon_container"
+        android:layout_height="@dimen/list_item_icon_container"
+        android:background="@drawable/bg_circle"
+        android:backgroundTint="?attr/colorSecondaryContainer"
+        android:importantForAccessibility="noHideDescendants">
+
+        <ImageView
+            android:id="@+id/icon"
+            android:layout_width="@dimen/list_item_icon"
+            android:layout_height="@dimen/list_item_icon"
+            android:layout_gravity="center"
+            app:tint="?attr/colorOnSecondaryContainer"
+            tools:ignore="ContentDescription"
+            tools:src="@drawable/ic_translate" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/list_item_icon_gap"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:textAlignment="viewStart"
+            android:textAppearance="?attr/textAppearanceBodyLarge"
+            android:textColor="?attr/colorOnSurface"
+            tools:text="@string/settings_language" />
+
+        <TextView
+            android:id="@+id/summary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/list_item_text_gap"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:textAlignment="viewStart"
+            android:textAppearance="?attr/textAppearanceBodyMedium"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            tools:text="@string/language_urdu" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The start destination is chosen at runtime (MainViewModel / MainActivity.setGraph):
+  onboarding_graph on first launch, auth_graph while nobody is signed in, homeFragment after that.
+  Later phases add about.
+-->
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <navigation
+        android:id="@+id/onboarding_graph"
+        app:startDestination="@id/onboardingFragment">
+
+        <fragment
+            android:id="@+id/onboardingFragment"
+            android:name="pk.fasaldoctor.app.presentation.onboarding.OnboardingFragment"
+            tools:layout="@layout/fragment_onboarding">
+
+            <!-- Clears onboarding from the back stack; sign-in becomes the root. -->
+            <action
+                android:id="@+id/action_onboarding_to_auth"
+                app:destination="@id/auth_graph"
+                app:enterAnim="@anim/fade_in"
+                app:exitAnim="@anim/fade_out"
+                app:popUpTo="@id/nav_graph"
+                app:popUpToInclusive="true" />
+        </fragment>
+    </navigation>
+
+    <!--
+      Sign-in. Opened as the root when nobody is signed in, or on top of Profile when a guest
+      saves their account (then it pops back to Profile instead of going to Home).
+    -->
+    <navigation
+        android:id="@+id/auth_graph"
+        app:startDestination="@id/loginFragment">
+
+        <!-- Signed in from the root: clears sign-in from the back stack; Home becomes the root. -->
+        <action
+            android:id="@+id/action_auth_to_home"
+            app:destination="@id/homeFragment"
+            app:enterAnim="@anim/fade_in"
+            app:exitAnim="@anim/fade_out"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true" />
+
+        <fragment
+            android:id="@+id/loginFragment"
+            android:name="pk.fasaldoctor.app.presentation.auth.LoginFragment"
+            android:label="@string/title_login"
+            tools:layout="@layout/fragment_login">
+
+            <action
+                android:id="@+id/action_login_to_register"
+                app:destination="@id/registerFragment"
+                app:enterAnim="@anim/slide_in_end"
+                app:exitAnim="@anim/fade_out_short"
+                app:popEnterAnim="@anim/fade_in_short"
+                app:popExitAnim="@anim/slide_out_end" />
+
+            <action
+                android:id="@+id/action_login_to_forgot_password"
+                app:destination="@id/forgotPasswordFragment"
+                app:enterAnim="@anim/slide_in_end"
+                app:exitAnim="@anim/fade_out_short"
+                app:popEnterAnim="@anim/fade_in_short"
+                app:popExitAnim="@anim/slide_out_end" />
+        </fragment>
+
+        <fragment
+            android:id="@+id/registerFragment"
+            android:name="pk.fasaldoctor.app.presentation.auth.RegisterFragment"
+            android:label="@string/title_register"
+            tools:layout="@layout/fragment_register" />
+
+        <fragment
+            android:id="@+id/forgotPasswordFragment"
+            android:name="pk.fasaldoctor.app.presentation.auth.ForgotPasswordFragment"
+            android:label="@string/title_forgot_password"
+            tools:layout="@layout/fragment_forgot_password" />
+    </navigation>
+
+    <!-- Sign-out: clears every screen; sign-in becomes the root. -->
+    <action
+        android:id="@+id/action_global_to_auth"
+        app:destination="@id/auth_graph"
+        app:enterAnim="@anim/fade_in"
+        app:exitAnim="@anim/fade_out"
+        app:popUpTo="@id/nav_graph"
+        app:popUpToInclusive="true" />
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="pk.fasaldoctor.app.presentation.home.HomeFragment"
+        android:label="@string/title_home"
+        tools:layout="@layout/fragment_home">
+
+        <action
+            android:id="@+id/action_home_to_result"
+            app:destination="@id/resultFragment"
+            app:enterAnim="@anim/slide_in_end"
+            app:exitAnim="@anim/fade_out_short"
+            app:popEnterAnim="@anim/fade_in_short"
+            app:popExitAnim="@anim/slide_out_end" />
+
+        <action
+            android:id="@+id/action_home_to_outbreak_map"
+            app:destination="@id/outbreakMapFragment"
+            app:enterAnim="@anim/slide_in_end"
+            app:exitAnim="@anim/fade_out_short"
+            app:popEnterAnim="@anim/fade_in_short"
+            app:popExitAnim="@anim/slide_out_end" />
+    </fragment>
+
+    <!-- Outbreak map (no bottom bar). -->
+    <fragment
+        android:id="@+id/outbreakMapFragment"
+        android:name="pk.fasaldoctor.app.presentation.map.OutbreakMapFragment"
+        android:label="@string/title_outbreak_map"
+        tools:layout="@layout/fragment_outbreak_map" />
+
+    <fragment
+        android:id="@+id/scanFragment"
+        android:name="pk.fasaldoctor.app.presentation.scan.ScanFragment"
+        android:label="@string/title_scan"
+        tools:layout="@layout/fragment_scan">
+
+        <action
+            android:id="@+id/action_scan_to_result"
+            app:destination="@id/resultFragment"
+            app:enterAnim="@anim/slide_in_end"
+            app:exitAnim="@anim/fade_out_short"
+            app:popEnterAnim="@anim/fade_in_short"
+            app:popExitAnim="@anim/slide_out_end" />
+    </fragment>
+
+    <!-- Shared result screen. Only the scan id is passed; the screen loads the scan itself. -->
+    <fragment
+        android:id="@+id/resultFragment"
+        android:name="pk.fasaldoctor.app.presentation.result.ResultFragment"
+        android:label="@string/title_result"
+        tools:layout="@layout/fragment_result">
+
+        <argument
+            android:name="scanId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/historyFragment"
+        android:name="pk.fasaldoctor.app.presentation.history.HistoryFragment"
+        android:label="@string/title_history"
+        tools:layout="@layout/fragment_history">
+
+        <action
+            android:id="@+id/action_history_to_result"
+            app:destination="@id/resultFragment"
+            app:enterAnim="@anim/slide_in_end"
+            app:exitAnim="@anim/fade_out_short"
+            app:popEnterAnim="@anim/fade_in_short"
+            app:popExitAnim="@anim/slide_out_end" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/assistantFragment"
+        android:name="pk.fasaldoctor.app.presentation.assistant.AssistantFragment"
+        android:label="@string/title_assistant"
+        tools:layout="@layout/fragment_assistant" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="pk.fasaldoctor.app.presentation.profile.ProfileFragment"
+        android:label="@string/title_profile"
+        tools:layout="@layout/fragment_profile">
+
+        <!-- A guest saves their account (Google or email); sign-in pops back here afterwards. -->
+        <action
+            android:id="@+id/action_profile_to_auth"
+            app:destination="@id/auth_graph"
+            app:enterAnim="@anim/slide_in_end"
+            app:exitAnim="@anim/fade_out_short"
+            app:popEnterAnim="@anim/fade_in_short"
+            app:popExitAnim="@anim/slide_out_end" />
+
+        <action
+            android:id="@+id/action_profile_to_settings"
+            app:destination="@id/settingsFragment"
+            app:enterAnim="@anim/slide_in_end"
+            app:exitAnim="@anim/fade_out_short"
+            app:popEnterAnim="@anim/fade_in_short"
+            app:popExitAnim="@anim/slide_out_end" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="pk.fasaldoctor.app.presentation.settings.SettingsFragment"
+        android:label="@string/title_settings"
+        tools:layout="@layout/fragment_settings" />
+
+</navigation>

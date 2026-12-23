@@ -1,0 +1,183 @@
+source,folder,class_or_status,images
+wheat_kushagra,data/test/aphid_test,UNMAPPED,50
+wheat_kushagra,data/test/black_rust_test,UNMAPPED,50
+wheat_kushagra,data/test/blast_test,UNMAPPED,50
+wheat_kushagra,data/test/brown_rust_test,wheat_brown_rust,50
+wheat_kushagra,data/test/common_root_rot_test,UNMAPPED,50
+wheat_kushagra,data/test/fusarium_head_blight_test,UNMAPPED,50
+wheat_kushagra,data/test/healthy_test,wheat_healthy,50
+wheat_kushagra,data/test/leaf_blight_test,UNMAPPED,50
+wheat_kushagra,data/test/mildew_test,UNMAPPED,50
+wheat_kushagra,data/test/mite_test,UNMAPPED,50
+wheat_kushagra,data/test/septoria_test,UNMAPPED,50
+wheat_kushagra,data/test/smut_test,UNMAPPED,50
+wheat_kushagra,data/test/stem_fly_test,UNMAPPED,50
+wheat_kushagra,data/test/tan_spot_test,UNMAPPED,50
+wheat_kushagra,data/test/yellow_rust_test,wheat_yellow_rust,50
+wheat_kushagra,data/train/Aphid,UNMAPPED,903
+wheat_kushagra,data/train/Black Rust,UNMAPPED,576
+wheat_kushagra,data/train/Blast,UNMAPPED,647
+wheat_kushagra,data/train/Brown Rust,wheat_brown_rust,1271
+wheat_kushagra,data/train/Common Root Rot,UNMAPPED,614
+wheat_kushagra,data/train/Fusarium Head Blight,UNMAPPED,611
+wheat_kushagra,data/train/Healthy,wheat_healthy,1000
+wheat_kushagra,data/train/Leaf Blight,UNMAPPED,842
+wheat_kushagra,data/train/Mildew,UNMAPPED,1081
+wheat_kushagra,data/train/Mite,UNMAPPED,800
+wheat_kushagra,data/train/Septoria,UNMAPPED,1144
+wheat_kushagra,data/train/Smut,UNMAPPED,1310
+wheat_kushagra,data/train/Stem fly,UNMAPPED,234
+wheat_kushagra,data/train/Tan spot,UNMAPPED,770
+wheat_kushagra,data/train/Yellow Rust,wheat_yellow_rust,1301
+wheat_kushagra,data/valid/aphid_valid,UNMAPPED,20
+wheat_kushagra,data/valid/black_rust_valid,UNMAPPED,20
+wheat_kushagra,data/valid/blast_test_valid,UNMAPPED,20
+wheat_kushagra,data/valid/brown_rust_valid,wheat_brown_rust,20
+wheat_kushagra,data/valid/common_root_rot_valid,UNMAPPED,20
+wheat_kushagra,data/valid/fusarium_head_blight_valid,UNMAPPED,20
+wheat_kushagra,data/valid/healthy_valid,wheat_healthy,20
+wheat_kushagra,data/valid/leaf_blight_valid,UNMAPPED,20
+wheat_kushagra,data/valid/mildew_valid,UNMAPPED,20
+wheat_kushagra,data/valid/mite_valid,UNMAPPED,20
+wheat_kushagra,data/valid/septoria_valid,UNMAPPED,20
+wheat_kushagra,data/valid/smut_valid,UNMAPPED,20
+wheat_kushagra,data/valid/stem_fly_valid,UNMAPPED,20
+wheat_kushagra,data/valid/tan_spot_valid,UNMAPPED,20
+wheat_kushagra,data/valid/yellow_rust_valid,wheat_yellow_rust,20
+wheat_cgiar,test/test,UNMAPPED,610
+wheat_cgiar,train/train/healthy_wheat,wheat_healthy,142
+wheat_cgiar,train/train/leaf_rust,wheat_brown_rust,357
+wheat_cgiar,train/train/stem_rust,skipped by rule,376
+wheat_yr19,RAW/RAW/0,wheat_healthy,205
+wheat_yr19,RAW/RAW/MR,skipped by rule,564
+wheat_yr19,RAW/RAW/MRMS,skipped by rule,1135
+wheat_yr19,RAW/RAW/MS,wheat_yellow_rust,1795
+wheat_yr19,RAW/RAW/R,skipped by rule,361
+wheat_yr19,RAW/RAW/S,wheat_yellow_rust,1361
+wheat_yr19,YELLOW-RUST-19/YELLOW-RUST-19/0,wheat_healthy,2500
+wheat_yr19,YELLOW-RUST-19/YELLOW-RUST-19/MR,skipped by rule,2500
+wheat_yr19,YELLOW-RUST-19/YELLOW-RUST-19/MRMS,skipped by rule,2500
+wheat_yr19,YELLOW-RUST-19/YELLOW-RUST-19/MS,wheat_yellow_rust,2500
+wheat_yr19,YELLOW-RUST-19/YELLOW-RUST-19/R,skipped by rule,2500
+wheat_yr19,YELLOW-RUST-19/YELLOW-RUST-19/S,wheat_yellow_rust,2500
+cotton_noon,cotton/bacterial_blight,cotton_bacterial_blight,448
+cotton_noon,cotton/curl_virus,cotton_leaf_curl,417
+cotton_noon,cotton/fussarium_wilt,skipped by rule,419
+cotton_noon,cotton/healthy,cotton_healthy,426
+cotton_janmejay,Cotton Disease/test/diseased cotton leaf,skipped by rule,25
+cotton_janmejay,Cotton Disease/test/diseased cotton plant,skipped by rule,28
+cotton_janmejay,Cotton Disease/test/fresh cotton leaf,cotton_healthy,26
+cotton_janmejay,Cotton Disease/test/fresh cotton plant,skipped by rule,27
+cotton_janmejay,Cotton Disease/train/diseased cotton leaf,skipped by rule,288
+cotton_janmejay,Cotton Disease/train/diseased cotton plant,skipped by rule,815
+cotton_janmejay,Cotton Disease/train/fresh cotton leaf,cotton_healthy,427
+cotton_janmejay,Cotton Disease/train/fresh cotton plant,skipped by rule,421
+cotton_janmejay,Cotton Disease/val/diseased cotton leaf,skipped by rule,43
+cotton_janmejay,Cotton Disease/val/diseased cotton plant,skipped by rule,78
+cotton_janmejay,Cotton Disease/val/fresh cotton leaf,cotton_healthy,66
+cotton_janmejay,Cotton Disease/val/fresh cotton plant,skipped by rule,66
+cotton_sarcld,SAR-CLD-2024 A Comprehensive Dataset for Cotton Leaf Disease Detection/Augmented Dataset/Augmented Dataset/Bacterial Blight,ignored (augmented copy),1000
+cotton_sarcld,SAR-CLD-2024 A Comprehensive Dataset for Cotton Leaf Disease Detection/Augmented Dataset/Augmented Dataset/Curl Virus,ignored (augmented copy),1000
+cotton_sarcld,SAR-CLD-2024 A Comprehensive Dataset for Cotton Leaf Disease Detection/Augmented Dataset/Augmented Dataset/Healthy Leaf,ignored (augmented copy),1000
+cotton_sarcld,SAR-CLD-2024 A Comprehensive Dataset for Cotton Leaf Disease Detection/Augmented Dataset/Augmented Dataset/Herbicide Growth Damage,ignored (augmented copy),1000
+cotton_sarcld,SAR-CLD-2024 A Comprehensive Dataset for Cotton Leaf Disease Detection/Augmented Dataset/Augmented Dataset/Leaf Hopper Jassids,ignored (augmented copy),1000
+cotton_sarcld,SAR-CLD-2024 A Comprehensive Dataset for Cotton Leaf Disease Detection/Augmented Dataset/Augmented Dataset/Leaf Redding,ignored (augmented copy),1000
+cotton_sarcld,SAR-CLD-2024 A Comprehensive Dataset for Cotton Leaf Disease Detection/Augmented Dataset/Augmented Dataset/Leaf Variegation,ignored (augmented copy),1000
+cotton_sarcld,SAR-CLD-2024 A Comprehensive Dataset for Cotton Leaf Disease Detection/Original Dataset/Original Dataset/Bacterial Blight,cotton_bacterial_blight,250
+cotton_sarcld,SAR-CLD-2024 A Comprehensive Dataset for Cotton Leaf Disease Detection/Original Dataset/Original Dataset/Curl Virus,cotton_leaf_curl,431
+cotton_sarcld,SAR-CLD-2024 A Comprehensive Dataset for Cotton Leaf Disease Detection/Original Dataset/Original Dataset/Healthy Leaf,cotton_healthy,257
+cotton_sarcld,SAR-CLD-2024 A Comprehensive Dataset for Cotton Leaf Disease Detection/Original Dataset/Original Dataset/Herbicide Growth Damage,skipped by rule,280
+cotton_sarcld,SAR-CLD-2024 A Comprehensive Dataset for Cotton Leaf Disease Detection/Original Dataset/Original Dataset/Leaf Hopper Jassids,skipped by rule,225
+cotton_sarcld,SAR-CLD-2024 A Comprehensive Dataset for Cotton Leaf Disease Detection/Original Dataset/Original Dataset/Leaf Redding,skipped by rule,578
+cotton_sarcld,SAR-CLD-2024 A Comprehensive Dataset for Cotton Leaf Disease Detection/Original Dataset/Original Dataset/Leaf Variegation,skipped by rule,116
+unk_plantvillage,PlantVillage/Pepper__bell___Bacterial_spot,unknown,997
+unk_plantvillage,PlantVillage/Pepper__bell___healthy,unknown,1478
+unk_plantvillage,PlantVillage/Potato___Early_blight,unknown,1000
+unk_plantvillage,PlantVillage/Potato___Late_blight,unknown,1000
+unk_plantvillage,PlantVillage/Potato___healthy,unknown,152
+unk_plantvillage,PlantVillage/Tomato_Bacterial_spot,unknown,2127
+unk_plantvillage,PlantVillage/Tomato_Early_blight,unknown,1000
+unk_plantvillage,PlantVillage/Tomato_Late_blight,unknown,1909
+unk_plantvillage,PlantVillage/Tomato_Leaf_Mold,unknown,952
+unk_plantvillage,PlantVillage/Tomato_Septoria_leaf_spot,unknown,1771
+unk_plantvillage,PlantVillage/Tomato_Spider_mites_Two_spotted_spider_mite,unknown,1676
+unk_plantvillage,PlantVillage/Tomato__Target_Spot,unknown,1404
+unk_plantvillage,PlantVillage/Tomato__Tomato_YellowLeaf__Curl_Virus,unknown,3208
+unk_plantvillage,PlantVillage/Tomato__Tomato_mosaic_virus,unknown,373
+unk_plantvillage,PlantVillage/Tomato_healthy,unknown,1591
+unk_plantvillage,plantvillage/PlantVillage/Pepper__bell___Bacterial_spot,unknown,997
+unk_plantvillage,plantvillage/PlantVillage/Pepper__bell___healthy,unknown,1478
+unk_plantvillage,plantvillage/PlantVillage/Potato___Early_blight,unknown,1000
+unk_plantvillage,plantvillage/PlantVillage/Potato___Late_blight,unknown,1000
+unk_plantvillage,plantvillage/PlantVillage/Potato___healthy,unknown,152
+unk_plantvillage,plantvillage/PlantVillage/Tomato_Bacterial_spot,unknown,2127
+unk_plantvillage,plantvillage/PlantVillage/Tomato_Early_blight,unknown,1000
+unk_plantvillage,plantvillage/PlantVillage/Tomato_Late_blight,unknown,1909
+unk_plantvillage,plantvillage/PlantVillage/Tomato_Leaf_Mold,unknown,952
+unk_plantvillage,plantvillage/PlantVillage/Tomato_Septoria_leaf_spot,unknown,1771
+unk_plantvillage,plantvillage/PlantVillage/Tomato_Spider_mites_Two_spotted_spider_mite,unknown,1676
+unk_plantvillage,plantvillage/PlantVillage/Tomato__Target_Spot,unknown,1404
+unk_plantvillage,plantvillage/PlantVillage/Tomato__Tomato_YellowLeaf__Curl_Virus,unknown,3208
+unk_plantvillage,plantvillage/PlantVillage/Tomato__Tomato_mosaic_virus,unknown,373
+unk_plantvillage,plantvillage/PlantVillage/Tomato_healthy,unknown,1591
+unk_natural,data/natural_images/airplane,unknown,727
+unk_natural,data/natural_images/car,unknown,968
+unk_natural,data/natural_images/cat,unknown,885
+unk_natural,data/natural_images/dog,unknown,702
+unk_natural,data/natural_images/flower,unknown,843
+unk_natural,data/natural_images/fruit,unknown,1000
+unk_natural,data/natural_images/motorbike,unknown,788
+unk_natural,data/natural_images/person,unknown,986
+unk_natural,natural_images/airplane,unknown,727
+unk_natural,natural_images/car,unknown,968
+unk_natural,natural_images/cat,unknown,885
+unk_natural,natural_images/dog,unknown,702
+unk_natural,natural_images/flower,unknown,843
+unk_natural,natural_images/fruit,unknown,1000
+unk_natural,natural_images/motorbike,unknown,788
+unk_natural,natural_images/person,unknown,986
+wheat_getch,wheat_leaf/Healthy,wheat_healthy,102
+wheat_getch,wheat_leaf/septoria,skipped by rule,97
+wheat_getch,wheat_leaf/stripe_rust,wheat_yellow_rust,208
+cotton_dhamur,5 Black and white/5 Black and white/Aphids,skipped by rule,800
+cotton_dhamur,5 Black and white/5 Black and white/Army worm,skipped by rule,800
+cotton_dhamur,5 Black and white/5 Black and white/Bacterial blight,cotton_bacterial_blight,800
+cotton_dhamur,5 Black and white/5 Black and white/Healthy,cotton_healthy,800
+cotton_dhamur,5 Black and white/5 Black and white/Powdery mildew,skipped by rule,800
+cotton_dhamur,5 Black and white/5 Black and white/Target spot,skipped by rule,788
+cotton_dhamur,Cotton leaves/40 Images/Aphids,skipped by rule,800
+cotton_dhamur,Cotton leaves/40 Images/Army worm,skipped by rule,800
+cotton_dhamur,Cotton leaves/40 Images/Bacterial blight,cotton_bacterial_blight,800
+cotton_dhamur,Cotton leaves/40 Images/Healthy,cotton_healthy,800
+cotton_dhamur,Cotton leaves/40 Images/Powdery mildew,skipped by rule,800
+cotton_dhamur,Cotton leaves/40 Images/Target spot,skipped by rule,788
+cotton_dhamur,Cotton plant disease/Cotton plant disease/Aphids edited,skipped by rule,39
+cotton_dhamur,Cotton plant disease/Cotton plant disease/Army worm edited,skipped by rule,40
+cotton_dhamur,Cotton plant disease/Cotton plant disease/Bacterial Blight edited,cotton_bacterial_blight,40
+cotton_dhamur,Cotton plant disease/Cotton plant disease/Healthy leaf edited,cotton_healthy,39
+cotton_dhamur,Cotton plant disease/Cotton plant disease/Powdery Mildew Edited,skipped by rule,38
+cotton_dhamur,Cotton plant disease/Cotton plant disease/Target spot edited,skipped by rule,41
+cotton_dhamur,HOG brighter/4 HOG brighter/Aphids,skipped by rule,800
+cotton_dhamur,HOG brighter/4 HOG brighter/Army worm,skipped by rule,800
+cotton_dhamur,HOG brighter/4 HOG brighter/Bacterial blight,cotton_bacterial_blight,800
+cotton_dhamur,HOG brighter/4 HOG brighter/Healthy,cotton_healthy,800
+cotton_dhamur,HOG brighter/4 HOG brighter/Powdery mildew,skipped by rule,800
+cotton_dhamur,HOG brighter/4 HOG brighter/Target spot,skipped by rule,788
+cotton_dhamur,HOG_data/3 HOG/Aphids,skipped by rule,800
+cotton_dhamur,HOG_data/3 HOG/Army worm,skipped by rule,800
+cotton_dhamur,HOG_data/3 HOG/Bacterial blight,cotton_bacterial_blight,800
+cotton_dhamur,HOG_data/3 HOG/Healthy,cotton_healthy,800
+cotton_dhamur,HOG_data/3 HOG/Powdery mildew,skipped by rule,800
+cotton_dhamur,HOG_data/3 HOG/Target spot,skipped by rule,788
+cotton_dhamur,Main dataset-20230209T170929Z-001/Main dataset/Aphids,skipped by rule,520
+cotton_dhamur,Main dataset-20230209T170929Z-001/Main dataset/Army worm,skipped by rule,520
+cotton_dhamur,Main dataset-20230209T170929Z-001/Main dataset/Bacterial Blight,cotton_bacterial_blight,520
+cotton_dhamur,Main dataset-20230209T170929Z-001/Main dataset/Healthy,cotton_healthy,520
+cotton_dhamur,Main dataset-20230209T170929Z-001/Main dataset/Powdery Mildew,skipped by rule,520
+cotton_dhamur,Main dataset-20230209T170929Z-001/Main dataset/Target spot,skipped by rule,518
+cotton_dhamur,Main dataset-20230209T191052Z-001/Main dataset/Aphids,skipped by rule,600
+cotton_dhamur,Main dataset-20230209T191052Z-001/Main dataset/Army worm,skipped by rule,600
+cotton_dhamur,Main dataset-20230209T191052Z-001/Main dataset/Bacterial Blight,cotton_bacterial_blight,600
+cotton_dhamur,Main dataset-20230209T191052Z-001/Main dataset/Healthy,cotton_healthy,600
+cotton_dhamur,Main dataset-20230209T191052Z-001/Main dataset/Powdery Mildew,skipped by rule,600
+cotton_dhamur,Main dataset-20230209T191052Z-001/Main dataset/Target spot,skipped by rule,601

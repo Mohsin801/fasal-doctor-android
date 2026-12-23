@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One farming tip on Home: tonal icon and text. -->
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Widget.FasalDoctor.ResultCard"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/card_gap">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:baselineAligned="false"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="@dimen/card_padding">
+
+        <FrameLayout
+            android:layout_width="@dimen/list_item_icon_container"
+            android:layout_height="@dimen/list_item_icon_container"
+            android:background="@drawable/bg_circle"
+            android:backgroundTint="?attr/colorSecondaryContainer"
+            android:importantForAccessibility="noHideDescendants">
+
+            <ImageView
+                android:id="@+id/tip_icon"
+                android:layout_width="@dimen/list_item_icon"
+                android:layout_height="@dimen/list_item_icon"
+                android:layout_gravity="center"
+                app:tint="?attr/colorOnSecondaryContainer"
+                tools:ignore="ContentDescription"
+                tools:src="@drawable/ic_wb_sunny" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/tip_text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/list_item_icon_gap"
+            android:layout_weight="1"
+            android:textAlignment="viewStart"
+            android:textAppearance="?attr/textAppearanceBodyMedium"
+            android:textColor="?attr/colorOnSurface"
+            tools:text="@string/tip_rust_season" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

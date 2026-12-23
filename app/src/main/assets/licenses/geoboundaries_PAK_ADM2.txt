@@ -1,0 +1,27 @@
+District boundaries in pk_districts.geojson
+===========================================
+
+Source:   geoBoundaries, gbOpen, Pakistan (PAK), ADM2 "Districts", simplified geometry
+          https://www.geoboundaries.org
+          https://github.com/wmgeolab/geoBoundaries (releaseData/gbOpen/PAK/ADM2/)
+          boundaryID PAK-ADM2-60131773, boundaryYear 2019, 126 districts
+Licence:  boundaryLicense "Public Domain" (source data: Wikipedia,
+          https://commons.wikimedia.org/wiki/File:Districts_and_tehsils_of_Pakistan.png).
+          geoBoundaries' own derivative works are released under
+          Creative Commons Attribution 4.0 International (CC BY 4.0),
+          https://creativecommons.org/licenses/by/4.0/ - attribution is required.
+
+Citation (academic use):
+  Runfola D, Anderson A, Baier H, Crittenden M, Dowker E, Fuhrig S, et al. (2020)
+  geoBoundaries: A global database of political administrative boundaries.
+  PLoS ONE 15(4): e0231866. https://doi.org/10.1371/journal.pone.0231866
+
+Changes made for Fasal Doctor (tools/geo/prepare_districts.py):
+  - kept only a code (PK001-PK126), the English name, an Urdu name and the province
+    (province joined from geoBoundaries PAK ADM1);
+  - coordinates rounded to 4 decimals;
+  - "Sheikhpura" spelled "Sheikhupura";
+  - Urdu names added by hand.
+
+Map tiles and map data: (c) OpenStreetMap contributors, Open Database License (ODbL),
+https://www.openstreetmap.org/copyright

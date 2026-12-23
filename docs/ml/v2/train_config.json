@@ -1,0 +1,186 @@
+{
+  "data": "/content/work/data",
+  "out": "/content/drive/MyDrive/FasalDoctor-ML/outputs/run_20261128",
+  "batch": 32,
+  "epochs_frozen": 10,
+  "epochs_finetune": 25,
+  "lr": 0.001,
+  "fine_tune_fraction": 0.3,
+  "label_smoothing": 0.1,
+  "dropout": 0.3,
+  "patience": 5,
+  "source_balance": 0.5,
+  "classes": [
+    "wheat_healthy",
+    "wheat_brown_rust",
+    "wheat_yellow_rust",
+    "cotton_healthy",
+    "cotton_leaf_curl",
+    "cotton_bacterial_blight",
+    "unknown"
+  ],
+  "img_size": 224,
+  "backbone": "MobileNetV3Large (ImageNet)",
+  "train_counts": {
+    "wheat_healthy": 1259,
+    "wheat_brown_rust": 1096,
+    "wheat_yellow_rust": 1260,
+    "cotton_healthy": 455,
+    "cotton_leaf_curl": 122,
+    "cotton_bacterial_blight": 86,
+    "unknown": 1303
+  },
+  "class_weights": {
+    "wheat_healthy": 0.6333,
+    "wheat_brown_rust": 0.7275,
+    "wheat_yellow_rust": 0.6328,
+    "cotton_healthy": 1.7523,
+    "cotton_leaf_curl": 6.5351,
+    "cotton_bacterial_blight": 9.2708,
+    "unknown": 0.6119
+  },
+  "source_weights": {
+    "wheat_healthy": {
+      "wheat_cgiar": {
+        "n": 46,
+        "weight": 1.235
+      },
+      "wheat_getch": {
+        "n": 41,
+        "weight": 1.308
+      },
+      "wheat_jaya": {
+        "n": 227,
+        "weight": 0.556
+      },
+      "wheat_kushagra": {
+        "n": 339,
+        "weight": 0.455
+      },
+      "wheat_sabaunnisa": {
+        "n": 95,
+        "weight": 0.86
+      },
+      "wheat_yilikal": {
+        "n": 158,
+        "weight": 0.667
+      },
+      "wheat_yr19": {
+        "n": 117,
+        "weight": 0.775
+      },
+      "wheat_yr2223": {
+        "n": 236,
+        "weight": 0.545
+      }
+    },
+    "wheat_brown_rust": {
+      "wheat_cgiar": {
+        "n": 209,
+        "weight": 0.771
+      },
+      "wheat_jaya": {
+        "n": 92,
+        "weight": 1.163
+      },
+      "wheat_kushagra": {
+        "n": 438,
+        "weight": 0.533
+      },
+      "wheat_sabaunnisa": {
+        "n": 223,
+        "weight": 0.747
+      },
+      "wheat_yilikal": {
+        "n": 134,
+        "weight": 0.963
+      }
+    },
+    "wheat_yellow_rust": {
+      "wheat_getch": {
+        "n": 81,
+        "weight": 0.984
+      },
+      "wheat_jaya": {
+        "n": 168,
+        "weight": 0.683
+      },
+      "wheat_kushagra": {
+        "n": 445,
+        "weight": 0.42
+      },
+      "wheat_sabaunnisa": {
+        "n": 108,
+        "weight": 0.852
+      },
+      "wheat_yilikal": {
+        "n": 110,
+        "weight": 0.845
+      },
+      "wheat_yr19": {
+        "n": 122,
+        "weight": 0.802
+      },
+      "wheat_yr2223": {
+        "n": 226,
+        "weight": 0.589
+      }
+    },
+    "cotton_healthy": {
+      "cotton_janmejay": {
+        "n": 182,
+        "weight": 1.614
+      },
+      "cotton_noon": {
+        "n": 98,
+        "weight": 2.199
+      },
+      "cotton_sarcld": {
+        "n": 175,
+        "weight": 1.646
+      }
+    },
+    "cotton_leaf_curl": {
+      "cotton_noon": {
+        "n": 55,
+        "weight": 6.891
+      },
+      "cotton_sarcld": {
+        "n": 67,
+        "weight": 6.243
+      }
+    },
+    "cotton_bacterial_blight": {
+      "cotton_noon": {
+        "n": 39,
+        "weight": 9.745
+      },
+      "cotton_sarcld": {
+        "n": 47,
+        "weight": 8.877
+      }
+    },
+    "unknown": {
+      "synthetic": {
+        "n": 217,
+        "weight": 0.883
+      },
+      "unk_natural": {
+        "n": 490,
+        "weight": 0.588
+      },
+      "unk_plantvillage": {
+        "n": 596,
+        "weight": 0.533
+      }
+    }
+  },
+  "augmentation": "v2: random crop/zoom (25-100% area, aspect 0.7-1.4), flips, 90-degree rotations, free rotation +-25 deg (50%), brightness +-0.25, contrast and saturation 0.6-1.4, hue +-0.02 (kept small: hue separates yellow from brown rust), white-balance gains 0.88-1.12 (50%), gamma 0.7-1.4 (40%), Gaussian blur sigma 0.6-2.2 (35%), low resolution 72-168 px (25%), Gaussian noise (25%), JPEG quality 30-95 (50%), cut-out of one 1/8-1/4 side patch (25%)",
+  "stage1_epochs": 10,
+  "total_epochs": 26,
+  "best_val_macro_f1": 0.9754278063774109,
+  "minutes": 58.7,
+  "tensorflow": "2.21.0",
+  "keras": "3.13.2",
+  "gpu": "[PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]"
+}

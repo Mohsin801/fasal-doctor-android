@@ -1,0 +1,327 @@
+<resources>
+    <string name="app_name">فصل ڈاکٹر</string>
+
+    <!-- Bottom navigation (short labels) -->
+    <string name="tab_home">ہوم</string>
+    <string name="tab_scan">اسکین</string>
+    <string name="tab_history">ریکارڈ</string>
+    <string name="tab_assistant">مددگار</string>
+    <string name="tab_profile">پروفائل</string>
+
+    <!-- Toolbar titles -->
+    <string name="title_home">فصل ڈاکٹر</string>
+    <string name="title_scan">پتے کا معائنہ</string>
+    <string name="title_history">اسکین ریکارڈ</string>
+    <string name="title_assistant">زرعی مددگار</string>
+    <string name="title_profile">پروفائل</string>
+    <string name="title_settings">ترتیبات</string>
+    <string name="title_result">اسکین کا نتیجہ</string>
+
+    <!-- Common actions -->
+    <string name="action_cancel">منسوخ کریں</string>
+    <string name="cd_navigate_up">واپس</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">چھوڑیں</string>
+    <string name="onboarding_next">آگے</string>
+    <string name="onboarding_get_started">شروع کریں</string>
+    <string name="onboarding_choose_language">اپنی زبان منتخب کریں</string>
+    <string name="onboarding_welcome_title">فصل ڈاکٹر میں خوش آمدید</string>
+    <string name="onboarding_welcome_body">آپ کی فصل کا ڈاکٹر، آپ کی جیب میں۔ گندم اور کپاس کے پتوں کی بیماری چند سیکنڈ میں پہچانیں۔</string>
+    <string name="onboarding_scan_title">پتے کی تصویر لیں، فوری جواب پائیں</string>
+    <string name="onboarding_scan_body">گندم یا کپاس کے پتے کی تصویر لیں۔ بیماری کی پہچان آپ کے فون پر ہی ہوتی ہے، انٹرنیٹ کے بغیر بھی، اور آپ کی تصاویر فون سے باہر نہیں جاتیں۔</string>
+    <string name="onboarding_treat_title">علاج آپ کی زبان میں</string>
+    <string name="onboarding_treat_body">علاج کے مشورے اردو میں پڑھیں اور سنیں، ہر اسکین کا ریکارڈ رکھیں اور زرعی مددگار سے سوال پوچھیں۔</string>
+    <string name="onboarding_page_indicator">صفحہ %1$d از %2$d</string>
+
+    <!-- Settings -->
+    <string name="settings_section_general">عمومی</string>
+    <string name="settings_section_appearance">ظاہری شکل</string>
+    <string name="settings_section_about">ایپ کے بارے میں</string>
+    <string name="settings_language">زبان</string>
+    <string name="settings_theme">تھیم</string>
+    <string name="settings_version">ایپ ورژن</string>
+    <string name="theme_system">سسٹم کے مطابق</string>
+    <string name="theme_light">روشن</string>
+    <string name="theme_dark">تاریک</string>
+    <string name="dialog_theme_title">تھیم منتخب کریں</string>
+    <string name="dialog_language_title">زبان منتخب کریں</string>
+
+    <!-- Crops -->
+    <string name="crop_wheat">گندم</string>
+    <string name="crop_cotton">کپاس</string>
+
+    <!-- Scan -->
+    <string name="scan_crop_question">یہ پتا کس فصل کا ہے؟</string>
+    <string name="scan_guide_hint">ایک پتا فریم کے اندر رکھیں</string>
+    <string name="scan_capture">تصویر لیں</string>
+    <string name="scan_gallery">گیلری سے تصویر چنیں</string>
+    <string name="scan_flash_off">فلیش بند</string>
+    <string name="scan_flash_auto">فلیش خودکار</string>
+    <string name="scan_flash_on">فلیش آن</string>
+    <string name="scan_analyzing">پتے کا معائنہ ہو رہا ہے…</string>
+    <string name="scan_analyzing_body">یہ کام آپ کے فون پر ہی ہوتا ہے۔ انٹرنیٹ کی ضرورت نہیں۔</string>
+    <string name="scan_permission_title">کیمرے کی اجازت درکار ہے</string>
+    <string name="scan_permission_body">پتے کی تصویر لینے کے لیے کیمرے کی اجازت دیں۔ آپ گیلری سے بھی تصویر چن سکتے ہیں۔</string>
+    <string name="scan_permission_allow">کیمرے کی اجازت دیں</string>
+    <string name="scan_permission_settings">ایپ کی ترتیبات کھولیں</string>
+    <string name="scan_camera_unavailable">کیمرا شروع نہیں ہو سکا۔ آپ گیلری سے تصویر چن سکتے ہیں۔</string>
+    <string name="scan_capture_failed">تصویر نہیں لی جا سکی۔ دوبارہ کوشش کریں۔</string>
+    <string name="scan_image_failed">یہ تصویر نہیں کھل سکی۔ کوئی اور تصویر آزمائیں۔</string>
+
+    <!-- Retake bottom sheet -->
+    <string name="retake_title_not_recognised">یہ %1$s کا پتا نہیں لگتا</string>
+    <string name="retake_body_not_recognised">دیکھ لیں کہ اوپر درست فصل منتخب ہے، پھر ایک پتے کی قریب سے تصویر لیں۔</string>
+    <string name="retake_title_unsure">واضح جواب نہیں مل سکا</string>
+    <string name="retake_body_unsure">قابلِ اعتماد نتیجے کے لیے یہ تصویر کافی واضح نہیں۔ یہ مشورے عموماً مدد کرتے ہیں:</string>
+    <string name="retake_tips_title">اچھی تصویر کے لیے مشورے</string>
+    <string name="retake_tip_light">دن کی روشنی میں تصویر لیں۔ گہرے سائے اور تیز چمک سے بچیں۔</string>
+    <string name="retake_tip_fill">ایک ہی پتے کی تصویر لیں تاکہ وہ پورے فریم میں آ جائے۔</string>
+    <string name="retake_tip_focus">فون کو مضبوطی سے پکڑیں اور فوکس کے لیے پتے پر ٹیپ کریں۔</string>
+    <string name="retake_tip_crop">یقینی بنائیں کہ اوپر درست فصل منتخب ہے۔</string>
+    <string name="retake_action_retake">دوبارہ تصویر لیں</string>
+    <string name="retake_action_gallery">کوئی اور تصویر چنیں</string>
+
+    <!-- Result -->
+    <string name="result_likely">ممکنہ نتیجہ</string>
+    <string name="result_rust_likely">%1$s (غالباً %2$s)</string>
+    <string name="result_status_healthy">صحت مند</string>
+    <string name="result_status_disease">بیماری پائی گئی</string>
+    <string name="result_confidence">اعتماد</string>
+    <string name="result_confidence_caption">ایپ اس جواب کے بارے میں کتنی پُر یقین ہے</string>
+    <string name="result_section_symptoms">علامات</string>
+    <string name="result_section_signs_healthy">صحت مند پتے کی نشانیاں</string>
+    <string name="result_section_treatment">علاج</string>
+    <string name="result_section_prevention">بچاؤ</string>
+    <string name="result_section_care">فصل کو صحت مند رکھیں</string>
+    <string name="result_disclaimer_title">براہِ کرم نوٹ کریں</string>
+    <string name="result_disclaimer_body">یہ تصویر سے لگایا گیا خودکار اندازہ ہے، حتمی تشخیص نہیں۔ کوئی بھی دوا چھڑکنے سے پہلے اپنے علاقے کے محکمہ زراعت کے افسر سے تصدیق کریں اور دوا کے لیبل پر دی گئی ہدایات پر عمل کریں۔</string>
+    <string name="result_on_device">آپ کے فون پر جانچا گیا، انٹرنیٹ کے بغیر</string>
+    <string name="result_inference_time">ماڈل کا وقت: %1$d ملی سیکنڈ</string>
+    <string name="result_scan_again">ایک اور پتا اسکین کریں</string>
+    <string name="result_not_found_title">نتیجہ دستیاب نہیں</string>
+    <string name="result_not_found_body">یہ اسکین نہیں مل سکا۔ براہِ کرم پتا دوبارہ اسکین کریں۔</string>
+    <string name="result_content_missing">اس نتیجے کی تفصیل دستیاب نہیں۔</string>
+    <string name="cd_scan_photo">اسکین کیے گئے پتے کی تصویر</string>
+    <string name="cd_scan_photo_elsewhere">تصویر اس فون پر نہیں ہے۔ یہ اسی فون پر رہتی ہے جس سے اسکین کیا گیا تھا۔</string>
+
+    <!-- Voice output -->
+    <string name="voice_listen">سنیں</string>
+    <string name="voice_stop">روکیں</string>
+    <string name="voice_preparing">آواز تیار ہو رہی ہے…</string>
+    <string name="voice_disclaimer">یہ تصویر سے لگایا گیا اندازہ ہے۔ کوئی بھی دوا چھڑکنے سے پہلے اپنے مقامی زرعی افسر سے مشورہ کریں۔</string>
+    <string name="voice_playing_recording">اس فون میں اردو آواز انسٹال نہیں، اس لیے ریکارڈ شدہ پیغام چل رہا ہے۔</string>
+    <string name="voice_install">آواز انسٹال کریں</string>
+    <string name="voice_urdu_missing">اس فون میں اردو آواز انسٹال نہیں۔ اسے گوگل ٹیکسٹ ٹو اسپیچ سے مفت انسٹال کریں؛ یہ انٹرنیٹ کے بغیر چلتی ہے۔</string>
+    <string name="voice_unavailable">اس فون پر آواز دستیاب نہیں۔</string>
+    <string name="voice_install_failed">آواز کی ترتیبات نہیں کھل سکیں۔ گوگل ٹیکسٹ ٹو اسپیچ کی ترتیبات سے اردو آواز انسٹال کریں۔</string>
+
+    <!-- Home -->
+    <string name="home_greeting">السلام علیکم</string>
+    <string name="home_subtitle">اپنی گندم اور کپاس کی بیماری پہچانیں۔</string>
+    <string name="home_quick_scan_title">ابھی پتے کا معائنہ کریں</string>
+    <string name="home_quick_scan_body">گندم یا کپاس کے ایک پتے کی تصویر لیں۔ جواب چند سیکنڈ میں ملے گا، انٹرنیٹ کے بغیر بھی۔</string>
+    <string name="home_quick_scan_action">پتا اسکین کریں</string>
+    <string name="home_recent_title">حالیہ اسکین</string>
+    <string name="home_see_all">سب دیکھیں</string>
+    <string name="home_recent_empty">ابھی کوئی اسکین نہیں۔ آپ کے تازہ اسکین یہاں نظر آئیں گے۔</string>
+    <string name="home_map_title">بیماری کا نقشہ</string>
+    <string name="home_map_body">دیکھیں آپ کے ضلع میں کون سی بیماریاں پھیل رہی ہیں۔</string>
+    <string name="home_tips_title">کاشتکاری کے مشورے</string>
+    <string name="tip_rust_season">جنوری سے مارچ تک ہر ہفتے گندم کے کھیت کا معائنہ کریں، اس وقت کنگی سب سے تیزی سے پھیلتی ہے۔</string>
+    <string name="tip_whitefly">کپاس میں پتوں کے نیچے سفید مکھی دیکھیں۔ یہی پتہ مروڑ وائرس پھیلاتی ہے۔</string>
+    <string name="tip_fertiliser">متوازن کھاد ڈالیں؛ زیادہ نائٹروجن سے کنگی کا خطرہ بڑھتا ہے۔</string>
+    <string name="tip_photo">صاف نتیجے کے لیے دن کی روشنی میں ایک پتے کی تصویر لیں جو پورے فریم میں ہو۔</string>
+    <string name="tip_officer">کوئی بھی دوا چھڑکنے سے پہلے اپنے مقامی زرعی افسر سے مشورہ کریں۔</string>
+
+    <!-- History -->
+    <string name="history_filter_all">سب</string>
+    <string name="history_empty_title">ابھی کوئی اسکین نہیں</string>
+    <string name="history_empty_body">آپ کے اسکین اسی فون میں محفوظ ہوتے ہیں اور یہاں نظر آتے ہیں، انٹرنیٹ کے بغیر بھی۔</string>
+    <string name="history_empty_filtered_title">%1$s کا کوئی اسکین نہیں</string>
+    <string name="history_empty_filtered_body">اس فصل کے اسکین یہاں نظر آئیں گے۔</string>
+    <string name="history_deleted">اسکین حذف ہو گیا</string>
+    <string name="history_undo">واپس لائیں</string>
+    <string name="history_item_meta">%1$s · %2$s</string>
+    <string name="cd_delete_scan">حذف کریں</string>
+
+    <!-- Voice settings -->
+    <string name="settings_section_voice">آواز</string>
+    <string name="settings_speech_rate">بولنے کی رفتار</string>
+    <string name="speech_rate_slow">آہستہ</string>
+    <string name="speech_rate_normal">عام</string>
+    <string name="speech_rate_fast">تیز</string>
+    <string name="dialog_speech_rate_title">بولنے کی رفتار منتخب کریں</string>
+
+    <!-- Sign-in (Phase 5) -->
+    <string name="title_login">سائن ان</string>
+    <string name="title_register">نیا اکاؤنٹ</string>
+    <string name="title_forgot_password">پاس ورڈ بدلیں</string>
+    <string name="auth_welcome_title">فصل ڈاکٹر میں خوش آمدید</string>
+    <string name="auth_welcome_body">اپنا اسکین ریکارڈ محفوظ رکھنے کے لیے سائن ان کریں، یا مہمان کے طور پر جاری رکھیں اور بعد میں سائن ان کریں۔</string>
+    <string name="auth_upgrade_title">اپنا اکاؤنٹ محفوظ کریں</string>
+    <string name="auth_upgrade_body">گوگل یا ای میل سے سائن ان کریں۔ اس فون پر آپ کے اسکین آپ کے پاس ہی رہیں گے۔</string>
+    <string name="auth_google">گوگل کے ساتھ جاری رکھیں</string>
+    <string name="auth_or">یا</string>
+    <string name="auth_email">ای میل</string>
+    <string name="auth_password">پاس ورڈ</string>
+    <string name="auth_name">آپ کا نام</string>
+    <string name="auth_forgot_password">پاس ورڈ بھول گئے؟</string>
+    <string name="auth_sign_in">سائن ان کریں</string>
+    <string name="auth_create_account">نئے ہیں؟ اکاؤنٹ بنائیں</string>
+    <string name="auth_guest">مہمان کے طور پر جاری رکھیں</string>
+    <string name="auth_guest_caption">اکاؤنٹ کے بغیر ایپ استعمال کریں۔ بعد میں اپنے اسکین کسی اکاؤنٹ میں محفوظ کر سکتے ہیں۔</string>
+    <string name="auth_internet_note">پہلی بار سائن ان کے لیے انٹرنیٹ چاہیے۔ اس کے بعد ایپ انٹرنیٹ کے بغیر بھی چلتی ہے۔</string>
+    <string name="auth_register_title">اپنا اکاؤنٹ بنائیں</string>
+    <string name="auth_register_body">یہ مفت ہے۔ آپ کا ای میل پتہ تصدیق کرنے کے لیے ہم آپ کو ایک ای میل بھیجیں گے۔</string>
+    <string name="auth_register_upgrade_body">یہ مفت ہے۔ اس فون پر آپ کے اسکین نئے اکاؤنٹ میں ہی رہیں گے۔</string>
+    <string name="auth_password_helper">کم از کم 6 حروف</string>
+    <string name="auth_create_account_action">اکاؤنٹ بنائیں</string>
+    <string name="auth_have_account">پہلے سے اکاؤنٹ ہے؟ سائن ان کریں</string>
+    <string name="auth_forgot_title">پاس ورڈ بھول گئے؟</string>
+    <string name="auth_forgot_body">اپنے اکاؤنٹ کا ای میل لکھیں۔ ہم نیا پاس ورڈ بنانے کے لیے ایک لنک بھیجیں گے۔</string>
+    <string name="auth_send_reset">لنک بھیجیں</string>
+    <string name="auth_reset_sent_title">اپنی ای میل دیکھیں</string>
+    <string name="auth_reset_sent_body">اگر %1$s کا اکاؤنٹ موجود ہے تو پاس ورڈ بدلنے کا لنک بھیج دیا گیا ہے۔ اسپام فولڈر بھی دیکھ لیں۔</string>
+    <string name="auth_back_to_sign_in">واپس سائن ان پر جائیں</string>
+    <string name="auth_error_empty">یہ خانہ بھریں</string>
+    <string name="auth_error_email">درست ای میل لکھیں</string>
+    <string name="auth_error_password_short">کم از کم 6 حروف لکھیں</string>
+    <string name="auth_error_invalid_credentials">ای میل یا پاس ورڈ درست نہیں</string>
+    <string name="auth_error_email_in_use">اس ای میل کا اکاؤنٹ پہلے سے موجود ہے۔ سائن ان کریں۔</string>
+    <string name="auth_error_weak_password">یہ پاس ورڈ کمزور ہے۔ کم از کم 6 حروف استعمال کریں۔</string>
+    <string name="auth_error_network">انٹرنیٹ نہیں ہے۔ انٹرنیٹ چلا کر دوبارہ کوشش کریں۔</string>
+    <string name="auth_error_too_many">بہت زیادہ کوششیں ہو گئیں۔ چند منٹ بعد دوبارہ کوشش کریں۔</string>
+    <string name="auth_error_disabled">یہ اکاؤنٹ بند کر دیا گیا ہے۔</string>
+    <string name="auth_error_no_google_account">اس فون پر کوئی گوگل اکاؤنٹ نہیں ملا۔ فون کی ترتیبات میں اکاؤنٹ شامل کریں یا ای میل استعمال کریں۔</string>
+    <string name="auth_error_unknown">کچھ غلط ہو گیا۔ دوبارہ کوشش کریں۔</string>
+    <string name="auth_upgraded">اکاؤنٹ محفوظ ہو گیا۔ آپ کے اسکین محفوظ ہیں۔</string>
+    <string name="auth_switched_account">آپ اپنے پرانے اکاؤنٹ میں سائن ان ہو گئے۔ اس فون کے اسکین اس میں شامل کر دیے گئے۔</string>
+
+    <!-- Profile (Phase 5) -->
+    <string name="profile_guest_name">مہمان کسان</string>
+    <string name="profile_provider_guest">مہمان اکاؤنٹ</string>
+    <string name="profile_provider_google">گوگل اکاؤنٹ</string>
+    <string name="profile_provider_email">ای میل اکاؤنٹ</string>
+    <string name="profile_upgrade_title">اپنے اسکین محفوظ کریں</string>
+    <string name="profile_upgrade_body">آپ مہمان اکاؤنٹ استعمال کر رہے ہیں۔ گوگل یا ای میل سے سائن ان کریں تاکہ آپ کا اسکین ریکارڈ کبھی ضائع نہ ہو۔</string>
+    <string name="profile_upgrade_action">اکاؤنٹ محفوظ کریں</string>
+    <string name="profile_verify_title">اپنا ای میل تصدیق کریں</string>
+    <string name="profile_verify_body">ہم نے %1$s پر ایک لنک بھیجا ہے۔ اس پر ٹیپ کریں، پھر یہاں واپس آئیں۔</string>
+    <string name="profile_verify_resend">دوبارہ بھیجیں</string>
+    <string name="profile_verify_done">میں نے تصدیق کر دی</string>
+    <string name="profile_verify_sent">ای میل بھیج دی گئی۔ ان باکس اور اسپام فولڈر دیکھیں۔</string>
+    <string name="profile_verify_pending">ابھی تصدیق نہیں ہوئی۔ پہلے ای میل میں دیے گئے لنک پر ٹیپ کریں۔</string>
+    <string name="profile_verified">ای میل کی تصدیق ہو گئی۔ شکریہ!</string>
+    <string name="profile_section_account">اکاؤنٹ</string>
+    <string name="profile_section_app">ایپ</string>
+    <string name="profile_settings_summary">زبان، تھیم اور آواز</string>
+    <string name="profile_sign_out">سائن آؤٹ</string>
+    <string name="dialog_sign_out_title">سائن آؤٹ کریں؟</string>
+    <string name="dialog_sign_out_body">آپ کے اسکین اس فون پر محفوظ رہیں گے۔ دوبارہ سائن ان کر کے انہیں دیکھ سکتے ہیں۔</string>
+    <string name="dialog_sign_out_guest_body">آپ مہمان ہیں۔ سائن آؤٹ کے بعد یہ مہمان اکاؤنٹ دوبارہ نہیں کھلے گا اور اس کا اسکین ریکارڈ نظر نہیں آئے گا۔ اسے رکھنے کے لیے پہلے اکاؤنٹ محفوظ کریں۔</string>
+    <!-- Outbreak map (Phase 7) -->
+    <string name="title_outbreak_map">بیماری کا نقشہ</string>
+    <string name="home_map_action">نقشہ کھولیں</string>
+    <string name="action_refresh">تازہ کریں</string>
+    <string name="action_retry">دوبارہ کوشش کریں</string>
+    <string name="action_change">تبدیل کریں</string>
+    <string name="action_set_district">ضلع چنیں</string>
+    <string name="action_close">بند کریں</string>
+    <string name="map_my_district">آپ کا ضلع: %1$s</string>
+    <string name="map_my_district_none">اپنا ضلع چنیں تاکہ آپ کے اسکین نقشے میں شامل ہوں۔</string>
+    <string name="map_filter_all">تمام بیماریاں</string>
+    <string name="disease_short_brown_rust">بھوری کنگی</string>
+    <string name="disease_short_yellow_rust">پیلی کنگی</string>
+    <string name="disease_short_leaf_curl">پتہ مروڑ</string>
+    <string name="disease_short_bacterial_blight">بیکٹیریائی جھلساؤ</string>
+    <string name="map_period_30">پچھلے 30 دن</string>
+    <string name="map_period_90">پچھلے 90 دن</string>
+    <string name="map_loading">رپورٹیں لوڈ ہو رہی ہیں…</string>
+    <string name="map_failed">رپورٹیں لوڈ نہیں ہو سکیں۔ اپنا انٹرنیٹ کنکشن چیک کریں۔</string>
+    <string name="map_empty">اس مدت میں ابھی کوئی بیماری رپورٹ نہیں ہوئی۔</string>
+    <string name="map_summary">رپورٹیں: %1$d · اضلاع: %2$d · تفصیل کے لیے ضلع پر ٹیپ کریں۔</string>
+    <string name="map_legend_title">رپورٹیں</string>
+    <string name="cd_zoom_in">قریب کریں</string>
+    <string name="cd_zoom_out">دور کریں</string>
+    <plurals name="district_sheet_period">
+        <item quantity="one">پچھلے %d دن کی رپورٹیں</item>
+        <item quantity="other">پچھلے %d دنوں کی رپورٹیں</item>
+    </plurals>
+    <string name="district_sheet_none">اس مدت میں کوئی بیماری رپورٹ نہیں ہوئی۔</string>
+    <string name="district_sheet_mine">آپ کا ضلع</string>
+    <string name="district_sheet_note">یہ گنتی فصل ڈاکٹر کے اسکینز سے ہے اور کسی ماہر نے اس کی تصدیق نہیں کی۔ کسی کا نام یا درست مقام شیئر نہیں ہوتا۔</string>
+    <string name="district_sheet_set_mine">اسے میرا ضلع بنائیں</string>
+    <plurals name="report_count">
+        <item quantity="one">%d رپورٹ</item>
+        <item quantity="other">%d رپورٹیں</item>
+    </plurals>
+    <string name="district_dialog_title">آپ کا ضلع</string>
+    <string name="district_dialog_body">فصل ڈاکٹر آپ کا ضلع معلوم کرنے کے لیے صرف ایک بار آپ کا اندازاً مقام استعمال کر سکتا ہے۔ یہ کام آپ کے فون پر ہی ہوتا ہے، اور آپ کا مقام نہ کہیں بھیجا جاتا ہے نہ محفوظ کیا جاتا ہے۔ بیماری کے نقشے میں صرف ضلع اور بیماری کا نام شامل ہوتا ہے، آپ کا نام نہیں۔ آپ فہرست سے بھی اپنا ضلع چن سکتے ہیں۔</string>
+    <string name="district_use_location">میرا مقام استعمال کریں</string>
+    <string name="district_choose_list">فہرست سے چنیں</string>
+    <string name="district_locating">آپ کا ضلع تلاش کیا جا رہا ہے…</string>
+    <string name="district_not_found">آپ کا ضلع نہیں مل سکا۔ براہ کرم فہرست سے چنیں۔</string>
+    <string name="district_set">ضلع محفوظ ہو گیا: %1$s</string>
+    <string name="district_permission_denied">مقام کی اجازت نہیں ملی۔ براہ کرم فہرست سے اپنا ضلع چنیں۔</string>
+    <string name="district_picker_title">اپنا ضلع چنیں</string>
+    <string name="district_search_hint">ضلع تلاش کریں</string>
+    <string name="district_search_empty">کوئی ضلع نہیں ملا۔</string>
+    <string name="province_punjab">پنجاب</string>
+    <string name="province_sindh">سندھ</string>
+    <string name="province_kp">خیبر پختونخوا</string>
+    <string name="province_balochistan">بلوچستان</string>
+    <string name="province_gb">گلگت بلتستان</string>
+    <string name="province_ajk">آزاد کشمیر</string>
+    <string name="province_ict">اسلام آباد</string>
+    <string name="settings_district">میرا ضلع</string>
+    <string name="settings_district_none">منتخب نہیں</string>
+    <string name="settings_credits">حوالے اور لائسنس</string>
+    <string name="settings_credits_summary">ڈیٹاسیٹس، نقشہ، حدود، فونٹ</string>
+    <string name="credits_body"><![CDATA[<b>بیماری پہچاننے والا ماڈل: ڈیٹاسیٹس</b><br>ماڈل صرف عوامی ڈیٹاسیٹس پر تربیت دیا گیا۔ لائسنس وہی ہیں جو ہر ذریعے کے صفحے پر درج ہیں۔<br><br><i>گندم</i><br>• <a href="https://www.kaggle.com/datasets/kushagra3204/wheat-plant-diseases">Wheat Plant Diseases</a> (Kushagra, Kaggle): CC0<br>• <a href="https://www.kaggle.com/datasets/shadabhussain/cgiar-computer-vision-for-crop-disease">CGIAR Computer Vision for Crop Disease</a> (ICLR 2020, CIMMYT and partners): لائسنس واضح نہیں<br>• <a href="https://www.kaggle.com/datasets/tolgahayit/yellowrust19-yellow-rust-disease-in-wheat">Yellow-Rust-19</a> (Hayit et al., 2021): لائسنس کی تصدیق نہیں ہوئی<br>• <a href="https://www.kaggle.com/datasets/olyadgetch/wheat-leaf-dataset">Wheat Leaf Dataset</a> (Hawi Getachew, Mendeley Data): CC BY 4.0، Kaggle والی کاپی: © مصنفین<br>• <a href="https://www.kaggle.com/datasets/jayaprakashpondy/wheat-leaf-disease">Wheat Leaf Disease</a> (Jayaprakash Pondy, Kaggle): CC0<br>• <a href="https://www.kaggle.com/datasets/yilikalfikru/wheat-leaf-disease-dataset-for-dl-classification">Wheat Leaf Disease Dataset</a> (Yilikal Fikru, Kaggle): CC BY 4.0<br>• <a href="https://www.kaggle.com/datasets/shantkumar/yellowrust-2223-dataset">YellowRust 22-23</a> (Shant Kumar, Kaggle): CDLA-Permissive 1.0<br>• <a href="https://www.kaggle.com/datasets/sabaunnisa/wheat-rust-disease">Wheat Rust Disease</a> (Saba Unnisa, Kaggle): لائسنس واضح نہیں<br><br><i>کپاس</i><br>• <a href="https://www.kaggle.com/datasets/seroshkarim/cotton-leaf-disease-dataset">Cotton Leaf Disease Dataset</a> (Noon et al., 2021, Pakistan): Kaggle پر لائسنس نامعلوم<br>• <a href="https://www.kaggle.com/datasets/janmejaybhoi/cotton-disease-dataset">Cotton Disease Dataset</a> (Janmejay Bhoi, Kaggle): CC0<br>• <a href="https://data.mendeley.com/datasets/b3jy2p6k8w">SAR-CLD-2024</a> (Bishshash et al., Mendeley Data): CC BY 4.0<br><br><i>دوسرے پودے اور چیزیں (یہ پہچاننے کے لیے کہ تصویر گندم یا کپاس کے پتے کی نہیں)</i><br>• <a href="https://www.kaggle.com/datasets/emmarex/plantdisease">PlantVillage</a> (Hughes and Salathé, 2015): Kaggle پر لائسنس نامعلوم<br>• <a href="https://www.kaggle.com/datasets/prasunroy/natural-images">Natural Images</a> (Roy et al., 2018): CC BY-NC-SA 4.0، صرف غیر تجارتی استعمال<br><br><i>صرف جانچ کے لیے (ان پر تربیت نہیں دی گئی)</i><br>• <a href="https://www.kaggle.com/datasets/jocelyndumlao/wheat-nitrogen-deficiency-and-leaf-rust-image">Wheat Nitrogen Deficiency and Leaf Rust Images</a> (Sunny Arya, Mendeley Data): CC BY 4.0، Kaggle والی کاپی: CC0<br>• <a href="https://www.kaggle.com/datasets/alexzcheny/testdataset">Field-acquired Plant Disease Dataset</a> (wheat stripe rust photos, Kaggle): CC BY-NC 4.0، صرف غیر تجارتی استعمال<br>• <a href="https://www.kaggle.com/datasets/dhamur/cotton-plant-disease">Cotton Plant Disease</a> (Dhamur, Kaggle): ODbL<br><br>غیر تجارتی ڈیٹاسیٹس اس لیے استعمال کیے گئے کیونکہ فصل ڈاکٹر ایک مفت، غیر تجارتی طالب علم پروجیکٹ ہے۔<br><br><b>نقشہ</b><br>نقشے کا ڈیٹا اور ٹائلز © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors، اوپن ڈیٹابیس لائسنس (ODbL) کے تحت۔ نقشہ دکھانے کے لیے: osmdroid (Apache 2.0)۔<br><br><b>اضلاع کی حدود</b><br><a href="https://www.geoboundaries.org">geoBoundaries</a> (gbOpen، پاکستان ADM2، 2019)، CC BY 4.0۔ اصل ڈیٹا: ویکیپیڈیا، پبلک ڈومین۔ اس ایپ کے لیے سادہ کیا گیا۔ Runfola, D. et al. (2020). geoBoundaries: A global database of political administrative boundaries. PLoS ONE 15(4): e0231866.<br><br><b>فونٹ</b><br>Noto Nastaliq Urdu، SIL Open Font License 1.1۔]]></string>
+    <string name="result_map_title">قریبی کسانوں کی مدد کریں</string>
+    <string name="result_map_body">یہ نتیجہ بیماری کے نقشے میں شامل کرنے کے لیے اپنا ضلع چنیں۔ صرف ضلع اور بیماری شیئر ہوتی ہے، آپ کا نام یا درست مقام کبھی نہیں۔</string>
+
+    <!-- AI assistant (Phase 8) -->
+    <string name="assistant_welcome_title">گندم اور کپاس کے بارے میں پوچھیں</string>
+    <string name="assistant_welcome_body">اردو، انگریزی یا رومن اردو میں سوال کریں۔ بیماری، کیڑوں، پانی اور فصل کی دیکھ بھال کے بارے میں مختصر اور آسان جواب پائیں۔</string>
+    <string name="assistant_offline_title">انٹرنیٹ نہیں ہے</string>
+    <string name="assistant_offline_body">مددگار کو انٹرنیٹ چاہیے۔ پتے کا اسکین، ریکارڈ اور آواز انٹرنیٹ کے بغیر بھی چلتے ہیں۔</string>
+    <string name="assistant_offline_banner">آپ آف لائن ہیں۔ مددگار سے پوچھنے کے لیے انٹرنیٹ سے جڑیں۔</string>
+    <string name="assistant_input_hint">اپنا سوال لکھیں…</string>
+    <string name="assistant_disclaimer">AI کے جواب غلط بھی ہو سکتے ہیں۔ اسپرے سے پہلے مقامی زرعی افسر سے مشورہ کریں۔</string>
+    <string name="assistant_clear">چیٹ صاف کریں</string>
+    <string name="assistant_clear_title">چیٹ صاف کریں؟</string>
+    <string name="assistant_clear_body">اس چیٹ کے تمام پیغامات اس فون سے مٹ جائیں گے۔</string>
+    <string name="action_clear">صاف کریں</string>
+    <string name="assistant_context_label">اس اسکین کے بارے میں سوال</string>
+    <string name="assistant_context_label_detail">اس اسکین کے بارے میں سوال · %1$s</string>
+    <string name="assistant_about_scan">اسکین کے بارے میں</string>
+    <string name="assistant_typing">مددگار جواب لکھ رہا ہے</string>
+    <string name="assistant_error_offline">آپ آف لائن ہیں۔ انٹرنیٹ سے جڑ کر دوبارہ کوشش کریں۔</string>
+    <string name="assistant_error_network">مددگار سے رابطہ نہیں ہو سکا۔ انٹرنیٹ چیک کر کے دوبارہ کوشش کریں۔</string>
+    <string name="assistant_error_quota">مددگار کی مفت حد ابھی پوری ہو گئی ہے۔ چند منٹ بعد دوبارہ کوشش کریں۔</string>
+    <string name="assistant_error_busy">مددگار اس وقت مصروف ہے۔ ایک منٹ بعد دوبارہ کوشش کریں۔</string>
+    <string name="assistant_error_blocked">مددگار اس کا جواب نہیں دے سکا۔ اپنی فصل کے بارے میں سوال کسی اور طرح پوچھیں۔</string>
+    <string name="assistant_error_unavailable">مددگار ابھی دستیاب نہیں ہے۔ کچھ دیر بعد دوبارہ کوشش کریں۔</string>
+    <string name="assistant_error_unknown">کچھ غلط ہو گیا۔ دوبارہ کوشش کریں۔</string>
+    <string name="assistant_daily_limit">آپ آج کے %1$d سوال پوچھ چکے ہیں۔ کل دوبارہ پوچھ سکیں گے۔</string>
+    <string name="assistant_none_left">آج کوئی سوال باقی نہیں</string>
+    <string name="assistant_suggest_rust">گندم کی کنگی کیسے پہچانیں؟</string>
+    <string name="assistant_suggest_curl">کپاس کو پتہ مروڑ وائرس سے کیسے بچائیں؟</string>
+    <string name="assistant_suggest_water">گندم کو پانی کب لگائیں؟</string>
+    <string name="assistant_suggest_whitefly">کپاس پر سفید مکھی ہو تو کیا کریں؟</string>
+    <string name="assistant_suggest_next">اب مجھے کیا کرنا چاہیے؟</string>
+    <string name="assistant_suggest_spread">یہ کیسے پھیلتی ہے؟</string>
+    <string name="assistant_suggest_prevent">اگلی بار اس سے کیسے بچیں؟</string>
+    <string name="assistant_context_detail">%1$s · %2$s یقین</string>
+    <string name="result_ask_assistant">اس نتیجے کے بارے میں مددگار سے پوچھیں</string>
+    <string name="cd_send">بھیجیں</string>
+    <string name="cd_read_aloud">جواب آواز میں سنیں</string>
+    <string name="cd_stop_reading">آواز بند کریں</string>
+    <string name="cd_remove_context">اسکین کو سوال سے ہٹائیں</string>
+    <plurals name="assistant_remaining">
+        <item quantity="one">آج %d سوال باقی ہے</item>
+        <item quantity="other">آج %d سوال باقی ہیں</item>
+    </plurals>
+</resources>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Fasal Doctor brand palette, light scheme (Material 3 colour roles).
+  Primary: crop green (hue ~145). Secondary: muted sage. Tertiary: wheat gold.
+  The dark scheme lives in values-night/colors.xml with the same names.
+-->
+<resources>
+    <color name="md_primary">#006D3B</color>
+    <color name="md_on_primary">#FFFFFF</color>
+    <color name="md_primary_container">#98F7B5</color>
+    <color name="md_on_primary_container">#00522B</color>
+    <color name="md_inverse_primary">#7DDA9A</color>
+
+    <color name="md_secondary">#4F6353</color>
+    <color name="md_on_secondary">#FFFFFF</color>
+    <color name="md_secondary_container">#D2E8D4</color>
+    <color name="md_on_secondary_container">#384B3C</color>
+
+    <color name="md_tertiary">#7A5900</color>
+    <color name="md_on_tertiary">#FFFFFF</color>
+    <color name="md_tertiary_container">#FFDEA3</color>
+    <color name="md_on_tertiary_container">#5C4300</color>
+
+    <color name="md_error">#BA1A1A</color>
+    <color name="md_on_error">#FFFFFF</color>
+    <color name="md_error_container">#FFDAD6</color>
+    <color name="md_on_error_container">#93000A</color>
+
+    <color name="md_background">#F6FBF3</color>
+    <color name="md_on_background">#181D18</color>
+    <color name="md_surface">#F6FBF3</color>
+    <color name="md_on_surface">#181D18</color>
+    <color name="md_surface_variant">#DDE5DA</color>
+    <color name="md_on_surface_variant">#414941</color>
+    <color name="md_outline">#717970</color>
+    <color name="md_outline_variant">#C1C9BF</color>
+    <color name="md_inverse_surface">#2D322D</color>
+    <color name="md_inverse_on_surface">#EEF2EA</color>
+
+    <color name="md_surface_dim">#D7DBD4</color>
+    <color name="md_surface_bright">#F6FBF3</color>
+    <color name="md_surface_container_lowest">#FFFFFF</color>
+    <color name="md_surface_container_low">#F0F5ED</color>
+    <color name="md_surface_container">#EAEFE8</color>
+    <color name="md_surface_container_high">#E5EAE2</color>
+    <color name="md_surface_container_highest">#DFE4DC</color>
+
+    <!-- Brand colours that do not change between light and dark. -->
+    <color name="brand_green_deep">#0B4F2C</color>
+    <color name="brand_green_light">#2E8B57</color>
+    <color name="brand_gold">#F5B83D</color>
+    <color name="brand_on_green">#FFFFFF</color>
+
+    <!-- Camera overlays (always on a dark preview, same in light and dark theme). -->
+    <color name="camera_scrim">#73000000</color>
+    <color name="camera_hint_background">#99000000</color>
+    <color name="camera_guide">#FFFFFF</color>
+    <color name="analyzing_scrim">#80000000</color>
+
+    <!--
+      Outbreak map: district fill by number of reports (none, 1, 2-4, 5-9, 10+), a yellow to red
+      scale drawn over the light OpenStreetMap tiles, so the same values serve light and dark mode.
+    -->
+    <color name="outbreak_level_0">#00FFFFFF</color>
+    <color name="outbreak_level_1">#B3FEE391</color>
+    <color name="outbreak_level_2">#B3FEC44F</color>
+    <color name="outbreak_level_3">#B3F57C00</color>
+    <color name="outbreak_level_4">#B3C62828</color>
+    <color name="outbreak_outline">#99455A64</color>
+    <color name="map_attribution_background">#CCFFFFFF</color>
+    <color name="map_attribution_text">#DE000000</color>
+    <color name="map_attribution_link">#0B57D0</color>
+
+
+    <!--
+      Invisible shadow colour for Urdu text (values-ur/themes.xml). Alpha is 0, but the colour value
+      must not be 0: TextView ignores a shadow whose colour is exactly 0 (#00000000), and then the
+      shadow no longer widens the text clip.
+    -->
+    <color name="urdu_overhang_shadow">#00FFFFFF</color>
+</resources>

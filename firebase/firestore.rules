@@ -1,0 +1,100 @@
+rules_version = '2';
+
+// Fasal Doctor - Firestore security rules (Phases 6 and 7).
+// Paste this into Firebase console -> Firestore Database -> Rules -> Publish.
+// Everything not matched below is denied.
+//
+// 1. users/{uid}/scans/{scanId}: each signed-in user reads and writes only their own scans
+//    (metadata only, no photos). Must match app/.../data/remote/firestore/ScanDocument.kt.
+// 2. outbreak_weeks/{week}: public, anonymous outbreak counters, one document per ISO week
+//    (e.g. "2026-W48"). Must match OutbreakRemoteDataSource.kt. Shape:
+//      { week: "2026-W48", lastKey: "PK016_wheat_brown_rust", PK016_wheat_brown_rust: 3, ... }
+//    Only a district code and a disease name per counter: no user ids, names or coordinates.
+//    Any signed-in user (guests included) can read them, and can only add exactly 1 to exactly
+//    one valid counter per write. Nobody can delete, reset or lower a counter.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+
+    // ---------- 1. Private scan history ----------
+
+    function validScan(scanId) {
+      let d = request.resource.data;
+      return d.keys().hasOnly(['id', 'crop', 'labelKey', 'confidence', 'generalRust', 'top3',
+                               'districtCode', 'inferenceMillis', 'modelVersion',
+                               'createdAt', 'updatedAt', 'isDeleted', 'syncedAt'])
+        && d.keys().hasAll(['id', 'crop', 'labelKey', 'confidence', 'generalRust', 'top3',
+                            'inferenceMillis', 'modelVersion',
+                            'createdAt', 'updatedAt', 'isDeleted', 'syncedAt'])
+        && d.id == scanId && scanId.size() <= 64
+        && d.crop in ['wheat', 'cotton']
+        && d.labelKey is string && d.labelKey.size() <= 64
+        && d.confidence is number && d.confidence >= 0 && d.confidence <= 1
+        && d.generalRust is bool
+        && d.top3 is list && d.top3.size() <= 3
+        && (!('districtCode' in d) || (d.districtCode is string && d.districtCode.matches('PK[0-9]{3}')))
+        && d.inferenceMillis is int
+        && d.modelVersion is string && d.modelVersion.size() <= 64
+        && d.createdAt is int && d.updatedAt is int
+        && d.isDeleted is bool
+        && d.syncedAt == request.time;
+    }
+
+    match /users/{uid}/scans/{scanId} {
+      allow read: if isOwner(uid);
+      allow create, update: if isOwner(uid) && validScan(scanId);
+      allow delete: if isOwner(uid);
+    }
+
+    // ---------- 2. Public outbreak counters ----------
+
+    // ISO week id "YYYY-Www", for last year, this year or next year only.
+    function validWeekId(week) {
+      return week.matches('20[2-9][0-9]-W(0[1-9]|[1-4][0-9]|5[0-3])')
+        && int(week.split('-W')[0]) >= request.time.year() - 1
+        && int(week.split('-W')[0]) <= request.time.year() + 1;
+    }
+
+    // "<district code>_<disease>", e.g. "PK016_wheat_brown_rust". Healthy leaves are not counted.
+    function validCounterKey(key) {
+      return key is string
+        && key.matches('PK[0-9]{3}_(wheat_brown_rust|wheat_yellow_rust|cotton_leaf_curl|cotton_bacterial_blight)');
+    }
+
+    // First report of the week: only week, lastKey and that one counter, set to 1.
+    function validNewWeek(week) {
+      let d = request.resource.data;
+      return validWeekId(week)
+        && d.week == week
+        && validCounterKey(d.lastKey)
+        && d.keys().hasOnly(['week', 'lastKey', d.lastKey])
+        && d.keys().size() == 3
+        && d[d.lastKey] == 1;
+    }
+
+    // Later reports: only lastKey and the counter it names may change, and the counter grows by 1.
+    function validIncrement() {
+      let d = request.resource.data;
+      let key = d.lastKey;
+      return validCounterKey(key)
+        && d.diff(resource.data).affectedKeys().hasOnly(['lastKey', key])
+        && d[key] is int
+        && d[key] == resource.data.get(key, 0) + 1;
+    }
+
+    match /outbreak_weeks/{week} {
+      allow read: if signedIn();
+      allow create: if signedIn() && validNewWeek(week);
+      allow update: if signedIn() && validIncrement();
+      allow delete: if false;
+    }
+  }
+}

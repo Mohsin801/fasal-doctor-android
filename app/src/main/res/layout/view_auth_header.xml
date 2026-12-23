@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icon, title and short explanation at the top of the sign-in screens. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:paddingTop="@dimen/space_lg">
+
+    <FrameLayout
+        android:layout_width="@dimen/auth_header_icon_container"
+        android:layout_height="@dimen/auth_header_icon_container"
+        android:background="@drawable/bg_circle"
+        android:backgroundTint="?attr/colorPrimaryContainer"
+        android:importantForAccessibility="noHideDescendants">
+
+        <ImageView
+            android:id="@+id/header_icon"
+            android:layout_width="@dimen/auth_header_icon"
+            android:layout_height="@dimen/auth_header_icon"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_eco"
+            app:tint="?attr/colorOnPrimaryContainer"
+            tools:ignore="ContentDescription" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/header_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_lg"
+        android:accessibilityHeading="true"
+        android:gravity="center"
+        android:textAppearance="?attr/textAppearanceHeadlineSmall"
+        android:textColor="?attr/colorOnSurface"
+        tools:targetApi="28"
+        tools:text="@string/auth_welcome_title" />
+
+    <TextView
+        android:id="@+id/header_body"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_sm"
+        android:gravity="center"
+        android:textAppearance="?attr/textAppearanceBodyLarge"
+        android:textColor="?attr/colorOnSurfaceVariant"
+        tools:text="@string/auth_welcome_body" />
+</LinearLayout>

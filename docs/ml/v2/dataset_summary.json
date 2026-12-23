@@ -1,0 +1,472 @@
+{
+  "dataset_version": "v2",
+  "classes": [
+    "wheat_healthy",
+    "wheat_brown_rust",
+    "wheat_yellow_rust",
+    "cotton_healthy",
+    "cotton_leaf_curl",
+    "cotton_bacterial_blight",
+    "unknown"
+  ],
+  "counts": {
+    "train": {
+      "cotton_healthy": 455,
+      "wheat_yellow_rust": 1260,
+      "wheat_healthy": 1259,
+      "unknown": 1303,
+      "wheat_brown_rust": 1096,
+      "cotton_bacterial_blight": 86,
+      "cotton_leaf_curl": 122
+    },
+    "val": {
+      "unknown": 279,
+      "cotton_leaf_curl": 26,
+      "wheat_healthy": 270,
+      "wheat_brown_rust": 234,
+      "wheat_yellow_rust": 271,
+      "cotton_healthy": 98,
+      "cotton_bacterial_blight": 18
+    },
+    "test": {
+      "wheat_yellow_rust": 269,
+      "wheat_brown_rust": 236,
+      "wheat_healthy": 271,
+      "unknown": 278,
+      "cotton_leaf_curl": 27,
+      "cotton_healthy": 97,
+      "cotton_bacterial_blight": 18
+    },
+    "test_cross": {
+      "wheat_healthy": 368,
+      "wheat_brown_rust": 318,
+      "wheat_yellow_rust": 80,
+      "cotton_healthy": 438,
+      "cotton_bacterial_blight": 439
+    }
+  },
+  "sources_per_split": {
+    "train": {
+      "cotton_noon": 192,
+      "cotton_janmejay": 182,
+      "wheat_yr2223": 462,
+      "wheat_sabaunnisa": 426,
+      "wheat_yilikal": 402,
+      "unk_plantvillage": 596,
+      "wheat_kushagra": 1222,
+      "unk_natural": 490,
+      "wheat_cgiar": 255,
+      "wheat_getch": 122,
+      "wheat_yr19": 239,
+      "cotton_sarcld": 289,
+      "wheat_jaya": 487,
+      "synthetic": 217
+    },
+    "val": {
+      "unk_plantvillage": 128,
+      "cotton_noon": 41,
+      "wheat_kushagra": 263,
+      "wheat_sabaunnisa": 90,
+      "cotton_sarcld": 62,
+      "wheat_yilikal": 87,
+      "unk_natural": 105,
+      "wheat_jaya": 104,
+      "wheat_cgiar": 55,
+      "wheat_yr2223": 98,
+      "wheat_yr19": 51,
+      "cotton_janmejay": 39,
+      "wheat_getch": 27,
+      "synthetic": 46
+    },
+    "test": {
+      "wheat_kushagra": 262,
+      "wheat_yr2223": 100,
+      "wheat_jaya": 105,
+      "unk_natural": 105,
+      "wheat_cgiar": 55,
+      "wheat_yr19": 51,
+      "wheat_sabaunnisa": 92,
+      "unk_plantvillage": 127,
+      "cotton_sarcld": 62,
+      "wheat_getch": 25,
+      "wheat_yilikal": 86,
+      "cotton_noon": 41,
+      "cotton_janmejay": 39,
+      "synthetic": 46
+    },
+    "test_cross": {
+      "wheat_iari": 686,
+      "wheat_fieldplant": 80,
+      "cotton_dhamur": 877
+    }
+  },
+  "class_source_per_split": {
+    "train": {
+      "cotton_healthy": {
+        "cotton_noon": 98,
+        "cotton_janmejay": 182,
+        "cotton_sarcld": 175
+      },
+      "wheat_yellow_rust": {
+        "wheat_yr2223": 226,
+        "wheat_sabaunnisa": 108,
+        "wheat_kushagra": 445,
+        "wheat_getch": 81,
+        "wheat_yilikal": 110,
+        "wheat_yr19": 122,
+        "wheat_jaya": 168
+      },
+      "wheat_healthy": {
+        "wheat_yilikal": 158,
+        "wheat_yr2223": 236,
+        "wheat_yr19": 117,
+        "wheat_kushagra": 339,
+        "wheat_sabaunnisa": 95,
+        "wheat_jaya": 227,
+        "wheat_getch": 41,
+        "wheat_cgiar": 46
+      },
+      "unknown": {
+        "unk_plantvillage": 596,
+        "unk_natural": 490,
+        "synthetic": 217
+      },
+      "wheat_brown_rust": {
+        "wheat_kushagra": 438,
+        "wheat_sabaunnisa": 223,
+        "wheat_cgiar": 209,
+        "wheat_yilikal": 134,
+        "wheat_jaya": 92
+      },
+      "cotton_bacterial_blight": {
+        "cotton_noon": 39,
+        "cotton_sarcld": 47
+      },
+      "cotton_leaf_curl": {
+        "cotton_sarcld": 67,
+        "cotton_noon": 55
+      }
+    },
+    "val": {
+      "unknown": {
+        "unk_plantvillage": 128,
+        "unk_natural": 105,
+        "synthetic": 46
+      },
+      "cotton_leaf_curl": {
+        "cotton_noon": 12,
+        "cotton_sarcld": 14
+      },
+      "wheat_healthy": {
+        "wheat_kushagra": 73,
+        "wheat_jaya": 49,
+        "wheat_yr2223": 50,
+        "wheat_cgiar": 10,
+        "wheat_yilikal": 34,
+        "wheat_sabaunnisa": 20,
+        "wheat_yr19": 25,
+        "wheat_getch": 9
+      },
+      "wheat_brown_rust": {
+        "wheat_sabaunnisa": 47,
+        "wheat_kushagra": 94,
+        "wheat_yilikal": 29,
+        "wheat_cgiar": 45,
+        "wheat_jaya": 19
+      },
+      "wheat_yellow_rust": {
+        "wheat_kushagra": 96,
+        "wheat_jaya": 36,
+        "wheat_yilikal": 24,
+        "wheat_yr2223": 48,
+        "wheat_yr19": 26,
+        "wheat_sabaunnisa": 23,
+        "wheat_getch": 18
+      },
+      "cotton_healthy": {
+        "cotton_noon": 21,
+        "cotton_janmejay": 39,
+        "cotton_sarcld": 38
+      },
+      "cotton_bacterial_blight": {
+        "cotton_noon": 8,
+        "cotton_sarcld": 10
+      }
+    },
+    "test": {
+      "wheat_yellow_rust": {
+        "wheat_kushagra": 95,
+        "wheat_yr2223": 49,
+        "wheat_jaya": 36,
+        "wheat_yr19": 26,
+        "wheat_getch": 17,
+        "wheat_sabaunnisa": 23,
+        "wheat_yilikal": 23
+      },
+      "wheat_brown_rust": {
+        "wheat_kushagra": 94,
+        "wheat_cgiar": 45,
+        "wheat_sabaunnisa": 48,
+        "wheat_yilikal": 29,
+        "wheat_jaya": 20
+      },
+      "wheat_healthy": {
+        "wheat_kushagra": 73,
+        "wheat_yr19": 25,
+        "wheat_yr2223": 51,
+        "wheat_sabaunnisa": 21,
+        "wheat_yilikal": 34,
+        "wheat_jaya": 49,
+        "wheat_getch": 8,
+        "wheat_cgiar": 10
+      },
+      "unknown": {
+        "unk_natural": 105,
+        "unk_plantvillage": 127,
+        "synthetic": 46
+      },
+      "cotton_leaf_curl": {
+        "cotton_sarcld": 15,
+        "cotton_noon": 12
+      },
+      "cotton_healthy": {
+        "cotton_noon": 21,
+        "cotton_sarcld": 37,
+        "cotton_janmejay": 39
+      },
+      "cotton_bacterial_blight": {
+        "cotton_sarcld": 10,
+        "cotton_noon": 8
+      }
+    },
+    "test_cross": {
+      "wheat_healthy": {
+        "wheat_iari": 368
+      },
+      "wheat_brown_rust": {
+        "wheat_iari": 318
+      },
+      "wheat_yellow_rust": {
+        "wheat_fieldplant": 80
+      },
+      "cotton_healthy": {
+        "cotton_dhamur": 438
+      },
+      "cotton_bacterial_blight": {
+        "cotton_dhamur": 439
+      }
+    }
+  },
+  "duplicates_removed": {
+    "wheat_getch": 2,
+    "cotton_sarcld": 2,
+    "wheat_iari": 101,
+    "wheat_cgiar": 65,
+    "wheat_yr19": 260,
+    "cotton_noon": 985,
+    "wheat_kushagra": 417,
+    "wheat_jaya": 2532,
+    "wheat_yilikal": 306,
+    "wheat_yr2223": 12,
+    "wheat_sabaunnisa": 74,
+    "cotton_janmejay": 22,
+    "unk_plantvillage": 65,
+    "unk_natural": 45,
+    "cotton_dhamur": 623
+  },
+  "duplicate_label_conflicts": {
+    "cotton_sarcld:cotton_healthy = cotton_sarcld:cotton_leaf_curl -> both dropped (equal trust)": 5,
+    "wheat_iari:wheat_brown_rust = wheat_iari:wheat_healthy -> both dropped (equal trust)": 40,
+    "wheat_kushagra:wheat_brown_rust = wheat_getch:wheat_yellow_rust -> kept wheat_getch label": 208,
+    "wheat_yilikal:wheat_yellow_rust = wheat_iari:wheat_brown_rust -> kept wheat_iari label": 119,
+    "wheat_yilikal:wheat_yellow_rust = wheat_iari:wheat_healthy -> kept wheat_iari label": 16,
+    "wheat_yilikal:wheat_yellow_rust = wheat_cgiar:wheat_brown_rust -> kept wheat_cgiar label": 2,
+    "wheat_sabaunnisa:wheat_yellow_rust = wheat_cgiar:wheat_brown_rust -> kept wheat_cgiar label": 2
+  },
+  "label_clashes_total": 392,
+  "excluded_web_test_lookalikes": {
+    "wheat_kushagra": 18,
+    "wheat_cgiar": 11,
+    "wheat_yilikal": 17,
+    "cotton_noon": 28
+  },
+  "exclude_folders_images": 74,
+  "images_considered": 22052,
+  "images_after_dedupe": 15651,
+  "hash_distance": 5,
+  "max_source_share": 0.4,
+  "max_per_class": 1800,
+  "store_short_side": 256,
+  "synthetic_unknown_fraction": 0.2,
+  "sources": [
+    {
+      "name": "wheat_kushagra",
+      "kaggle": "kushagra3204/wheat-plant-diseases",
+      "manual_zip": null,
+      "role": "train",
+      "licence": "CC0: Public Domain",
+      "url": "https://www.kaggle.com/datasets/kushagra3204/wheat-plant-diseases",
+      "citation": "Kushagra, Wheat Plant Diseases dataset, Kaggle (14,155 images, 15 classes).",
+      "label_trust": 1
+    },
+    {
+      "name": "wheat_cgiar",
+      "kaggle": "shadabhussain/cgiar-computer-vision-for-crop-disease",
+      "manual_zip": null,
+      "role": "train",
+      "licence": "Unknown on Kaggle (ICLR 2020 CGIAR challenge data, CIMMYT)",
+      "url": "https://www.kaggle.com/datasets/shadabhussain/cgiar-computer-vision-for-crop-disease",
+      "citation": "ICLR 2020 Workshop Challenge #1: CGIAR Computer Vision for Crop Disease (Zindi); images by CIMMYT and partners.",
+      "label_trust": 2
+    },
+    {
+      "name": "wheat_yr19",
+      "kaggle": "tolgahayit/yellowrust19-yellow-rust-disease-in-wheat",
+      "manual_zip": null,
+      "role": "train",
+      "licence": "Unknown on Kaggle (Yellow-Rust-19)",
+      "url": "https://www.kaggle.com/datasets/tolgahayit/yellowrust19-yellow-rust-disease-in-wheat",
+      "citation": "Hayit T. et al., Determination of the severity level of yellow rust disease in wheat by using convolutional neural networks, J. Plant Pathology, 2021 (Yellow-Rust-19).",
+      "label_trust": 2
+    },
+    {
+      "name": "wheat_getch",
+      "kaggle": "olyadgetch/wheat-leaf-dataset",
+      "manual_zip": null,
+      "role": "train",
+      "licence": "Kaggle copy: data files (c) original authors; original record: CC BY 4.0 (Mendeley Data wgd66f8n6h)",
+      "url": "https://www.kaggle.com/datasets/olyadgetch/wheat-leaf-dataset",
+      "citation": "Getachew H. (Hawi Getachew), Wheat Leaf Dataset, Mendeley Data, 2021, doi:10.17632/wgd66f8n6h.1",
+      "label_trust": 3
+    },
+    {
+      "name": "wheat_jaya",
+      "kaggle": "jayaprakashpondy/wheat-leaf-disease",
+      "manual_zip": null,
+      "role": "train",
+      "licence": "CC0: Public Domain",
+      "url": "https://www.kaggle.com/datasets/jayaprakashpondy/wheat-leaf-disease",
+      "citation": "Jayaprakash Pondy, Wheat Leaf Disease dataset, Kaggle.",
+      "label_trust": 1
+    },
+    {
+      "name": "wheat_yilikal",
+      "kaggle": "yilikalfikru/wheat-leaf-disease-dataset-for-dl-classification",
+      "manual_zip": null,
+      "role": "train",
+      "licence": "CC BY 4.0",
+      "url": "https://www.kaggle.com/datasets/yilikalfikru/wheat-leaf-disease-dataset-for-dl-classification",
+      "citation": "Yilikal Fikru, Wheat Leaf Disease Dataset for DL Classification, Kaggle (CC BY 4.0).",
+      "label_trust": 1
+    },
+    {
+      "name": "wheat_yr2223",
+      "kaggle": "shantkumar/yellowrust-2223-dataset",
+      "manual_zip": null,
+      "role": "train",
+      "licence": "Community Data License Agreement - Permissive 1.0",
+      "url": "https://www.kaggle.com/datasets/shantkumar/yellowrust-2223-dataset",
+      "citation": "Shant Kumar, YellowRust_22-23 dataset, Kaggle (CDLA-Permissive-1.0).",
+      "label_trust": 1
+    },
+    {
+      "name": "wheat_sabaunnisa",
+      "kaggle": "sabaunnisa/wheat-rust-disease",
+      "manual_zip": null,
+      "role": "train",
+      "licence": "Other (specified on the Kaggle page)",
+      "url": "https://www.kaggle.com/datasets/sabaunnisa/wheat-rust-disease",
+      "citation": "Saba Unnisa, Wheat Rust Disease dataset, Kaggle.",
+      "label_trust": 1
+    },
+    {
+      "name": "wheat_iari",
+      "kaggle": "jocelyndumlao/wheat-nitrogen-deficiency-and-leaf-rust-image",
+      "manual_zip": null,
+      "role": "cross",
+      "licence": "Kaggle copy: CC0; original record: CC BY 4.0 (Mendeley Data th422bg4yd)",
+      "url": "https://www.kaggle.com/datasets/jocelyndumlao/wheat-nitrogen-deficiency-and-leaf-rust-image",
+      "citation": "Arya S. (Sunny Arya), Wheat nitrogen deficiency and leaf rust image dataset, Mendeley Data, 2020, doi:10.17632/th422bg4yd.1 (IARI, rabi 2019-20)",
+      "label_trust": 3
+    },
+    {
+      "name": "wheat_fieldplant",
+      "kaggle": "alexzcheny/testdataset",
+      "manual_zip": null,
+      "role": "cross",
+      "licence": "CC BY-NC 4.0 (non-commercial use only)",
+      "url": "https://www.kaggle.com/datasets/alexzcheny/testdataset",
+      "citation": "Field-acquired Plant Disease Dataset (wheat stripe rust originals), Kaggle alexzcheny/testdataset.",
+      "label_trust": 2
+    },
+    {
+      "name": "cotton_noon",
+      "kaggle": "seroshkarim/cotton-leaf-disease-dataset",
+      "manual_zip": null,
+      "role": "train",
+      "licence": "Unknown on Kaggle (collected in Pakistan; cite the paper)",
+      "url": "https://www.kaggle.com/datasets/seroshkarim/cotton-leaf-disease-dataset",
+      "citation": "Noon S.K., Amjad M. et al., Computationally light deep learning framework to recognize cotton leaf diseases, J. Intelligent & Fuzzy Systems, 2021.",
+      "label_trust": 2
+    },
+    {
+      "name": "cotton_janmejay",
+      "kaggle": "janmejaybhoi/cotton-disease-dataset",
+      "manual_zip": null,
+      "role": "train",
+      "licence": "CC0: Public Domain",
+      "url": "https://www.kaggle.com/datasets/janmejaybhoi/cotton-disease-dataset",
+      "citation": "Janmejay Bhoi, Cotton Disease Dataset, Kaggle.",
+      "label_trust": 1
+    },
+    {
+      "name": "cotton_sarcld",
+      "kaggle": null,
+      "manual_zip": "sar_cld_2024.zip",
+      "role": "train",
+      "licence": "CC BY 4.0 (Mendeley Data)",
+      "url": "https://data.mendeley.com/datasets/b3jy2p6k8w",
+      "citation": "Bishshash P., Shikder M.H. et al., SAR-CLD-2024: A Comprehensive Dataset for Cotton Leaf Disease Detection, Mendeley Data, doi:10.17632/b3jy2p6k8w",
+      "label_trust": 3
+    },
+    {
+      "name": "cotton_dhamur",
+      "kaggle": "dhamur/cotton-plant-disease",
+      "manual_zip": null,
+      "role": "cross",
+      "licence": "ODbL (database); contents (c) original authors",
+      "url": "https://www.kaggle.com/datasets/dhamur/cotton-plant-disease",
+      "citation": "Dhamur, Cotton Plant Disease dataset, Kaggle.",
+      "label_trust": 1
+    },
+    {
+      "name": "unk_plantvillage",
+      "kaggle": "emmarex/plantdisease",
+      "manual_zip": null,
+      "role": "train",
+      "licence": "PlantVillage images; Kaggle lists Unknown (original: Hughes & Salathe 2015)",
+      "url": "https://www.kaggle.com/datasets/emmarex/plantdisease",
+      "citation": "Hughes D.P., Salathe M., An open access repository of images on plant health, arXiv:1511.08060, 2015.",
+      "label_trust": 1
+    },
+    {
+      "name": "unk_natural",
+      "kaggle": "prasunroy/natural-images",
+      "manual_zip": null,
+      "role": "train",
+      "licence": "CC BY-NC-SA 4.0 (non-commercial use only)",
+      "url": "https://www.kaggle.com/datasets/prasunroy/natural-images",
+      "citation": "Roy P. et al., Effects of Degradations on Deep Neural Network Architectures, arXiv:1807.10108, 2018 (Natural Images).",
+      "label_trust": 1
+    }
+  ],
+  "crops": {
+    "wheat_healthy": "wheat",
+    "wheat_brown_rust": "wheat",
+    "wheat_yellow_rust": "wheat",
+    "cotton_healthy": "cotton",
+    "cotton_leaf_curl": "cotton",
+    "cotton_bacterial_blight": "cotton",
+    "unknown": null
+  }
+}

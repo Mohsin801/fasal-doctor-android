@@ -1,0 +1,62 @@
+{
+  "model_file": "fasal_model.tflite",
+  "labels_file": "labels.txt",
+  "version": "run_20261128",
+  "created_utc": "2026-11-28T15:52:32Z",
+  "sha256": "615e25fcfe9b2acb45f9b75757e5052a8653c927985c90a06bcb3326610293a9",
+  "architecture": "MobileNetV3-Large (ImageNet) + GAP + Dropout + Dense softmax",
+  "export_method": "keras.export.ExportArchive (input fixed to [1, 224, 224, 3])",
+  "input": {
+    "index": 0,
+    "shape": [
+      1,
+      224,
+      224,
+      3
+    ],
+    "dtype": "float32",
+    "layout": "NHWC",
+    "color": "RGB",
+    "value_range": [
+      0,
+      255
+    ],
+    "preprocessing": "Apply EXIF rotation, centre-crop to a square, resize to 224x224 (bilinear), feed raw 0-255 RGB floats. Do NOT divide by 255 or normalise: the model does it."
+  },
+  "output": {
+    "index": 0,
+    "shape": [
+      1,
+      7
+    ],
+    "dtype": "float32",
+    "meaning": "softmax probabilities in labels.txt order"
+  },
+  "labels": [
+    "wheat_healthy",
+    "wheat_brown_rust",
+    "wheat_yellow_rust",
+    "cotton_healthy",
+    "cotton_leaf_curl",
+    "cotton_bacterial_blight",
+    "unknown"
+  ],
+  "unknown_label": "unknown",
+  "crops": {
+    "wheat": [
+      "wheat_healthy",
+      "wheat_brown_rust",
+      "wheat_yellow_rust"
+    ],
+    "cotton": [
+      "cotton_healthy",
+      "cotton_leaf_curl",
+      "cotton_bacterial_blight"
+    ]
+  },
+  "thresholds": {
+    "min_confidence": 0.85,
+    "min_margin": 0.15,
+    "rule": "Keep only the chosen crop's labels + unknown, renormalise to sum 1. Show the result only if the top label is not unknown, its probability >= min_confidence and it is at least min_margin above the second; otherwise ask for a retake."
+  }
+}

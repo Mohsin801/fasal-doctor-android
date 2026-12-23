@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Shape scale: slightly rounder than Material 3 defaults for a friendly look. -->
+    <style name="ShapeAppearance.FasalDoctor.ExtraSmall" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">6dp</item>
+    </style>
+    <style name="ShapeAppearance.FasalDoctor.Small" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">10dp</item>
+    </style>
+    <style name="ShapeAppearance.FasalDoctor.Medium" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+    <style name="ShapeAppearance.FasalDoctor.Large" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">24dp</item>
+    </style>
+    <style name="ShapeAppearance.FasalDoctor.ExtraLarge" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">28dp</item>
+    </style>
+
+    <!--
+      Urdu TextViews (set as textViewStyle in values-ur/themes.xml). The side padding
+      gives Nastaliq's overhanging strokes room inside the view: about 0.45em at the start (ک / گ)
+      and 0.2em at the end, for text up to ~26sp at the default font scale.
+    -->
+    <style name="Widget.FasalDoctor.TextView.Urdu" parent="android:Widget.TextView">
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">6dp</item>
+    </style>
+
+    <!--
+      Urdu dialogs (materialAlertDialogTheme in values-ur/themes.xml): the title needs the same side
+      padding as other Urdu TextViews. AppCompat's AlertController copies the icon view's padding
+      onto the title when the dialog has no icon, so the padding goes on the (hidden) icon.
+      Symmetric, because it is copied as absolute left/right before RTL is resolved.
+    -->
+    <style name="ThemeOverlay.FasalDoctor.MaterialAlertDialog.Urdu" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="materialAlertDialogTitleIconStyle">@style/MaterialAlertDialog.FasalDoctor.Title.Icon.Urdu</item>
+    </style>
+
+    <style name="MaterialAlertDialog.FasalDoctor.Title.Icon.Urdu" parent="MaterialAlertDialog.Material3.Title.Icon">
+        <item name="android:paddingLeft">12dp</item>
+        <item name="android:paddingRight">12dp</item>
+    </style>
+
+    <!--
+      Every screen's toolbar (theme toolbarStyle): one title style everywhere, and it grows with the
+      title instead of clipping it (Nastaliq, large font scales).
+    -->
+    <style name="Widget.FasalDoctor.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:minHeight">?attr/actionBarSize</item>
+        <item name="titleTextAppearance">?attr/textAppearanceTitleLarge</item>
+        <item name="subtitleTextAppearance">?attr/textAppearanceBodyMedium</item>
+    </style>
+
+    <!--
+      Every screen's app bar (theme appBarLayoutStyle): Material 3 lift on scroll. When content
+      scrolls under it, the bar changes from surface to surface-container colour. Screens point
+      liftOnScrollTargetViewId at their scrolling view (the chat list sets it in code).
+    -->
+    <style name="Widget.FasalDoctor.AppBarLayout" parent="Widget.Material3.AppBarLayout">
+        <item name="liftOnScroll">true</item>
+        <item name="liftOnScrollColor">?attr/colorSurfaceContainer</item>
+    </style>
+
+    <!--
+      Bottom bar labels: active and inactive use the same text style and weight. A bold active
+      label used the bold Nastaliq font, whose taller line box put its baseline lower than the rest.
+    -->
+    <style name="Widget.FasalDoctor.BottomNavigationView" parent="Widget.Material3.BottomNavigationView">
+        <item name="itemTextAppearanceActive">@style/TextAppearance.FasalDoctor.LabelMedium</item>
+        <item name="itemTextAppearanceInactive">@style/TextAppearance.FasalDoctor.LabelMedium</item>
+        <item name="itemTextAppearanceActiveBoldEnabled">false</item>
+    </style>
+
+    <!--
+      Every card (theme materialCardViewStyle): filled, one corner radius (Large) everywhere.
+      Coloured cards keep this style and set cardBackgroundColor.
+    -->
+    <style name="Widget.FasalDoctor.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">?attr/colorSurfaceContainerLow</item>
+        <item name="shapeAppearance">?attr/shapeAppearanceCornerLarge</item>
+    </style>
+
+    <!-- Cards that float over the map or camera: same shape, with elevation. -->
+    <style name="Widget.FasalDoctor.Card.Elevated" parent="Widget.Material3.CardView.Elevated">
+        <item name="shapeAppearance">?attr/shapeAppearanceCornerLarge</item>
+    </style>
+
+    <!-- Divider between rows that share one card: starts under the row text. -->
+    <style name="Widget.FasalDoctor.ListDivider" parent="Widget.Material3.MaterialDivider">
+        <item name="dividerColor">?attr/colorOutlineVariant</item>
+        <item name="dividerInsetStart">@dimen/list_divider_inset</item>
+        <item name="dividerInsetEnd">0dp</item>
+    </style>
+
+    <!-- Grouped settings card. -->
+    <style name="Widget.FasalDoctor.SettingsCard" parent="Widget.FasalDoctor.Card">
+        <item name="cardBackgroundColor">?attr/colorSurfaceContainer</item>
+    </style>
+
+    <!--
+      Section header: always directly ABOVE the group it names, 24dp below the previous group,
+      lined up with the text inside the cards.
+    -->
+    <style name="Widget.FasalDoctor.SectionHeader" parent="Widget.MaterialComponents.TextView">
+        <item name="android:textAppearance">?attr/textAppearanceTitleSmall</item>
+        <item name="android:textColor">?attr/colorPrimary</item>
+        <item name="android:textAlignment">viewStart</item>
+        <item name="android:accessibilityHeading" tools:targetApi="28">true</item>
+        <item name="android:paddingStart">@dimen/card_padding</item>
+        <item name="android:paddingEnd">@dimen/card_padding</item>
+        <item name="android:paddingTop">@dimen/section_header_space_top</item>
+        <item name="android:paddingBottom">@dimen/space_sm</item>
+    </style>
+
+    <!-- Big primary call-to-action button. -->
+    <style name="Widget.FasalDoctor.Button.Large" parent="Widget.Material3.Button">
+        <item name="android:minHeight">56dp</item>
+        <item name="android:paddingStart">28dp</item>
+        <item name="android:paddingEnd">28dp</item>
+    </style>
+
+    <!-- Full-width secondary buttons on the sign-in screens. -->
+    <style name="Widget.FasalDoctor.Button.Auth.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">@dimen/auth_button_min_height</item>
+        <item name="iconGravity">textStart</item>
+        <item name="iconPadding">@dimen/space_md</item>
+    </style>
+
+    <style name="Widget.FasalDoctor.Button.Auth.Tonal" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:minHeight">@dimen/auth_button_min_height</item>
+        <item name="iconGravity">textStart</item>
+        <item name="iconPadding">@dimen/space_md</item>
+    </style>
+
+    <!-- Sign-in form fields. -->
+    <style name="Widget.FasalDoctor.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="shapeAppearance">?attr/shapeAppearanceCornerMedium</item>
+        <item name="hintTextAppearance">@style/TextAppearance.FasalDoctor.FieldLabel</item>
+        <item name="helperTextTextAppearance">@style/TextAppearance.FasalDoctor.FieldSupporting</item>
+        <item name="errorTextAppearance">@style/TextAppearance.FasalDoctor.FieldSupporting</item>
+        <!--
+          No error icon: the red outline and error text already mark the field. The icon took
+          width from the input, so a long LTR email in the RTL form lost its start, and it hid the
+          password eye while an error showed.
+        -->
+        <item name="errorIconDrawable">@null</item>
+    </style>
+
+    <!--
+      Text typed into fields uses the system sans-serif font (Android's own Urdu fallback for Urdu
+      letters), so fields keep a normal height instead of Nastaliq's tall line box.
+    -->
+    <style name="Widget.FasalDoctor.TextInputEditText" parent="">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="fontFamily">sans-serif</item>
+    </style>
+
+    <!-- Email and password are Latin: always left-to-right, cursor included, even in Urdu. -->
+    <style name="Widget.FasalDoctor.TextInputEditText.Latin">
+        <item name="android:textDirection">ltr</item>
+    </style>
+
+    <!--
+      Title of a content section (Home "Recent scans", "Tips"): 24dp below the previous section,
+      8dp above its content. Settings-style lists use SectionHeader instead.
+    -->
+    <style name="Widget.FasalDoctor.SectionTitle" parent="Widget.MaterialComponents.TextView">
+        <item name="android:textAppearance">?attr/textAppearanceTitleMedium</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:textAlignment">viewStart</item>
+        <item name="android:accessibilityHeading" tools:targetApi="28">true</item>
+        <item name="android:paddingTop">@dimen/section_header_space_top</item>
+        <item name="android:paddingBottom">@dimen/space_sm</item>
+    </style>
+
+    <!-- Content cards on the result screen. -->
+    <style name="Widget.FasalDoctor.ResultCard" parent="Widget.FasalDoctor.Card" />
+
+    <!-- Round tonal icon buttons beside the shutter (gallery, flash). -->
+    <style name="Widget.FasalDoctor.ScanControl" parent="Widget.Material3.Button.IconButton.Filled.Tonal">
+        <item name="android:minWidth">@dimen/scan_control_size</item>
+        <item name="android:minHeight">@dimen/scan_control_size</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="iconSize">26dp</item>
+    </style>
+
+    <!-- Small read-only chips (crop, healthy / disease status). -->
+    <style name="Widget.FasalDoctor.InfoChip" parent="Widget.Material3.Chip.Assist">
+        <item name="android:clickable">false</item>
+        <item name="android:focusable">false</item>
+        <item name="chipStrokeWidth">0dp</item>
+        <item name="chipBackgroundColor">?attr/colorSecondaryContainer</item>
+        <item name="android:textColor">?attr/colorOnSecondaryContainer</item>
+        <item name="chipIconTint">?attr/colorOnSecondaryContainer</item>
+    </style>
+</resources>

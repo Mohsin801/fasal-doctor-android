@@ -1,0 +1,36 @@
+{
+  "model": "fasal_model.tflite",
+  "interpreter": "ai_edge_litert (LiteRT)",
+  "size_mb": 6.05,
+  "test": {
+    "n": 1289,
+    "keras_accuracy": 0.9317,
+    "tflite_accuracy": 0.9302,
+    "accuracy_drop_points": 0.16,
+    "keras_macro_f1": 0.9453,
+    "tflite_macro_f1": 0.9442,
+    "top1_agreement": 0.9984,
+    "max_abs_prob_diff": 0.0205,
+    "median_ms_colab_cpu": 6.9,
+    "tflite_accuracy_pillow_preprocessing": 0.9317,
+    "non_finite_outputs": 0,
+    "passes_1pt_parity": true
+  },
+  "test_cross": {
+    "n": 759,
+    "keras_accuracy": 0.4177,
+    "tflite_accuracy": 0.4177,
+    "accuracy_drop_points": 0.0,
+    "keras_macro_f1": 0.5811,
+    "tflite_macro_f1": 0.5811,
+    "top1_agreement": 0.9987,
+    "max_abs_prob_diff": 0.0193,
+    "median_ms_colab_cpu": 6.7,
+    "non_finite_outputs": 0,
+    "passes_1pt_parity": true
+  },
+  "thresholds": {
+    "tau": 0.85,
+    "delta": 0.15
+  }
+}

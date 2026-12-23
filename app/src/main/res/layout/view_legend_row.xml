@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  One legend row on the outbreak map: colour swatch and report range (set in OutbreakMapFragment).
+  The range is always left-to-right ("2–4", "10+"); in an RTL line it would read "4–2" and "+10".
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="2dp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal">
+
+    <View
+        android:id="@+id/swatch"
+        android:layout_width="14dp"
+        android:layout_height="14dp"
+        android:importantForAccessibility="no"
+        tools:background="@color/outbreak_level_2" />
+
+    <TextView
+        android:id="@+id/label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/space_sm"
+        android:textAppearance="?attr/textAppearanceBodySmall"
+        android:textDirection="ltr"
+        android:textColor="?attr/colorOnSurfaceVariant"
+        tools:text="2–4" />
+</LinearLayout>

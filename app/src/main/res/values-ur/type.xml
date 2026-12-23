@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Urdu type scale: Noto Nastaliq Urdu.
+
+  Compact on purpose. Nastaliq looks larger than Roboto at the same sp, and each line needs a tall
+  box (ascent 2.30em + descent 0.72em in the bundled, metric-patched font), so sizes are about 12%
+  below the old Urdu scale, which matches the visual size of the English (Material 3) scale.
+
+  lineHeight (~1.95em) is only the distance between the baselines of wrapped lines. Above the first
+  line and below the last, Android reserves the font's own ascent/descent (includeFontPadding is
+  off in values-ur/themes.xml), so tall and deep letters are never clipped: see
+  tools/fonts/fix_nastaliq_metrics.py and UrduTextClippingTest. letterSpacing is 0 so joined
+  letters never split apart. Every screen picks these up through the theme's textAppearance* attrs.
+-->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="TextAppearance.FasalDoctor.DisplayLarge" parent="TextAppearance.Material3.DisplayLarge">
+        <item name="fontFamily">@font/noto_nastaliq_urdu</item>
+        <item name="android:fontFamily">@font/noto_nastaliq_urdu</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">46sp</item>
+        <item name="lineHeight">90sp</item>
+        <item name="android:lineHeight" tools:targetApi="28">90sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="TextAppearance.FasalDoctor.DisplayMedium" parent="TextAppearance.Material3.DisplayMedium">
+        <item name="fontFamily">@font/noto_nastaliq_urdu</item>
+        <item name="android:fontFamily">@font/noto_nastaliq_urdu</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">37sp</item>
+        <item name="lineHeight">72sp</item>
+        <item name="android:lineHeight" tools:targetApi="28">72sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="TextAppearance.FasalDoctor.DisplaySmall" parent="TextAppearance.Material3.DisplaySmall">
+        <item name="fontFamily">@font/noto_nastaliq_urdu</item>
+        <item name="android:fontFamily">@font/noto_nastaliq_urdu</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">30sp</item>
+        <item name="lineHeight">58sp</item>
+        <item name="android:lineHeight" tools:targetApi="28">58sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="TextAppearance.FasalDoctor.HeadlineLarge" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="fontFamily">@font/noto_nastaliq_urdu</item>
+        <item name="android:fontFamily">@font/noto_nastaliq_urdu</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">26sp</item>
+        <item name="lineHeight">51sp</item>
+        <item name="android:lineHeight" tools:targetApi="28">51sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="TextAppearance.FasalDoctor.HeadlineMedium" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="fontFamily">@font/noto_nastaliq_urdu</item>
+        <item name="android:fontFamily">@font/noto_nastaliq_urdu</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">23sp</item>
+        <item name="lineHeight">45sp</item>
+        <item name="android:lineHeight" tools:targetApi="28">45sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="TextAppearance.FasalDoctor.HeadlineSmall" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="fontFamily">@font/noto_nastaliq_urdu</item>
+        <item name="android:fontFamily">@font/noto_nastaliq_urdu</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">20sp</item>
+        <item name="lineHeight">39sp</item>
+        <item name="android:lineHeight" tools:targetApi="28">39sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="TextAppearance.FasalDoctor.TitleLarge" parent="TextAppearance.Material3.TitleLarge">
+        <item name="fontFamily">@font/noto_nastaliq_urdu</item>
+        <item name="android:fontFamily">@font/noto_nastaliq_urdu</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">18.5sp</item>
+        <item name="lineHeight">36sp</item>
+        <item name="android:lineHeight" tools:targetApi="28">36sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="TextAppearance.FasalDoctor.TitleMedium" parent="TextAppearance.Material3.TitleMedium">
+        <item name="fontFamily">@font/noto_nastaliq_urdu</item>
+        <item name="android:fontFamily">@font/noto_nastaliq_urdu</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">15sp</item>
+        <item name="lineHeight">29sp</item>
+        <item name="android:lineHeight" tools:targetApi="28">29sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="TextAppearance.FasalDoctor.TitleSmall" parent="TextAppearance.Material3.TitleSmall">
+        <item name="fontFamily">@font/noto_nastaliq_urdu</item>
+        <item name="android:fontFamily">@font/noto_nastaliq_urdu</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">13sp</item>
+        <item name="lineHeight">26sp</item>
+        <item name="android:lineHeight" tools:targetApi="28">26sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="TextAppearance.FasalDoctor.BodyLarge" parent="TextAppearance.Material3.BodyLarge">
+        <item name="fontFamily">@font/noto_nastaliq_urdu</item>
+        <item name="android:fontFamily">@font/noto_nastaliq_urdu</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">16sp</item>
+        <item name="lineHeight">31sp</item>
+        <item name="android:lineHeight" tools:targetApi="28">31sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="TextAppearance.FasalDoctor.BodyMedium" parent="TextAppearance.Material3.BodyMedium">
+        <item name="fontFamily">@font/noto_nastaliq_urdu</item>
+        <item name="android:fontFamily">@font/noto_nastaliq_urdu</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">14sp</item>
+        <item name="lineHeight">27sp</item>
+        <item name="android:lineHeight" tools:targetApi="28">27sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="TextAppearance.FasalDoctor.BodySmall" parent="TextAppearance.Material3.BodySmall">
+        <item name="fontFamily">@font/noto_nastaliq_urdu</item>
+        <item name="android:fontFamily">@font/noto_nastaliq_urdu</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">12.5sp</item>
+        <item name="lineHeight">24sp</item>
+        <item name="android:lineHeight" tools:targetApi="28">24sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="TextAppearance.FasalDoctor.LabelLarge" parent="TextAppearance.Material3.LabelLarge">
+        <item name="fontFamily">@font/noto_nastaliq_urdu</item>
+        <item name="android:fontFamily">@font/noto_nastaliq_urdu</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">13sp</item>
+        <item name="lineHeight">25sp</item>
+        <item name="android:lineHeight" tools:targetApi="28">25sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="TextAppearance.FasalDoctor.LabelMedium" parent="TextAppearance.Material3.LabelMedium">
+        <item name="fontFamily">@font/noto_nastaliq_urdu</item>
+        <item name="android:fontFamily">@font/noto_nastaliq_urdu</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">11.5sp</item>
+        <item name="lineHeight">23sp</item>
+        <item name="android:lineHeight" tools:targetApi="28">23sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="TextAppearance.FasalDoctor.LabelSmall" parent="TextAppearance.Material3.LabelSmall">
+        <item name="fontFamily">@font/noto_nastaliq_urdu</item>
+        <item name="android:fontFamily">@font/noto_nastaliq_urdu</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">10.5sp</item>
+        <item name="lineHeight">21sp</item>
+        <item name="android:lineHeight" tools:targetApi="28">21sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <!--
+      Floating label of text fields. TextInputLayout reserves room for the floating label from the
+      label font's line box, and the tall Nastaliq box made every Urdu field ~1.5x taller than in
+      English. The system sans-serif (Android's own Urdu fallback, with normal line metrics) keeps
+      fields as compact as English. Email/password fields already show their resting hint in it,
+      because their input font is sans-serif (Widget.FasalDoctor.TextInputEditText.Latin).
+    -->
+    <style name="TextAppearance.FasalDoctor.FieldLabel" parent="TextAppearance.Material3.BodySmall">
+        <item name="fontFamily">sans-serif</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <!-- Helper and error text under text fields: compact for the same reason as the label. -->
+    <style name="TextAppearance.FasalDoctor.FieldSupporting" parent="TextAppearance.Material3.BodySmall">
+        <item name="fontFamily">sans-serif</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+</resources>

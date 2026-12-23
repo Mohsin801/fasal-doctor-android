@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<lint>
+    <!--
+      AGP stays at the version the installed Android Studio supports (see README, Tech stack):
+      a newer AGP can need a Studio update, so "newer AGP available" is not a problem here.
+    -->
+    <issue id="AndroidGradlePluginVersion" severity="ignore" />
+</lint>

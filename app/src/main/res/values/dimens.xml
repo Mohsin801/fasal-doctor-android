@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 4dp spacing scale -->
+    <dimen name="space_xs">4dp</dimen>
+    <dimen name="space_sm">8dp</dimen>
+    <dimen name="space_md">12dp</dimen>
+    <dimen name="space_lg">16dp</dimen>
+    <dimen name="space_xl">24dp</dimen>
+    <dimen name="space_xxl">32dp</dimen>
+
+    <!--
+      Layout rules shared by every screen (design pass, after Phase 8):
+      16dp screen side padding, 8dp between stacked cards, 24dp above a section header,
+      16dp inside cards. Card corners: ?attr/shapeAppearanceCornerLarge (Widget.FasalDoctor.Card).
+    -->
+    <dimen name="screen_padding">16dp</dimen>
+    <dimen name="card_gap">8dp</dimen>
+    <dimen name="section_header_space_top">24dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+    <dimen name="touch_target">48dp</dimen>
+
+    <!-- Onboarding -->
+    <dimen name="onboarding_art_size">240dp</dimen>
+    <dimen name="onboarding_art_inner">176dp</dimen>
+    <dimen name="onboarding_art_icon">88dp</dimen>
+    <dimen name="onboarding_badge_size">64dp</dimen>
+    <dimen name="onboarding_badge_icon">30dp</dimen>
+    <dimen name="onboarding_dot_size">8dp</dimen>
+    <dimen name="onboarding_dot_active_width">24dp</dimen>
+
+    <!--
+      Material 3 list items (settings rows, district lists): one line 56dp, two lines 72dp,
+      40dp icon container, 16dp from icon to text. values-ur adjusts the vertical padding and the
+      title-to-subtitle gap for the tall Nastaliq line box (UrduTextClippingTest checks it).
+    -->
+    <dimen name="list_item_one_line">56dp</dimen>
+    <dimen name="list_item_two_line">72dp</dimen>
+    <dimen name="list_item_icon_container">40dp</dimen>
+    <dimen name="list_item_icon">24dp</dimen>
+    <dimen name="list_item_icon_gap">16dp</dimen>
+    <dimen name="list_item_padding_top">8dp</dimen>
+    <dimen name="list_item_padding_bottom">8dp</dimen>
+    <dimen name="list_item_text_gap">0dp</dimen>
+    <!-- Dividers between rows of one card start under the text: 16 + 40 + 16. -->
+    <dimen name="list_divider_inset">72dp</dimen>
+    <!--
+      Start padding of plain TextViews: 0 in English, 12dp in Urdu (values-ur, room for Nastaliq
+      overhang). Non-text views beside text (chips) use it to line up with the text edge.
+    -->
+    <dimen name="text_start_inset">0dp</dimen>
+
+    <!-- Scan -->
+    <dimen name="scan_shutter_size">76dp</dimen>
+    <dimen name="scan_control_size">56dp</dimen>
+    <dimen name="scan_controls_gap">32dp</dimen>
+    <dimen name="scan_focus_ring_size">72dp</dimen>
+    <dimen name="scan_state_icon_container">72dp</dimen>
+
+    <!-- Result -->
+    <dimen name="result_photo_height">220dp</dimen>
+    <dimen name="result_confidence_track">10dp</dimen>
+    <dimen name="tip_icon_size">22dp</dimen>
+
+    <!-- History and Home -->
+    <dimen name="history_thumb_size">72dp</dimen>
+    <dimen name="recent_card_width">168dp</dimen>
+    <!-- Recent-scan cards never get wider than this (tablets, landscape). -->
+    <dimen name="recent_card_max_width">240dp</dimen>
+    <!-- Space between a result section's title row and its text (smaller in Urdu: values-ur). -->
+    <dimen name="result_section_body_space_top">12dp</dimen>
+    <dimen name="recent_photo_height">112dp</dimen>
+
+    <!-- Sign-in and Profile -->
+    <dimen name="auth_header_icon_container">88dp</dimen>
+    <dimen name="auth_header_icon">44dp</dimen>
+    <dimen name="auth_button_min_height">56dp</dimen>
+    <dimen name="profile_avatar_size">56dp</dimen>
+
+    <!-- Assistant chat: line spacing per script (Urdu matches values-ur BodyLarge, Latin matches Material). -->
+    <dimen name="chat_line_height_urdu">31sp</dimen>
+    <dimen name="chat_line_height_latin">24sp</dimen>
+    <!-- Room for Nastaliq strokes that overhang the start (~0.45em) and end (~0.2em) of a line. -->
+    <dimen name="chat_urdu_overhang_start">8dp</dimen>
+    <dimen name="chat_urdu_overhang_end">4dp</dimen>
+</resources>

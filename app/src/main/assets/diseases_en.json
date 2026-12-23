@@ -1,0 +1,165 @@
+{
+  "language": "en",
+  "content_version": 2,
+  "reviewed_by_expert": false,
+  "source_note": "General farmer advice based on public extension guidance (Punjab Agriculture Department, Ayub Agricultural Research Institute, PARC). Chemical advice is kept generic on purpose. To be reviewed by an agriculture expert before release.",
+  "diseases": {
+    "wheat_healthy": {
+      "name": "Healthy wheat",
+      "other_name": "No disease found",
+      "healthy": true,
+      "summary": "No rust signs were found on this leaf. Keep checking your field every week, especially from January to March when rust spreads.",
+      "symptoms": [
+        "The leaf is evenly green with no yellow or orange powdery spots.",
+        "There are no stripes or pustules that leave colour on your finger."
+      ],
+      "treatment": [],
+      "prevention": [
+        "Walk through the field every week and check leaves in several places.",
+        "Use balanced fertiliser; too much nitrogen makes rust more likely.",
+        "Grow varieties recommended for your area by the agriculture department.",
+        "If you see yellow or brown powdery spots, scan again and contact your agriculture officer."
+      ]
+    },
+    "wheat_brown_rust": {
+      "name": "Brown rust (leaf rust)",
+      "short_name": "brown rust",
+      "other_name": "Puccinia triticina",
+      "healthy": false,
+      "summary": "A fungal disease that forms small orange-brown powdery spots on wheat leaves. It spreads with the wind and, if it starts before the grain fills, it can make the grain smaller and lower the yield.",
+      "symptoms": [
+        "Small, round, orange-brown pustules scattered on the upper side of the leaf.",
+        "The powder rubs off on your fingers like rust.",
+        "The pustules are not lined up in stripes (unlike yellow rust).",
+        "Badly affected leaves turn yellow and dry early."
+      ],
+      "treatment": [
+        "Spray a recommended fungicide (for example from the triazole group) as soon as the first pustules appear.",
+        "Use the dose and spray interval written on the product label or given by your agriculture officer.",
+        "Cover the upper leaves well, especially the flag leaf.",
+        "Check the field again 10 to 14 days after spraying."
+      ],
+      "prevention": [
+        "Sow rust-resistant varieties approved for your area.",
+        "Sow on time as advised for your area; late-sown wheat suffers more.",
+        "Do not use more nitrogen fertiliser than needed.",
+        "Remove self-grown (volunteer) wheat plants that keep the disease alive between seasons."
+      ]
+    },
+    "wheat_yellow_rust": {
+      "name": "Yellow rust (stripe rust)",
+      "short_name": "yellow rust",
+      "other_name": "Puccinia striiformis",
+      "healthy": false,
+      "summary": "A fungal disease that forms yellow-orange powdery stripes along the leaf veins. It likes cool, humid weather and can spread very fast in January and February.",
+      "symptoms": [
+        "Bright yellow to orange pustules in long stripes along the leaf veins.",
+        "The yellow powder rubs off on your fingers.",
+        "Patches of yellow plants appear in the field, often starting from one spot.",
+        "A severe attack dries the leaves and leaves the grain shrivelled."
+      ],
+      "treatment": [
+        "Spray a recommended fungicide (for example from the triazole group) at the first sign of stripes.",
+        "Use the dose written on the product label or given by your agriculture officer.",
+        "Act quickly: yellow rust spreads very fast in cool, damp weather.",
+        "Check the field again after 10 to 14 days; a second spray may be advised."
+      ],
+      "prevention": [
+        "Sow yellow-rust-resistant varieties approved for your area.",
+        "Do not sow very early or very late; follow the recommended sowing time.",
+        "Check the field often in cool, cloudy weather, especially in January and February.",
+        "Use balanced fertiliser and avoid too much nitrogen."
+      ]
+    },
+    "wheat_rust": {
+      "name": "Wheat rust",
+      "other_name": "Yellow (stripe) rust or brown (leaf) rust",
+      "healthy": false,
+      "summary": "This leaf shows rust, but a photo alone cannot reliably tell yellow rust from brown rust. Both are fungal diseases that are controlled in almost the same way, so the advice below covers both. Your agriculture officer can confirm the type.",
+      "symptoms": [
+        "Yellow rust: bright yellow-orange pustules in long stripes along the leaf veins.",
+        "Brown rust: small, round, orange-brown pustules scattered over the leaf, not in stripes.",
+        "In both, the powder rubs off on your fingers like rust.",
+        "Badly affected leaves turn yellow and dry early."
+      ],
+      "treatment": [
+        "Spray a recommended fungicide (for example from the triazole group) as soon as you see pustules; it works against both rusts.",
+        "Use the dose and spray interval written on the product label or given by your agriculture officer.",
+        "Cover the upper leaves well, especially the flag leaf.",
+        "Act quickly in cool, damp weather: yellow rust can spread very fast.",
+        "Check the field again after 10 to 14 days; a second spray may be advised."
+      ],
+      "prevention": [
+        "Sow rust-resistant varieties approved for your area.",
+        "Sow at the recommended time; very early or very late sowing raises the risk.",
+        "Use balanced fertiliser and avoid too much nitrogen.",
+        "Check the field every week from January to March, and remove volunteer wheat plants."
+      ]
+    },
+    "cotton_healthy": {
+      "name": "Healthy cotton",
+      "other_name": "No disease found",
+      "healthy": true,
+      "summary": "No leaf curl or blight signs were found on this leaf. Keep checking your crop regularly, especially for whitefly.",
+      "symptoms": [
+        "The leaf is flat and evenly green.",
+        "There is no curling, no thickened veins and no water-soaked angular spots."
+      ],
+      "treatment": [],
+      "prevention": [
+        "Check the underside of the leaves for whitefly every week.",
+        "Keep the field and its borders free of weeds.",
+        "Give balanced fertiliser and water.",
+        "If leaves start to curl or spots appear, scan again and contact your agriculture officer."
+      ]
+    },
+    "cotton_leaf_curl": {
+      "name": "Cotton leaf curl virus",
+      "other_name": "CLCuV, spread by whitefly",
+      "healthy": false,
+      "summary": "A virus disease spread by the whitefly. Leaves curl, veins thicken and plants stay short, which can cause heavy yield loss. No medicine can cure a plant that is already infected.",
+      "symptoms": [
+        "Leaf edges curl up or down and the leaf becomes cup-shaped.",
+        "Veins on the underside of the leaf become thick and dark.",
+        "Small leaf-like growths (enations) form under the leaf.",
+        "Plants stay short and carry fewer bolls."
+      ],
+      "treatment": [
+        "No spray can cure a plant that already has the virus.",
+        "When whitefly numbers cross the level advised by your agriculture officer, control them with a recommended insecticide.",
+        "Pull out and destroy badly infected plants early in the season.",
+        "Do not spray insecticides of the same group again and again."
+      ],
+      "prevention": [
+        "Sow tolerant varieties approved for your area.",
+        "Sow at the recommended time.",
+        "Remove weeds and other host plants in and around the field.",
+        "Do not use more nitrogen fertiliser than needed."
+      ]
+    },
+    "cotton_bacterial_blight": {
+      "name": "Bacterial blight",
+      "other_name": "Xanthomonas citri pv. malvacearum",
+      "healthy": false,
+      "summary": "A bacterial disease that causes angular, water-soaked spots on the leaves. It spreads through rain splash, wind and infected seed, and can also damage stems and bolls.",
+      "symptoms": [
+        "Small, dark green, water-soaked spots with angular edges, bounded by the leaf veins.",
+        "The spots turn brown to black and can join together.",
+        "Black streaks can appear on stems and branches (black arm).",
+        "Infected bolls can rot."
+      ],
+      "treatment": [
+        "Spray a copper-based bactericide recommended by your agriculture officer.",
+        "Follow the dose written on the product label.",
+        "Remove badly infected leaves and plants.",
+        "Do not work in the field while the leaves are wet."
+      ],
+      "prevention": [
+        "Use certified, treated (delinted) seed.",
+        "Grow resistant varieties.",
+        "After harvest, plough under or remove the crop remains.",
+        "Rotate cotton with other crops and avoid watering over the leaves."
+      ]
+    }
+  }
+}
