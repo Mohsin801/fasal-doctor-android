@@ -289,7 +289,7 @@
     <string name="assistant_offline_body">مددگار کو انٹرنیٹ چاہیے۔ پتے کا اسکین، ریکارڈ اور آواز انٹرنیٹ کے بغیر بھی چلتے ہیں۔</string>
     <string name="assistant_offline_banner">آپ آف لائن ہیں۔ مددگار سے پوچھنے کے لیے انٹرنیٹ سے جڑیں۔</string>
     <string name="assistant_input_hint">اپنا سوال لکھیں…</string>
-    <string name="assistant_disclaimer">AI کے جواب غلط بھی ہو سکتے ہیں۔ اسپرے سے پہلے مقامی زرعی افسر سے مشورہ کریں۔</string>
+    <string name="assistant_disclaimer">AI کے جواب غلط بھی ہو سکتے ہیں۔ اسپرے سے پہلے مقامی زرعی افسر سے مشورہ کریں۔ سوالات Google Gemini کو بھیجے جاتے ہیں۔</string>
     <string name="assistant_clear">چیٹ صاف کریں</string>
     <string name="assistant_clear_title">چیٹ صاف کریں؟</string>
     <string name="assistant_clear_body">اس چیٹ کے تمام پیغامات اس فون سے مٹ جائیں گے۔</string>

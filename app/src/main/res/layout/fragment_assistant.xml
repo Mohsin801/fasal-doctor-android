@@ -293,29 +293,31 @@
                 app:tint="@color/send_button_icon" />
         </LinearLayout>
 
+        <!--
+          Stacked, so the disclaimer keeps the full width and is not cut off with large text on small
+          phones. anyRtl: the Urdu text starts with "AI", which would otherwise make it left-to-right.
+        -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="@dimen/space_xs"
-            android:gravity="center_vertical"
-            android:orientation="horizontal"
+            android:orientation="vertical"
             android:paddingStart="@dimen/space_lg"
             android:paddingEnd="@dimen/space_lg">
 
             <TextView
                 android:id="@+id/disclaimer"
-                android:layout_width="0dp"
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_weight="1"
                 android:text="@string/assistant_disclaimer"
                 android:textAppearance="?attr/textAppearanceBodySmall"
-                android:textColor="?attr/colorOnSurfaceVariant" />
+                android:textColor="?attr/colorOnSurfaceVariant"
+                android:textDirection="anyRtl" />
 
             <TextView
                 android:id="@+id/remaining"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginStart="@dimen/space_sm"
                 android:ellipsize="end"
                 android:maxLines="1"
                 android:textAppearance="?attr/textAppearanceLabelSmall"

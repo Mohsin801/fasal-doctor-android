@@ -300,7 +300,7 @@
     <string name="assistant_offline_body">The assistant needs the internet. Leaf scans, history and voice still work without it.</string>
     <string name="assistant_offline_banner">You are offline. Connect to the internet to ask the assistant.</string>
     <string name="assistant_input_hint">Type your question…</string>
-    <string name="assistant_disclaimer">AI answers can be wrong. Ask your local agriculture officer before spraying.</string>
+    <string name="assistant_disclaimer">AI answers can be wrong. Ask your local agriculture officer before spraying. Questions are sent to Google Gemini.</string>
     <string name="assistant_clear">Clear chat</string>
     <string name="assistant_clear_title">Clear the chat?</string>
     <string name="assistant_clear_body">All messages in this chat will be deleted from this phone.</string>
