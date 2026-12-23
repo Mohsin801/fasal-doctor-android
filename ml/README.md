@@ -194,7 +194,7 @@ shows the "retake photo" sheet. τ and δ are in `model_meta.json`.
 | Disk full | Runtime → Disconnect and delete runtime, then start again (downloads restart). |
 | Out of memory in training | In cell 7 add `--batch 16` at the end of the `train.py` line. |
 | Macro-F1 below 0.92 | Look at the confusion matrix: which classes are mixed up? Add the SAR-CLD zip (step 4), check the sample images in cell 6, or train longer: `--epochs-finetune 35`. |
-| `EXPORT FAILED` in cell 9 | The export now refuses files under 2 MB, NaN outputs, or answers that differ from Keras, so no broken model is saved. Send the cell 9 output to Claude. Trying TF 2.19 can also help: `!pip install -q tensorflow==2.19.1`, restart the session, run cells 1, 2, ⟲ restore, 9, 10, 11. |
+| `EXPORT FAILED` in cell 9 | The export now refuses files under 2 MB, NaN outputs, or answers that differ from Keras, so no broken model is saved. Read the cell 9 output to see which check failed. Trying TF 2.19 can also help: `!pip install -q tensorflow==2.19.1`, restart the session, run cells 1, 2, ⟲ restore, 9, 10, 11. |
 | TFLite parity FAIL in cell 10 | Make sure cell 9 ran with the latest `export_tflite.py` (it prints `Export method: keras.export.ExportArchive`). Then re-run cell 10. |
 | Only re-export (no retraining) | Upload the changed scripts to `FasalDoctor-ML/scripts/` (choose **Replace existing file**), then run cells 1 (with the old `RUN_NAME`), 2, ⟲ restore, 9, 10, 11. Never re-run cell 7 unless you want a new model. |
 
@@ -211,7 +211,7 @@ shows the "retake photo" sheet. τ and δ are in `model_meta.json`.
    Do **not** run the ⟲ restore cell (there is no v2 data yet). Downloads restart because the Colab disk is new.
 5. In cell 5, look at `label_clashes.jpg`: each row is one photo found in two sources. Check
    that the KEPT label looks right (e.g. long yellow-orange stripes = stripe/yellow rust).
-6. Send Claude: the test and test_cross macro-F1, the two **per-source wheat tables** (cell 8),
+6. Write down the results: the test and test_cross macro-F1, the two **per-source wheat tables** (cell 8),
    the **web_test** table from cell 10 (TFLite), and the parity result.
 7. Only if the web_test yellow-rust row is good: copy `app_assets/*` into `app/src/main/assets/`.
 

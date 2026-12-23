@@ -189,7 +189,7 @@ def main() -> None:
             banner("Converting to TFLite (float16 weights) and checking it")
             tfl = export_one(saved_model_dir, run / "fasal_model.tflite", "fp16", images, keras_probs)
         except ExportError as e:
-            sys.exit(f"\nEXPORT FAILED: {e}\nNo fasal_model.tflite was written. Send this output to Claude.")
+            sys.exit(f"\nEXPORT FAILED: {e}\nNo fasal_model.tflite was written. Check the messages above to see which step failed.")
 
         if args.int8:
             banner("Converting to TFLite (int8, representative dataset of 300 train images)")

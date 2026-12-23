@@ -19,7 +19,7 @@ Semester project for the Mobile Application Development course, BSCS-7A, 2026. B
 - **Accounts.** Google Sign-In (Credential Manager), email and password, or a guest account that can later be upgraded without losing history.
 - **Cloud sync.** Scan metadata (no photos) syncs to Firestore, so history survives a reinstall.
 - **Outbreak map.** An OpenStreetMap map of Pakistan's districts, coloured by the number of disease reports in the last 30 or 90 days. The district is picked on the phone from coarse location. Only weekly district counters are stored, never coordinates.
-- **AI assistant.** A Gemini chat about crops and diseases, with streaming replies, "Ask about this result", and a cap of 20 questions per account per day. Chat history stays on the phone.
+- **AI assistant.** A Gemini chat about crops and diseases, with streaming replies, "Ask about this result", and a cap of 20 questions per account per day. Questions are sent to Google's Gemini to get an answer. Chat history is saved on the phone and is not synced to Firestore, but Android's own backup may include it.
 - **Urdu first.** Right-to-left layout with the Noto Nastaliq Urdu font, plus English, and light and dark themes.
 
 ## Screenshots
