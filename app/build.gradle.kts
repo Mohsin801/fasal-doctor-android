@@ -29,9 +29,9 @@ val releaseSigning: Properties? = rootProject.file("keystore.properties")
         }
     }
 
-val appVersionName = "1.0.0"
+val appVersionName = "1.0.1"
 
-// APK names: FasalDoctor-1.0.0-release.apk / FasalDoctor-1.0.0-debug.apk
+// APK names: FasalDoctor-1.0.1-release.apk / FasalDoctor-1.0.1-debug.apk
 base {
     archivesName = "FasalDoctor-$appVersionName"
 }
@@ -46,7 +46,7 @@ android {
         applicationId = "pk.fasaldoctor.app"
         minSdk = 24
         targetSdk = 37
-        versionCode = 1
+        versionCode = 2
         versionName = appVersionName
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
